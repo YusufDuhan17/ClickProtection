@@ -860,6 +860,15 @@ if (typeof playSoundEffect !== 'function') {
     }
 }
 
+function showUnlockStamp(label) {
+    const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const overlay = document.createElement('div');
+    overlay.className = 'dossier-stamp';
+    overlay.innerHTML = `<div class="dossier-stamp__mark">${label || 'Onaylandı'}</div>`;
+    document.body.appendChild(overlay);
+    setTimeout(() => overlay.remove(), prefersReduced ? 200 : 1100);
+}
+
 if (typeof playSound !== 'function') {
     function playSound() {
         // No-op fallback when sound helpers are unavailable.
@@ -1318,13 +1327,17 @@ function populateSuspects() {
             <div class="suspect-image-container">
                 <img src="${imagePath}" alt="${fullName}" class="suspect-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                 <div class="suspect-image-placeholder" style="display: none;">
-                    <span>ðŸ•µï¸</span>
+                    <span>Vesikalık yok</span>
                 </div>
             </div>
-            <h3>${fullName}</h3>
-            <div class="suspect-info">
-                <p><strong>Yaş:</strong> ${suspect.age}</p>
-                <p><strong>İlişki:</strong> ${suspect.relation}</p>
+            <div class="suspect-card__meta">
+                <p class="suspect-card__id">Kimlik kartı</p>
+                <h3>${fullName}</h3>
+                <div class="suspect-info">
+                    <p><strong>Yaş:</strong> ${suspect.age}</p>
+                    <p><strong>İlişki:</strong> ${suspect.relation}</p>
+                </div>
+                <p class="suspect-card__hint">Dosyayı aç</p>
             </div>
         `;
 
@@ -1340,19 +1353,20 @@ function showSuspectDetail(suspect) {
     const fullName = suspect.title ? `${suspect.title} ${suspect.firstName} ${suspect.lastName}` : `${suspect.firstName} ${suspect.lastName}`;
 
     const imagePath = getSuspectImagePath(suspect);
-    const imageHTML = `
-        <div style="margin-bottom: 2rem; text-align: center;">
-            <img src="${imagePath}" alt="${fullName}" style="max-width: 300px; max-height: 300px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); border: 3px solid #8b0000;" onerror="this.style.display='none';">
-        </div>
-    `;
 
     let html = `
-        <h2 style="color: #8b0000; font-weight: 900; margin-bottom: 1.5rem; font-size: 2rem; border-bottom: 3px solid #8b0000; padding-bottom: 0.5rem;">${fullName}</h2>
-        ${imageHTML}
-        <div class="suspect-info" style="margin-bottom: 2rem;">
-            <p style="color: #1a1a1a; font-weight: 500; margin: 1rem 0; font-size: 1.1rem;"><strong style="color: #8b0000; font-weight: 700;">Yaş:</strong> ${suspect.age}</p>
-            <p style="color: #1a1a1a; font-weight: 500; margin: 1rem 0; font-size: 1.1rem;"><strong style="color: #8b0000; font-weight: 700;">İlişki:</strong> ${suspect.relation}</p>
-        </div>
+        <div class="dossier-layout">
+            <aside class="dossier-id">
+                <div class="dossier-id__photo">
+                    <img src="${imagePath}" alt="${fullName}" onerror="this.style.display='none';">
+                </div>
+                <h2>${fullName}</h2>
+                <div class="suspect-info">
+                    <p><strong>Yaş:</strong> ${suspect.age}</p>
+                    <p><strong>İlişki:</strong> ${suspect.relation}</p>
+                </div>
+            </aside>
+            <div class="dossier-file">
     `;
 
     if (suspect.statement) {
@@ -1363,11 +1377,9 @@ function showSuspectDetail(suspect) {
 
         html += `
             <div class="statement-section">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
-                    <h3 style="color: #8b0000; font-weight: 900; margin: 0; font-size: 1.5rem; border-bottom: 2px solid #8b0000; padding-bottom: 0.5rem; flex: 1;">İfade Tutanağı</h3>
-                </div>
+                <h3 class="dossier-file__heading">İfade Tutanağı</h3>
                 <div class="statement-content">
-                    <div class="statement-watermark">CONFIDENTIAL</div>
+                    <div class="statement-watermark">GİZLİ</div>
                     <div class="statement-header">
                         <h3 class="statement-title">İFADE TUTANAĞI</h3>
                         <p class="statement-subtitle">Resmi Polis Kaydı</p>
@@ -1400,18 +1412,18 @@ function showSuspectDetail(suspect) {
                                 <span class="statement-signature-label">Sorgu Memuru</span>
                             </div>
                         </div>
-                        <div style="font-size: 0.75rem; color: #666; text-align: right;">
+                        <div class="dossier-file__docno">
                             <div>Belge No: ${currentCase ? currentCase.toUpperCase() : 'N/A'}-${suspect.id.toUpperCase().substring(0, 4)}</div>
-                            <div style="margin-top: 0.3rem;">Onaylandı ✓</div>
+                            <div>Onaylandı</div>
                         </div>
                     </div>
                 </div>
                 ${allQuestions.length ? `
-                    <h4 style="color: #8b0000; font-weight: 900; margin-top: 3rem; margin-bottom: 1.5rem; font-size: 1.3rem; text-transform: uppercase; letter-spacing: 1px;">Soru-Cevap Bölümü</h4>
+                    <h4 class="dossier-file__qa-title">Soru-Cevap Bölümü</h4>
                     ${allQuestions.map(q => `
                         <div class="question-item">
                             <div class="question-header">
-                                <div class="question">â“ ${q.question}</div>
+                                <div class="question">${q.question}</div>
                             </div>
                             <div class="question-body">
                                 <div class="answer">${q.answer}</div>
@@ -1423,6 +1435,7 @@ function showSuspectDetail(suspect) {
         `;
     }
 
+    html += `</div></div>`;
     detailContent.innerHTML = html;
     detailPanel.style.display = 'block';
     detailPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
@@ -2562,178 +2575,97 @@ function showReportDetail(report) {
 
 // Generate report HTML
 function generateReportHTML(report) {
-    let html = '';
+    const typeLabels = {
+        autopsy: 'Adli Tıp / Otopsi',
+        laboratory: 'Kriminal Laboratuvar',
+        lab: 'Kriminal Laboratuvar',
+        toxicology: 'Toksikoloji',
+        digital: 'Dijital Delil',
+        external: 'Harici Rapor'
+    };
 
-    // Parse report title to extract header information
-    let reportHeader = '';
-    if (report.title) {
-        const titleLines = report.title.split('\n').filter(line => line.trim());
-        let mainTitle = titleLines[0] || report.title;
-        // Remove emoji from main title for cleaner display
-        mainTitle = mainTitle.replace(/ðŸ¥|ðŸ”¬|ðŸ§ª|ðŸ”|ðŸ’»/g, '').trim();
+    const titleLines = report.title ? report.title.split('\n').filter(line => line.trim()) : [];
+    let mainTitle = (titleLines[0] || report.title || 'Resmi Rapor').trim();
+    let caseNumber = report.caseNumber || '';
+    let date = report.date || '';
+    let victim = report.victim || '';
 
-        // Extract case number, date, and victim from title lines or report object
-        let caseNumber = report.caseNumber || '';
-        let date = report.date || '';
-        let victim = report.victim || '';
+    titleLines.forEach(line => {
+        if (line.includes('Vaka No:') && !caseNumber) caseNumber = line.replace('Vaka No:', '').trim();
+        if (line.includes('Tarih:') && !date) date = line.replace('Tarih:', '').trim();
+        if (line.includes('Maktul:') && !victim) victim = line.replace('Maktul:', '').trim();
+    });
 
-        // Try to extract from title lines if not in report object
-        titleLines.forEach(line => {
-            if (line.includes('Vaka No:') && !caseNumber) {
-                caseNumber = line.replace('Vaka No:', '').trim();
-            }
-            if (line.includes('Tarih:') && !date) {
-                date = line.replace('Tarih:', '').trim();
-            }
-            if (line.includes('Maktul:') && !victim) {
-                victim = line.replace('Maktul:', '').trim();
-            }
-        });
-
-        // Determine icon based on report type
-        let reportIcon = 'ðŸ¥';
-        if (report.type === 'laboratory' || report.type === 'lab') {
-            reportIcon = 'ðŸ”¬';
-        } else if (report.type === 'toxicology') {
-            reportIcon = 'ðŸ§ª';
-        } else if (report.type === 'digital') {
-            reportIcon = 'ðŸ’»';
-        } else if (report.type === 'external') {
-            reportIcon = 'Ã°Å¸â€œâ€ž';
+    const findingsMarkup = (items, heading) => {
+        if (!items || !items.length) {
+            return `<p class="forensic-empty">Rapor içeriği bulunmamaktadır.</p>`;
         }
-
-        // Create beautiful header
-        reportHeader = `
-            <div style="background: linear-gradient(135deg, #8b0000 0%, #a00000 100%); color: #ffffff; padding: 2rem; border-radius: 12px; margin-bottom: 2rem; box-shadow: 0 4px 15px rgba(139, 0, 0, 0.3);">
-                <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
-                    <span style="font-size: 2.5rem;">${reportIcon}</span>
-                    <h2 style="margin: 0; font-size: 1.8rem; font-weight: 900; color: #ffffff; text-shadow: 2px 2px 4px rgba(0,0,0,0.3);">${mainTitle}</h2>
-                </div>
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 2px solid rgba(255,255,255,0.3);">
-                    ${caseNumber ? `<div>
-                        <div style="font-size: 0.85rem; opacity: 0.9; margin-bottom: 0.3rem; font-weight: 600; letter-spacing: 0.5px;">VAKA NO</div>
-                        <div style="font-size: 1.1rem; font-weight: 700; color: #ffffff;">${caseNumber}</div>
-                    </div>` : ''}
-                    ${date ? `<div>
-                        <div style="font-size: 0.85rem; opacity: 0.9; margin-bottom: 0.3rem; font-weight: 600; letter-spacing: 0.5px;">TARİH</div>
-                        <div style="font-size: 1.1rem; font-weight: 700; color: #ffffff;">${date}</div>
-                    </div>` : ''}
-                    ${victim ? `<div>
-                        <div style="font-size: 0.85rem; opacity: 0.9; margin-bottom: 0.3rem; font-weight: 600; letter-spacing: 0.5px;">MAKTUL</div>
-                        <div style="font-size: 1.1rem; font-weight: 700; color: #ffffff;">${victim}</div>
-                    </div>` : ''}
-                </div>
-            </div>
-        `;
-    }
-
-    if (report.type === 'autopsy') {
-        html = reportHeader + `
-            <div style="background: #ffffff; padding: 2rem; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 1.5rem;">
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">
-                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #8b0000;">
-                        <div style="font-size: 0.9rem; color: #666; margin-bottom: 0.5rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Maktul</div>
-                        <div style="font-size: 1.2rem; color: #1a1a1a; font-weight: 700;">${report.victim || 'Bilinmiyor'}</div>
-                    </div>
-                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #8b0000;">
-                        <div style="font-size: 0.9rem; color: #666; margin-bottom: 0.5rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Ölüm Nedeni</div>
-                        <div style="font-size: 1.2rem; color: #8b0000; font-weight: 700;">${report.causeOfDeath || 'Belirlenemedi'}</div>
-                    </div>
-                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #8b0000;">
-                        <div style="font-size: 0.9rem; color: #666; margin-bottom: 0.5rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Tahmini Ölüm Zamanı</div>
-                        <div style="font-size: 1.2rem; color: #1a1a1a; font-weight: 700;">${report.timeOfDeath || 'Belirlenemedi'}</div>
-                    </div>
-                </div>
-                
-                <div style="background: #f8f9fa; padding: 2rem; border-radius: 10px; margin-bottom: 1.5rem; border: 2px solid #e0e0e0;">
-                    <h3 style="color: #8b0000; font-weight: 800; font-size: 1.3rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
-                        <span>ðŸ“‹</span> Detaylı Bulgular
-                    </h3>
-                    <div style="color: #1a1a1a; font-weight: 500; line-height: 1.9; font-size: 1rem; white-space: pre-wrap; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">${report.details || 'Detay bulunmamaktadır.'}</div>
-                </div>
-                
-                <div class="key-finding" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); padding: 2rem; border-left: 5px solid #8b0000; margin: 1.5rem 0; border-radius: 10px; box-shadow: 0 2px 8px rgba(139, 0, 0, 0.15);">
-                    <h3 style="color: #8b0000; font-weight: 900; font-size: 1.4rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
-                        <span>ðŸ”‘</span> ANAHTAR BULGU
-                    </h3>
-                    <p style="color: #1a1a1a; font-weight: 500; margin: 0; line-height: 1.9; font-size: 1.05rem; white-space: pre-wrap; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">${report.keyFinding || 'Anahtar bulgu bulunmamaktadır.'}</p>
-                </div>
-                
-                <div class="key-finding" style="background: linear-gradient(135deg, #f0f8ff 0%, #e6f3ff 100%); padding: 2rem; border-left: 5px solid #0066cc; margin: 1.5rem 0; border-radius: 10px; box-shadow: 0 2px 8px rgba(0, 102, 204, 0.15);">
-                    <h3 style="color: #0066cc; font-weight: 900; font-size: 1.4rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
-                        <span>ðŸ“Š</span> SONUÇ
-                    </h3>
-                    <p style="color: #1a1a1a; font-weight: 500; margin: 0; line-height: 1.9; font-size: 1.05rem; white-space: pre-wrap; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">${report.conclusion || 'Sonuç bulunmamaktadır.'}</p>
-                </div>
-            </div>
-        `;
-    } else if (report.type === 'laboratory') {
-        html = reportHeader + `
-            <div style="background: #ffffff; padding: 2rem; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
-                <h3 style="color: #8b0000; font-weight: 800; font-size: 1.5rem; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem;">
-                    <span>ðŸ”¬</span> Laboratuvar Analiz Sonuçları
-                </h3>
-                <ul class="lab-findings" style="list-style: none; padding: 0;">
-                    ${report.findings.map(finding => `
-                        <li style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); padding: 2rem; margin: 1.5rem 0; border-left: 5px solid #8b0000; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-                            <h4 style="color: #8b0000; font-weight: 800; font-size: 1.2rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
-                                <span>ðŸ”</span> ${finding.item}
-                            </h4>
-                            <p style="color: #1a1a1a; font-weight: 500; margin: 0; line-height: 1.9; font-size: 1.05rem; white-space: pre-wrap; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">${finding.result}</p>
+        return `
+            <div class="forensic-block">
+                <h3>${heading}</h3>
+                <ul class="forensic-findings">
+                    ${items.map(finding => `
+                        <li class="forensic-block">
+                            <h4>${finding.item}</h4>
+                            <p class="forensic-pre">${finding.result}</p>
                         </li>
                     `).join('')}
                 </ul>
             </div>
         `;
+    };
+
+    let body = '';
+    if (report.type === 'autopsy') {
+        body = `
+            <div class="forensic-stat-grid">
+                <div class="forensic-stat"><span>Maktul</span><strong>${report.victim || 'Bilinmiyor'}</strong></div>
+                <div class="forensic-stat forensic-stat--alert"><span>Ölüm Nedeni</span><strong>${report.causeOfDeath || 'Belirlenemedi'}</strong></div>
+                <div class="forensic-stat"><span>Tahmini Ölüm Zamanı</span><strong>${report.timeOfDeath || 'Belirlenemedi'}</strong></div>
+            </div>
+            <div class="forensic-block">
+                <h3>Detaylı Bulgular</h3>
+                <div class="forensic-pre">${report.details || 'Detay bulunmamaktadır.'}</div>
+            </div>
+            <div class="forensic-block forensic-block--key">
+                <h3>Anahtar Bulgu</h3>
+                <p class="forensic-pre">${report.keyFinding || 'Anahtar bulgu bulunmamaktadır.'}</p>
+            </div>
+            <div class="forensic-block forensic-block--result">
+                <h3>Sonuç</h3>
+                <p class="forensic-pre">${report.conclusion || 'Sonuç bulunmamaktadır.'}</p>
+            </div>
+        `;
+    } else if (report.type === 'laboratory' || report.type === 'lab') {
+        body = findingsMarkup(report.findings, 'Laboratuvar Analiz Sonuçları');
     } else if (report.type === 'external') {
-        // External reports (e.g., Veteriner Kliniği Raporu, Meteoroloji Raporu)
-        if (report.findings && report.findings.length > 0) {
-            html = reportHeader + `
-                <div style="background: #ffffff; padding: 2rem; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
-                    <h3 style="color: #8b0000; font-weight: 800; font-size: 1.5rem; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem;">
-                        <span>Ã°Å¸â€œâ€ž</span> Rapor DetaylarÃ„Â±
-                    </h3>
-                    <ul class="lab-findings" style="list-style: none; padding: 0;">
-                        ${report.findings.map(finding => `
-                            <li style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); padding: 2rem; margin: 1.5rem 0; border-left: 5px solid #8b0000; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-                                <h4 style="color: #8b0000; font-weight: 800; font-size: 1.2rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
-                                    <span>ðŸ“Œ</span> ${finding.item}
-                                </h4>
-                                <p style="color: #1a1a1a; font-weight: 500; margin: 0; line-height: 1.9; font-size: 1.05rem; white-space: pre-wrap; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">${finding.result}</p>
-                            </li>
-                        `).join('')}
-                    </ul>
-                </div>
-            `;
-        } else {
-            html = reportHeader + `<p style="color: #1a1a1a; font-weight: 500; line-height: 1.7; padding: 2rem; background: #f8f9fa; border-radius: 10px;">Rapor içeriği bulunmamaktadır.</p>`;
-        }
+        body = findingsMarkup(report.findings, 'Rapor Detayları');
     } else if (report.type === 'digital') {
-        // Digital reports
-        if (report.findings && report.findings.length > 0) {
-            html = reportHeader + `
-                <div style="background: #ffffff; padding: 2rem; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
-                    <h3 style="color: #8b0000; font-weight: 800; font-size: 1.5rem; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem;">
-                        <span>ðŸ’»</span> Dijital Delil Analizi
-                    </h3>
-                    <ul class="lab-findings" style="list-style: none; padding: 0;">
-                        ${report.findings.map(finding => `
-                            <li style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); padding: 2rem; margin: 1.5rem 0; border-left: 5px solid #8b0000; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-                                <h4 style="color: #8b0000; font-weight: 800; font-size: 1.2rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
-                                    <span>ðŸ’¾</span> ${finding.item}
-                                </h4>
-                                <p style="color: #1a1a1a; font-weight: 500; margin: 0; line-height: 1.9; font-size: 1.05rem; white-space: pre-wrap; font-family: 'Courier New', monospace; background: #f8f9fa; padding: 1rem; border-radius: 5px;">${finding.result}</p>
-                            </li>
-                        `).join('')}
-                    </ul>
-                </div>
-            `;
-        } else {
-            html = reportHeader + `<p style="color: #1a1a1a; font-weight: 500; line-height: 1.7; padding: 2rem; background: #f8f9fa; border-radius: 10px;">Rapor içeriği bulunmamaktadır.</p>`;
-        }
+        body = findingsMarkup(report.findings, 'Dijital Delil Analizi');
+    } else if (report.type === 'toxicology') {
+        body = findingsMarkup(report.findings, 'Toksikoloji Sonuçları');
+    } else {
+        body = `<p class="forensic-empty">Rapor içeriği bulunmamaktadır.</p>`;
     }
 
-    return html;
+    return `
+        <article class="forensic-report">
+            <div class="forensic-report__banner">
+                <span>${typeLabels[report.type] || 'Resmi Rapor'}</span>
+                <span class="forensic-report__stamp">Gizli</span>
+            </div>
+            <header class="forensic-report__head">
+                <p class="forensic-report__kicker">Adli tıp formu</p>
+                <h2>${mainTitle}</h2>
+                <div class="forensic-report__meta">
+                    ${caseNumber ? `<div><span>Vaka No</span><strong>${caseNumber}</strong></div>` : ''}
+                    ${date ? `<div><span>Tarih</span><strong>${date}</strong></div>` : ''}
+                    ${victim ? `<div><span>Maktul</span><strong>${victim}</strong></div>` : ''}
+                </div>
+            </header>
+            <div class="forensic-report__body">${body}</div>
+        </article>
+    `;
 }
 
 // Populate conversations
@@ -2947,6 +2879,10 @@ function renderConversationPhone(container, { title = 'Görüşmeler', subtitle 
     wrapper.className = 'conversation-phone-wrapper';
     const phone = document.createElement('div');
     phone.className = 'conversation-phone';
+    const statusBar = document.createElement('div');
+    statusBar.className = 'conversation-phone-status';
+    statusBar.innerHTML = '<span>Turkcell</span><span>14:32</span><span>78%</span>';
+    phone.appendChild(statusBar);
     const notch = document.createElement('div');
     notch.className = 'conversation-phone-notch';
     phone.appendChild(notch);
@@ -3030,6 +2966,10 @@ function renderConversationPhone(container, { title = 'Görüşmeler', subtitle 
     contentArea.appendChild(gsmPane);
     screen.appendChild(contentArea);
     phone.appendChild(screen);
+    const homeBar = document.createElement('div');
+    homeBar.className = 'conversation-phone-home';
+    homeBar.setAttribute('aria-hidden', 'true');
+    phone.appendChild(homeBar);
     wrapper.appendChild(phone);
     container.appendChild(wrapper);
 
@@ -3309,11 +3249,11 @@ async function submitSolution() {
                 const fullName = suspect.title ? `${suspect.title} ${suspect.firstName} ${suspect.lastName}` : `${suspect.firstName} ${suspect.lastName}`;
                 const personalityLabel = getPersonalityLabel(suspect);
                 return `
-                            <div style="background: linear-gradient(135deg, #8b0000 0%, #a00000 100%); color: white; padding: 1.5rem; border-radius: 10px; text-align: center; box-shadow: 0 4px 15px rgba(139, 0, 0, 0.3); transform: scale(1); transition: transform 0.3s ease;">
-                                <div style="font-size: 0.78rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.7rem; opacity: 0.92;">Fail</div>
-                                <div style="font-weight: 700; font-size: 1.1rem; margin-bottom: 0.5rem;">${fullName}</div>
-                                <div style="font-size: 0.85rem; opacity: 0.9;">${suspect.relation || 'Şüpheli'}</div>
-                                <div style="font-size: 0.78rem; opacity: 0.85; margin-top: 0.4rem;">${personalityLabel}</div>
+                            <div class="verdict-fail">
+                                <div class="verdict-fail__label">Fail</div>
+                                <div class="verdict-fail__name">${fullName}</div>
+                                <div>${suspect.relation || 'Şüpheli'}</div>
+                                <div>${personalityLabel}</div>
                             </div>
                         `;
             }).join('')}
@@ -3323,10 +3263,10 @@ async function submitSolution() {
             const suspect = caseData.suspects.find(s => s.id === selectedKillers[0]);
             const personalityLabel = getPersonalityLabel(suspect);
             killersHtml = `
-                <div style="background: linear-gradient(135deg, #8b0000 0%, #a00000 100%); color: white; padding: 2rem; border-radius: 10px; text-align: center; margin: 1.5rem 0; box-shadow: 0 4px 15px rgba(139, 0, 0, 0.3);">
-                    <div style="font-size: 0.82rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.85rem; opacity: 0.92;">Fail</div>
-                    <div style="font-weight: 700; font-size: 1.3rem;">${solution.killer}</div>
-                    <div style="font-size: 0.9rem; opacity: 0.9; margin-top: 0.5rem;">${personalityLabel}</div>
+                <div class="verdict-fail">
+                    <div class="verdict-fail__label">Fail</div>
+                    <div class="verdict-fail__name">${solution.killer}</div>
+                    <div>${personalityLabel}</div>
                 </div>
             `;
         }
@@ -3358,15 +3298,9 @@ async function submitSolution() {
         `;
 
         const prosecutorOpeningHtml = `
-            <div style="background: linear-gradient(135deg, rgba(44, 29, 22, 0.98) 0%, rgba(74, 46, 33, 0.96) 100%); border-radius: 16px; padding: 1.7rem; margin: 0 0 1.8rem; box-shadow: 0 18px 36px rgba(37, 24, 15, 0.22);">
-                <div style="display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; align-items: flex-start; margin-bottom: 1rem;">
-                    <div>
-                        <div style="color: rgba(245, 220, 186, 0.72); font-size: 0.76rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 0.35rem;">Savcılık Sunumu</div>
-                        <h3 style="margin: 0; color: #fff4e2; font-size: 1.45rem; font-weight: 800;">İddia makamına sunulabilecek karar özeti hazır</h3>
-                    </div>
-                    <div style="padding: 0.45rem 0.8rem; border-radius: 999px; background: rgba(255,255,255,0.08); color: #f8e2bf; font-size: 0.82rem; font-weight: 700;">${progressState.boardConnections} bağlantı • ${progressState.crossExaminations} sorgu</div>
-                </div>
-                <p style="margin: 0; color: rgba(255, 244, 226, 0.82); line-height: 1.72; font-size: 0.98rem;">Fail, motivasyon, yöntem ve anahtar delil hattı artık sadece doğru cevabı değil; doğru cevabın neden savunulabildiğini de taşıyor.</p>
+            <div class="verdict-block">
+                <h3>Savcılık Sunumu</h3>
+                <p>Fail, motivasyon, yöntem ve anahtar delil hattı artık sadece doğru cevabı değil; doğru cevabın neden savunulabildiğini de taşıyor. ${progressState.boardConnections} bağlantı, ${progressState.crossExaminations} sorgu.</p>
             </div>
         `;
 
@@ -3499,36 +3433,31 @@ async function submitSolution() {
         }
 
         let html = `
-            <div style="text-align: center; margin-bottom: 2rem;">
-                <h2 style="color: #27ae60; margin: 0; font-weight: 900; font-size: 2rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.1);">Sunum Kabul Edildi</h2>
-                <p style="color: #666; margin-top: 0.5rem; font-size: 1.1rem;">Dosya savcılık seviyesinde başarıyla kapatıldı</p>
-            </div>
+            <article class="verdict-sheet">
+                <div class="verdict-sheet__stamp">Onay</div>
+                <header class="verdict-sheet__masthead">
+                    <p class="verdict-sheet__kicker">Cumhuriyet savcılığı tutanağı</p>
+                    <h2>Sunum Kabul Edildi</h2>
+                    <p>Dosya savcılık seviyesinde kapatıldı</p>
+                </header>
 
             ${prosecutorOpeningHtml}
             
-            <div style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 2rem; border-radius: 10px; margin: 2rem 0; border: 2px solid #8b0000;">
-                <h3 style="color: #8b0000; font-weight: 700; margin-bottom: 1rem; font-size: 1.3rem; display: flex; align-items: center; gap: 0.5rem;">
-                    ${isConspiracyCase ? 'Komplo Üyeleri' : 'Katil'}
-                </h3>
+            <div class="verdict-block">
+                <h3>${isConspiracyCase ? 'Komplo Üyeleri' : 'Katil'}</h3>
                 ${killersHtml}
             </div>
 
             ${proofNarrativeHtml}
             
-            <div style="background: white; padding: 2rem; border-radius: 10px; margin: 2rem 0; border: 2px solid #ddd; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
-                <h3 style="color: #8b0000; font-weight: 700; margin-bottom: 1rem; font-size: 1.3rem; display: flex; align-items: center; gap: 0.5rem;">
-                    Motif
-                </h3>
-                <p style="color: #333; line-height: 1.6; margin: 0; font-size: 1.05rem;">${solution.motive}</p>
+            <div class="verdict-block">
+                <h3>Motif</h3>
+                <p>${solution.motive}</p>
             </div>
             
-            <div style="background: white; padding: 2rem; border-radius: 10px; margin: 2rem 0; border: 2px solid #ddd; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
-                <h3 style="color: #8b0000; font-weight: 700; margin-bottom: 1.5rem; font-size: 1.3rem; display: flex; align-items: center; gap: 0.5rem;">
-                    Yöntem ve Olayların Gelişimi
-                </h3>
-                <div style="text-align: left;">
-                    ${methodHtml}
-                </div>
+            <div class="verdict-block">
+                <h3>Yöntem ve Olayların Gelişimi</h3>
+                <div>${methodHtml}</div>
             </div>
 
             ${scenarioHtml}
@@ -3543,29 +3472,28 @@ async function submitSolution() {
             
             ${evidenceFeedbackHtml}
             
-            <div style="background: linear-gradient(135deg, rgba(139, 0, 0, 0.1) 0%, rgba(139, 0, 0, 0.05) 100%); padding: 2rem; border-radius: 10px; margin: 2rem 0; border: 2px solid #8b0000; box-shadow: 0 4px 15px rgba(139, 0, 0, 0.2);">
-                <h3 style="color: #8b0000; font-weight: 700; margin-bottom: 1.5rem; font-size: 1.3rem; display: flex; align-items: center; gap: 0.5rem;">
-                    Anahtar Deliller
-                </h3>
+            <div class="verdict-block">
+                <h3>Anahtar Deliller</h3>
                 <div style="display: grid; gap: 1rem;">
-                    ${solution.keyEvidence.map((ev, index) => {
+                    ${(Array.isArray(solution.keyEvidence) ? solution.keyEvidence : []).map((ev, index) => {
             const checkResult = evidenceCheckResults[index];
             const isConnected = checkResult && checkResult.isConnected === true;
             return `
-                        <div style="background: white; padding: 1.25rem; border-radius: 8px; border-left: 4px solid ${isConnected ? '#28a745' : checkResult && checkResult.isConnected === false ? '#dc3545' : '#8b0000'}; box-shadow: 0 2px 8px rgba(0,0,0,0.1); display: flex; gap: 1rem; align-items: start;">
-                            <div style="background: ${isConnected ? '#28a745' : checkResult && checkResult.isConnected === false ? '#dc3545' : '#8b0000'}; color: white; width: 2rem; height: 2rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0; font-size: 0.9rem;">${isConnected ? 'OK' : checkResult && checkResult.isConnected === false ? 'X' : index + 1}</div>
-                            <div style="color: #333; line-height: 1.6; flex: 1; font-size: 1rem;">${ev} ${isConnected ? '<span style="color: #28a745; font-weight: 600;">OK - Doğru ilişkilendirildi</span>' : checkResult && checkResult.isConnected === false ? '<span style="color: #dc3545; font-weight: 600;">X - İlişkilendirilmedi</span>' : ''}</div>
+                        <div class="verdict-fail">
+                            <div class="verdict-fail__label">${isConnected ? 'OK' : checkResult && checkResult.isConnected === false ? 'X' : index + 1}</div>
+                            <div>${ev} ${isConnected ? '<span>Doğru ilişkilendirildi</span>' : checkResult && checkResult.isConnected === false ? '<span>İlişkilendirilmedi</span>' : ''}</div>
                         </div>
                     `;
         }).join('')}
                 </div>
             </div>
             
-            <div style="text-align: center; margin-top: 2rem; padding-top: 2rem; border-top: 2px solid #ddd; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-                <button data-action="show-other-suspects" style="padding: 1rem 2rem; font-size: 1.1rem; font-weight: 600; background: linear-gradient(135deg, #6c757d 0%, #5a6268 100%); color: white; border: none; border-radius: 8px; cursor: pointer; box-shadow: 0 4px 15px rgba(108, 117, 125, 0.3); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(108, 117, 125, 0.4)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 15px rgba(108, 117, 125, 0.3)';">Peki Diğerleri?</button>
-                <button data-action="show-epilog" style="padding: 1rem 2rem; font-size: 1.1rem; font-weight: 600; background: linear-gradient(135deg, #495057 0%, #343a40 100%); color: white; border: none; border-radius: 8px; cursor: pointer; box-shadow: 0 4px 15px rgba(73, 80, 87, 0.3); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(73, 80, 87, 0.4)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 15px rgba(73, 80, 87, 0.3)';">Vaka Sonrası (Epilog)</button>
-                <a href="./index.html" class="btn-primary" style="text-decoration: none; display: inline-block; padding: 1rem 2.5rem; font-size: 1.1rem; font-weight: 600; background: linear-gradient(135deg, #8b0000 0%, #a00000 100%); color: white; border-radius: 8px; box-shadow: 0 4px 15px rgba(139, 0, 0, 0.3); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(139, 0, 0, 0.4)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 15px rgba(139, 0, 0, 0.3)';">Ana Sayfaya Dön</a>
+            <div class="verdict-actions">
+                <button data-action="show-other-suspects">Peki Diğerleri?</button>
+                <button data-action="show-epilog">Vaka Sonrası (Epilog)</button>
+                <a href="./index.html">Ana Sayfaya Dön</a>
             </div>
+            </article>
         `;
         showModal('Tebrikler', html, true);
     } else {
@@ -3576,7 +3504,7 @@ async function submitSolution() {
 
         showModal(
             'Yanlış Tahmin',
-            `<p style="margin: 1rem 0; color: #1a1a1a; font-weight: 500;">Seçiminiz: <strong style="color: #8b0000; font-weight: 700;">${selectedNames || 'Yok'}</strong></p><p style="margin: 1rem 0; color: #1a1a1a; font-weight: 500;">Bu kombinasyon dosyayı kapatmıyor. Delil zincirini ve zaman çizelgesini yeniden kurun.</p>`
+            `<div class="verdict-wrong"><p>Seçiminiz: <strong>${selectedNames || 'Yok'}</strong></p><p>Bu kombinasyon dosyayı kapatmıyor. Delil zincirini ve zaman çizelgesini yeniden kurun.</p></div>`
         );
     }
 }
@@ -5570,6 +5498,7 @@ function handleBTKOption(isCorrect, suspectId, optionElement) {
                 opt.classList.add('correct');
                 // Play success sound effect
                 playSoundEffect('puzzle-success', 0.6);
+                showUnlockStamp('Onaylandı');
                 // Unlock conversations for this suspect (this will also show notification)
                 unlockConversations(suspectId);
                 // Refresh BTK display to show unlocked status
@@ -6212,6 +6141,7 @@ function handleAdliTipOption(isCorrect, reportId, optionElement) {
                 opt.classList.add('correct');
                 // Play success sound effect
                 playSoundEffect('puzzle-success', 0.6);
+                showUnlockStamp('Onaylandı');
                 // Unlock reports
                 unlockReports(reportId);
                 setTimeout(() => {
@@ -7219,6 +7149,7 @@ function generateSignalMiniGame(evidence) {
 function unlockCurrentEvidence(message) {
     if (!currentPuzzleEvidence) return;
     playSoundEffect('evidence-unlock', 0.7);
+        showUnlockStamp('Açıldı');
     unlockedEvidence[currentPuzzleEvidence.id] = true;
     saveLockedState();
     closePuzzleModal();
@@ -7486,6 +7417,7 @@ function checkJigsawPuzzle() {
             if (currentPuzzleEvidence) {
                 // Play evidence unlock sound effect
                 playSoundEffect('evidence-unlock', 0.7);
+        showUnlockStamp('Açıldı');
                 unlockedEvidence[currentPuzzleEvidence.id] = true;
                 saveLockedState();
                 closePuzzleModal();
@@ -8473,6 +8405,7 @@ function unlockEvidenceAfterPuzzle() {
     if (currentPuzzleEvidence) {
         // Play evidence unlock sound effect
         playSoundEffect('evidence-unlock', 0.7);
+        showUnlockStamp('Açıldı');
         unlockedEvidence[currentPuzzleEvidence.id] = true;
         saveLockedState();
         populateEvidence();
@@ -8600,6 +8533,7 @@ function checkPuzzleAnswer(correctAnswer) {
             if (currentPuzzleEvidence) {
                 // Play evidence unlock sound effect
                 playSoundEffect('evidence-unlock', 0.7);
+        showUnlockStamp('Açıldı');
                 unlockedEvidence[currentPuzzleEvidence.id] = true;
                 saveLockedState();
                 populateEvidence();
@@ -8827,6 +8761,7 @@ function populateVisualBoard() {
             card.style.top = `${finalPos.y}px`;
             card.style.margin = '0';
             card.innerHTML = `
+                <div class="board-pin" aria-hidden="true"></div>
                 <div class="suspect-photo-container">
                     <img src="${imagePath}" alt="${displayName}" onerror="this.src='../images/face/default.jpg'; this.onerror=null;" draggable="false">
                 </div>
@@ -8901,6 +8836,7 @@ function populateVisualBoard() {
             card.style.top = `${finalPos.y}px`;
             card.style.margin = '0';
             card.innerHTML = `
+                <div class="board-pin" aria-hidden="true"></div>
                 <div class="evidence-icon">
                     ${evidenceIcon}
                 </div>

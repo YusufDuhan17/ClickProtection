@@ -97,7 +97,7 @@ function getCaseImagePath(item) {
   const match = String(item.slug || "").match(/(\d+)/);
   const parsed = match ? Number(match[1]) : 1;
   if (parsed === 4) {
-    return "../images/cases/vaka3.jpg";
+    return "../images/cases/vaka4.svg";
   }
   const number = Number.isFinite(parsed) && parsed >= 1 && parsed <= 3 ? String(parsed) : "1";
   return `../images/cases/vaka${number}.jpg`;

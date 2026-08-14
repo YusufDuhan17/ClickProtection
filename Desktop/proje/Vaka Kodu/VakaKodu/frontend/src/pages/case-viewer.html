@@ -3,15 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dava Dosyası - Dedektif Nightmare</title>
+    <title>Dava Dosyası - Vaka Kodu</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/case-viewer.css">
-    <link rel="stylesheet" href="../css/index.css?v=20260814-1">
+    <link rel="stylesheet" href="../css/index.css?v=20260814-3">
     <link rel="stylesheet" href="../css/mobile.css">
     <link rel="stylesheet" href="../css/luxury-case-viewer.css?v=20260813-4">
+    <link rel="stylesheet" href="../css/dossier.css?v=20260814-3">
 </head>
 <body class="case-viewer-page">
     <header id="main-header">
@@ -55,18 +56,18 @@
                 </article>
             </div>
         </section>
-        <nav id="main-nav">
+    </header>
+    <nav id="main-nav">
             <a href="#overview" class="nav-link active" data-tab="overview">Dosya Özeti</a>
             <a href="#suspects" class="nav-link" data-tab="suspects">Şüpheliler</a>
-            <a href="#btk" class="nav-link" data-tab="btk">BTK 📞</a>
+            <a href="#btk" class="nav-link" data-tab="btk"><span class="nav-ico nav-ico--btk" aria-hidden="true"></span>BTK</a>
             <a href="#conversations" class="nav-link" data-tab="conversations">Görüşmeler</a>
-            <a href="#adli-tip" class="nav-link" data-tab="adli-tip">Adli Tıp 🏥</a>
+            <a href="#adli-tip" class="nav-link" data-tab="adli-tip"><span class="nav-ico nav-ico--forensic" aria-hidden="true"></span>Adli Tıp</a>
             <a href="#evidence" class="nav-link" data-tab="evidence">Deliller</a>
-            <a href="#board" class="nav-link" data-tab="board">🕵️ Dedektif Panosu</a>
+            <a href="#board" class="nav-link" data-tab="board"><span class="nav-ico nav-ico--board" aria-hidden="true"></span>Pano</a>
             <a href="#notes" class="nav-link" data-tab="notes">Notlarım</a>
             <a href="#solution-section" class="nav-link" data-tab="solution-section">Karar</a>
-        </nav>
-    </header>
+    </nav>
 
     <main id="main-content">
         <!-- DOSYA ÖZETİ -->
@@ -137,12 +138,12 @@
             <div class="content-card">
                 <div class="reset-progress-section">
                     <div class="reset-progress-header">
-                        <span class="reset-progress-icon">⚠️</span>
+                        <span class="reset-progress-icon" aria-hidden="true"></span>
                         <h3 class="reset-progress-title">İlerlemeyi Sıfırla</h3>
                     </div>
                     <p class="reset-progress-warning">Tüm açılmış görüşmeler, raporlar, deliller ve notlar silinir. Bu işlem geri alınamaz.</p>
                     <button class="reset-progress-button" data-reset-progress>
-                        🔴 İlerlemeyi Sıfırla
+                        İlerlemeyi Sıfırla
                     </button>
                 </div>
             </div>
@@ -163,7 +164,7 @@
         <!-- BTK (İletişim Kayıtları) -->
         <section id="btk" class="tab-content">
             <div class="content-card">
-                <h2> BTK - Bilgi Teknolojileri ve İletişim Kurumu</h2>
+                <h2>BTK - Bilgi Teknolojileri ve İletişim Kurumu</h2>
                 <div class="section-intel-summary" id="btk-section-summary"></div>
                 <div class="investigation-rail investigation-rail--btk">
                     <div class="investigation-rail__intro">
@@ -194,7 +195,7 @@
         <!-- ADLİ TIP -->
         <section id="adli-tip" class="tab-content">
             <div class="content-card">
-                <h2>🏥 Adli Tıp Kurumu</h2>
+                <h2>Adli Tıp Kurumu</h2>
                 <p style="margin-bottom: 2rem; color: #1a1a1a; font-weight: 500;">Otopsi raporu ve fiziksel delil analizleri için talep sistemi. Doğru şüphenizi belirtin.</p>
                 <div class="section-intel-summary" id="adli-tip-section-summary"></div>
                 <div id="adli-tip-content">
@@ -249,12 +250,12 @@
             <div class="content-card deduction-board">
                 <div class="board-header">
                     <div>
-                        <h2>🕵️ Dedektif Panosu</h2>
+                        <h2>Dedektif Panosu</h2>
                         <p class="board-subtitle">Şüpheliler, deliller ve bağlantıları bu panoda organize edin. Kartları sürükleyerek istediğiniz yere yerleştirin.</p>
                     </div>
                     <div class="board-actions">
-                        <button data-action="toggle-connection-mode" class="btn-secondary board-btn">🔗 Bağlantı Modu</button>
-                        <button data-action="clear-board" class="btn-secondary board-btn">🗑️ Panoyu Temizle</button>
+                        <button data-action="toggle-connection-mode" class="btn-secondary board-btn">Bağlantı Modu</button>
+                        <button data-action="clear-board" class="btn-secondary board-btn">Panoyu Temizle</button>
                     </div>
                 </div>
                 
@@ -274,7 +275,7 @@
                 <!-- Şüpheli Kartları -->
                 <div class="suspect-notes-container">
                     <div class="section-header-modern">
-                        <h3>📌 Şüpheli Kartları</h3>
+                        <h3>Şüpheli Kartları</h3>
                         <p class="section-description">Her şüpheli için notlarınızı yazabilir, gözlemlerinizi kaydedebilirsiniz.</p>
                     </div>
                     <div id="suspect-notes-list" class="suspect-notes-list deduction-board-grid">
@@ -286,7 +287,7 @@
                 <div class="connection-notes-container">
                     <div class="section-header-modern">
                         <div class="section-header-title-row">
-                            <h3>🔗 Bağlantı Notları</h3>
+                            <h3>Bağlantı Notları</h3>
                             <button data-action="show-add-connection-modal" class="btn-secondary section-btn">+ Yeni Bağlantı Ekle</button>
                         </div>
                         <p class="section-description">Şüpheliler ve deliller arasındaki bağlantıları not edin.</p>
@@ -299,14 +300,14 @@
                 <!-- Serbest Notlar -->
                 <div class="notes-container">
                     <div class="notes-header">
-                        <h3>📝 Serbest Notlar</h3>
+                        <h3>Serbest Notlar</h3>
                         <p class="notes-subtitle">Genel notlarınızı buraya yazabilirsiniz. Notlarınız otomatik olarak kaydedilecektir.</p>
                     </div>
                     <textarea id="notes-textarea" name="notes-textarea" placeholder="Buraya notlarınızı yazmaya başlayın..."></textarea>
                     <div class="notes-actions">
                         <button data-action="clear-notes" class="btn-secondary">Temizle</button>
                         <button data-action="export-notes" class="btn-secondary">Dışa Aktar</button>
-                        <span class="notes-auto-save">💾 Otomatik kayıt aktif</span>
+                        <span class="notes-auto-save">Otomatik kayıt aktif</span>
                     </div>
                 </div>
             </div>
@@ -416,7 +417,7 @@
     </main>
 
     <footer>
-        <p>&copy; 2025 Dedektif Nightmare</p>
+        <p>&copy; 2026 Vaka Kodu</p>
     </footer>
 
     <!-- MODAL (Uyarılar ve Çözüm) -->
@@ -478,7 +479,7 @@
     </div>
 
     <script src="../js/legacy-case-bootstrap.js"></script>
-    <script src="../js/case-ui.js?v=20260814-2"></script>
+    <script src="../js/case-ui.js?v=20260814-3"></script>
 </body>
 </html>
 

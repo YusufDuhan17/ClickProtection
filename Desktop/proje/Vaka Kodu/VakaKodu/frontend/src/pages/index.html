@@ -3,16 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Vaka Kodu - Ana Sayfa</title>
+    <title>Vaka Kodu - Ana Sayfa</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/layout.css">
     <link rel="stylesheet" href="../css/components.css">
     <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/index.css?v=20260814-1">
+    <link rel="stylesheet" href="../css/index.css?v=20260814-3">
     <link rel="stylesheet" href="../css/mobile.css">
+    <link rel="stylesheet" href="../css/dossier.css?v=20260814-3">
 </head>
 <body class="index-page">
     <header class="home-command-bar" aria-label="Ana menü komuta çubuğu">
@@ -24,21 +25,21 @@
         <div class="home-command-bar__actions">
             <div class="music-control">
                 <button id="musicToggle" class="music-toggle" aria-label="Müzik Aç/Kapat">
-                    <span class="music-icon">🎵</span>
+                    <span class="icon-line icon-line--music" aria-hidden="true"></span>
                     <span class="top-control__label">Müzik</span>
                 </button>
             </div>
 
             <div class="lock-settings-control">
                 <button id="lockSettingsToggle" class="lock-settings-toggle" aria-label="Kilit Ayarları">
-                    <span class="lock-settings-icon">🔒</span>
+                    <span class="icon-line icon-line--lock" aria-hidden="true"></span>
                     <span class="top-control__label">Kilitler</span>
                 </button>
             </div>
 
             <div class="auth-desk-control">
                 <button id="authDeskToggle" class="auth-desk-toggle" aria-label="Dedektif Kayıt Masası">
-                    <span class="auth-desk-toggle__icon">🗂️</span>
+                    <span class="icon-line icon-line--desk" aria-hidden="true"></span>
                     <span class="auth-desk-toggle__text">Kayıt Masası</span>
                 </button>
             </div>
@@ -49,7 +50,7 @@
     <div id="lockSettingsModal" class="lock-settings-modal" style="display: none;">
         <div class="lock-settings-modal-content">
             <div class="lock-settings-modal-header">
-                <h2>🔒 Kilit Ayarları</h2>
+                <h2>Kilit Ayarları</h2>
                 <button class="lock-settings-modal-close" id="lockSettingsModalClose" aria-label="Kilit ayarlarını kapat">&times;</button>
             </div>
             <div class="lock-settings-modal-body">
@@ -230,10 +231,10 @@
                 </div>
                 <div class="hero-actions">
                     <button id="showTutorialBtn" class="hero-btn hero-btn-primary tutorial-btn">
-                        <span>📖 Nasıl Oynanır?</span>
+                        <span>Nasıl Oynanır?</span>
                     </button>
                     <a href="#cases" class="hero-btn hero-btn-secondary" onclick="document.getElementById('cases').scrollIntoView({behavior: 'smooth'}); return false;">
-                        <span>📁 Davalara Göz At</span>
+                        <span>Davalara Göz At</span>
                     </a>
                 </div>
             </div>
@@ -246,11 +247,9 @@
     <section class="mission-control" aria-labelledby="missionControlTitle">
         <div class="mission-control__shell">
             <div class="mission-control__intro mission-control__intro--compact">
-                <p class="mission-control__eyebrow">Operasyon Merkezi</p>
-                <h2 id="missionControlTitle">Tek bakışta durum.</h2>
-                <p class="mission-control__lead">
-                    Dosya sayısı, erişim durumu ve karar standardı burada. Geri kalanı doğrudan vakaların içinde çöz.
-                </p>
+                <p class="mission-control__eyebrow">Operasyon</p>
+                <h2 id="missionControlTitle">Durum bandı</h2>
+                <p class="mission-control__lead">Dosya sayısı, erişim ve karar standardı.</p>
             </div>
 
             <div class="mission-control__status-grid">
@@ -269,7 +268,7 @@
                 <article class="mission-control-card">
                     <span class="mission-control-card__label">Karar Standardı</span>
                     <strong class="mission-control-card__value">Motive + Method + Delil</strong>
-                    <p class="mission-control-card__text">Finalde sadece katili değil, neden o kişi olduğunu ve delillerin bunu nasıl kanıtladığını kur.</p>
+                    <p class="mission-control-card__text">Katil, motif ve delil zinciri.</p>
                 </article>
             </div>
         </div>
@@ -441,6 +440,6 @@
         </div>
     </div>
 
-    <script type="module" src="../js/app.js?v=20260308-3"></script>
+    <script type="module" src="../js/app.js?v=20260814-3"></script>
 </body>
 </html>
