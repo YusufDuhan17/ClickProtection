@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Vaka Kodu - Ana Sayfa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/index.css?v=20260814-1">
+    <link rel="stylesheet" href="../css/mobile.css">
+</head>
+<body class="index-page">
+    <header class="home-command-bar" aria-label="Ana menü komuta çubuğu">
+        <div class="home-command-bar__brand">
+            <p class="home-command-bar__eyebrow">Vaka Kodu</p>
+            <strong>Dedektif Masası</strong>
+        </div>
+
+        <div class="home-command-bar__actions">
+            <div class="music-control">
+                <button id="musicToggle" class="music-toggle" aria-label="Müzik Aç/Kapat">
+                    <span class="music-icon">🎵</span>
+                    <span class="top-control__label">Müzik</span>
+                </button>
+            </div>
+
+            <div class="lock-settings-control">
+                <button id="lockSettingsToggle" class="lock-settings-toggle" aria-label="Kilit Ayarları">
+                    <span class="lock-settings-icon">🔒</span>
+                    <span class="top-control__label">Kilitler</span>
+                </button>
+            </div>
+
+            <div class="auth-desk-control">
+                <button id="authDeskToggle" class="auth-desk-toggle" aria-label="Dedektif Kayıt Masası">
+                    <span class="auth-desk-toggle__icon">🗂️</span>
+                    <span class="auth-desk-toggle__text">Kayıt Masası</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Lock Settings Modal -->
+    <div id="lockSettingsModal" class="lock-settings-modal" style="display: none;">
+        <div class="lock-settings-modal-content">
+            <div class="lock-settings-modal-header">
+                <h2>🔒 Kilit Ayarları</h2>
+                <button class="lock-settings-modal-close" id="lockSettingsModalClose" aria-label="Kilit ayarlarını kapat">&times;</button>
+            </div>
+            <div class="lock-settings-modal-body">
+                <p class="lock-settings-description">Davaların kilit mekanizmalarını açıp kapatabilirsiniz. Kilitler açıkken oyun daha zorlayıcı, kapalıyken daha kolay olur.</p>
+                <div class="lock-settings-list">
+                    <div class="lock-settings-item">
+                        <div class="lock-settings-item-info">
+                            <h3>Deliller Kilidi</h3>
+                            <p>Delilleri görmek için bulmaca çözmeniz gerekir</p>
+                        </div>
+                        <label class="lock-toggle">
+                            <input type="checkbox" id="evidenceLockToggle" checked>
+                            <span class="lock-toggle-slider"></span>
+                        </label>
+                    </div>
+                    <div class="lock-settings-item">
+                        <div class="lock-settings-item-info">
+                            <h3>Adli Tıp Kilidi</h3>
+                            <p>Raporları görmek için doğru cevap vermeniz gerekir</p>
+                        </div>
+                        <label class="lock-toggle">
+                            <input type="checkbox" id="adliTipLockToggle" checked>
+                            <span class="lock-toggle-slider"></span>
+                        </label>
+                    </div>
+                    <div class="lock-settings-item">
+                        <div class="lock-settings-item-info">
+                            <h3>BTK Kilidi</h3>
+                            <p>Görüşmeleri görmek için doğru gerekçe belirtmeniz gerekir</p>
+                        </div>
+                        <label class="lock-toggle">
+                            <input type="checkbox" id="btkLockToggle" checked>
+                            <span class="lock-toggle-slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+            <div class="lock-settings-modal-footer">
+                <button class="lock-settings-save-btn" id="lockSettingsSaveBtn">Ayarları Kaydet</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Auth Desk Modal -->
+    <div id="authDeskModal" class="auth-desk-modal" style="display: none;" aria-hidden="true">
+        <div class="auth-desk-modal__content" role="dialog" aria-modal="true" aria-labelledby="authDeskTitle">
+            <div class="auth-desk-modal__header">
+                <div>
+                    <p class="auth-desk-modal__tag">Karakol Kayıt Birimi</p>
+                    <h2 id="authDeskTitle">Dedektif Dosya Kaydı</h2>
+                    <p>Kimliğini doğrula, kapalı dosyalara erişim yetkini al.</p>
+                </div>
+                <button class="auth-desk-modal__close" id="authDeskModalClose" aria-label="Kayıt masasını kapat">&times;</button>
+            </div>
+
+            <div class="auth-desk-modal__intel" aria-label="Erişim özeti">
+                <div class="auth-desk-modal__intel-item">
+                    <span class="auth-desk-modal__intel-label">Acil Erişim</span>
+                    <strong>Auth dosyalar</strong>
+                </div>
+                <div class="auth-desk-modal__intel-item">
+                    <span class="auth-desk-modal__intel-label">Yetki Modeli</span>
+                    <strong>Token kontrollü</strong>
+                </div>
+                <div class="auth-desk-modal__intel-item">
+                    <span class="auth-desk-modal__intel-label">Standart</span>
+                    <strong>Giriş + delil zinciri</strong>
+                </div>
+            </div>
+
+            <div class="auth-card auth-card--modal">
+                <div class="auth-card__shell">
+                    <div class="auth-desk-ledger">
+                        <p class="auth-desk-ledger__eyebrow">Dosya Notu</p>
+                        <p class="auth-desk-ledger__copy">Kayıt sonrası kapalı dosyalarda erişim kontrolü aktif olur. Final ekranda sadece zanlı seçmek yetmez; motive, yöntem ve delil bağlantısını da kurman beklenir.</p>
+                        <div class="auth-desk-ledger__chips" aria-label="Kayıt avantajları">
+                            <span class="auth-desk-ledger__chip">Kapalı dosya erişimi</span>
+                            <span class="auth-desk-ledger__chip">Token doğrulama</span>
+                            <span class="auth-desk-ledger__chip">Dedektif profili</span>
+                        </div>
+                    </div>
+
+                    <div class="auth-stage">
+                        <div class="auth-tabs" role="tablist" aria-label="Kimlik doğrulama sekmeleri">
+                            <button id="auth-tab-login" class="auth-tab active" type="button" role="tab" aria-selected="true">Giriş Yap</button>
+                            <button id="auth-tab-register" class="auth-tab" type="button" role="tab" aria-selected="false">Kayıt Ol</button>
+                        </div>
+
+                        <div id="auth-feedback" class="auth-feedback" aria-live="polite"></div>
+
+                        <form id="login-form" class="auth-form" autocomplete="on">
+                            <label class="auth-field" for="login-username">
+                                <span class="auth-field__label">Kullanıcı Adı</span>
+                                <input id="login-username" name="username" type="text" placeholder="ornek: dedektif01" required>
+                                <span class="auth-field__hint">Masadaki dosyaların sana ait kimliğini bu ad belirler.</span>
+                            </label>
+
+                            <label class="auth-field" for="login-password">
+                                <span class="auth-field__label">Şifre</span>
+                                <input id="login-password" name="password" type="password" placeholder="••••••••" required>
+                                <span class="auth-field__hint">Kapatılmış vakalara erişmek için mevcut hesabını doğrula.</span>
+                            </label>
+
+                            <button class="auth-submit" type="submit">Giriş Yap</button>
+                        </form>
+
+                        <form id="register-form" class="auth-form hidden" autocomplete="on">
+                            <label class="auth-field" for="register-username">
+                                <span class="auth-field__label">Kullanıcı Adı</span>
+                                <input id="register-username" name="username" type="text" placeholder="ornek: dedektif01" required>
+                                <span class="auth-field__hint">Dedektif kartında gözükecek kısa ve akılda kalıcı bir ad seç.</span>
+                            </label>
+
+                            <label class="auth-field" for="register-email">
+                                <span class="auth-field__label">E-posta</span>
+                                <input id="register-email" name="email" type="email" placeholder="ornek@mail.com" required>
+                                <span class="auth-field__hint">Hesap toparlama ve erişim takibi için kullanılır.</span>
+                            </label>
+
+                            <label class="auth-field" for="register-password">
+                                <span class="auth-field__label">Şifre</span>
+                                <input id="register-password" name="password" type="password" placeholder="En az 8 karakter" minlength="8" required>
+                                <span class="auth-field__hint">En az 6 karakter kullan. Çok kısa şifreler reddedilir.</span>
+                            </label>
+
+                            <button class="auth-submit" type="submit">Kayıt Ol</button>
+                        </form>
+
+                        <div id="auth-user-panel" class="auth-user-panel hidden">
+                            <div class="auth-user-panel__identity">
+                                <span class="auth-user-panel__badge">Profil Açık</span>
+                                <strong id="auth-user-name" class="auth-user-panel__name">-</strong>
+                                <p id="auth-user-meta" class="auth-user-panel__meta">Kapalı dosyalar için erişim durumu burada görünür.</p>
+                            </div>
+                            <button id="auth-logout-btn" class="auth-logout" type="button">Çıkış Yap</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Background Music -->
+    <audio id="backgroundMusic" loop preload="none">
+        <source src="/music/gerilim1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+            <div class="hero-pattern"></div>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-content__main">
+                <div class="hero-badge">🔒 Gizli Dosyalar</div>
+                <h1 class="hero-title">
+                    <span class="hero-title-main">VAKA KODU</span>
+                    <span class="hero-title-sub">Hey Dedektif - Katil Kim?</span>
+                </h1>
+                <p class="hero-description">
+                    Şüphelileri sorgula, delilleri birleştir ve katili sadece tahmin etme; kanıtla.
+                </p>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span id="hero-case-count" class="hero-stat-number">4</span>
+                        <span class="hero-stat-label">Dosya</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">∞</span>
+                        <span class="hero-stat-label">Gizem</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">1</span>
+                        <span class="hero-stat-label">Gerçek</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <button id="showTutorialBtn" class="hero-btn hero-btn-primary tutorial-btn">
+                        <span>📖 Nasıl Oynanır?</span>
+                    </button>
+                    <a href="#cases" class="hero-btn hero-btn-secondary" onclick="document.getElementById('cases').scrollIntoView({behavior: 'smooth'}); return false;">
+                        <span>📁 Davalara Göz At</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>↓ Kaydır</span>
+        </div>
+    </section>
+
+    <section class="mission-control" aria-labelledby="missionControlTitle">
+        <div class="mission-control__shell">
+            <div class="mission-control__intro mission-control__intro--compact">
+                <p class="mission-control__eyebrow">Operasyon Merkezi</p>
+                <h2 id="missionControlTitle">Tek bakışta durum.</h2>
+                <p class="mission-control__lead">
+                    Dosya sayısı, erişim durumu ve karar standardı burada. Geri kalanı doğrudan vakaların içinde çöz.
+                </p>
+            </div>
+
+            <div class="mission-control__status-grid">
+                <article class="mission-control-card mission-control-card--accent">
+                    <span class="mission-control-card__label">Aktif Dedektif</span>
+                    <strong id="home-active-detective" class="mission-control-card__value">Misafir</strong>
+                    <p id="home-access-mode" class="mission-control-card__text">Kapalı dosyalar için önce kayıt masasından giriş yap.</p>
+                </article>
+
+                <article class="mission-control-card">
+                    <span class="mission-control-card__label">Dosya Durumu</span>
+                    <strong id="home-case-count" class="mission-control-card__value">4 dosya</strong>
+                    <p id="home-data-state" class="mission-control-card__text">Katalog yükleniyor...</p>
+                </article>
+
+                <article class="mission-control-card">
+                    <span class="mission-control-card__label">Karar Standardı</span>
+                    <strong class="mission-control-card__value">Motive + Method + Delil</strong>
+                    <p class="mission-control-card__text">Finalde sadece katili değil, neden o kişi olduğunu ve delillerin bunu nasıl kanıtladığını kur.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section id="cases" class="cases-section">
+            <div class="section-header">
+                <h2>Dava Dosyaları</h2>
+                <p>Her dava, çözülmesi gereken bir gizem içerir. Katalogdan davaları inceleyin.</p>
+            </div>
+
+            <section id="status" class="status"></section>
+            <section id="gate-panel" class="gate-panel hidden"></section>
+
+            <div id="case-list" class="cases-container">
+                <div class="case-card">
+                    <div class="case-card__image">
+                        <img src="../images/cases/vaka1.jpg" alt="Yalıdaki Fırtına" loading="lazy" />
+                    </div>
+                    <div class="case-card__content">
+                        <div class="case-card__header">
+                            <div class="case-card__header-inner">
+                                <div class="case-card__badge">Vaka #001</div>
+                            </div>
+                        </div>
+                        <div class="case-card__info">
+                            <h2 class="case-card__title">Yalıdaki Fırtına</h2>
+                            <div class="case-card__text">
+                                Fırtınalı bir gecenin ardından Sarıyer'deki tarihi bir yalıda açılan dosya, kapalı kapılar ardındaki ilişkileri ve belirsiz gece akışını önüne koyuyor.
+                            </div>
+                        </div>
+                        <div class="case-card__footer">
+                            <a href="./case-viewer.html?case=vaka-1" class="case-card__btn" data-role="open-case-link">
+                                <span class="case-card__btn-text">Davaya Git</span>
+                                <span class="case-card__btn-icon"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-card">
+                    <div class="case-card__image">
+                        <img src="../images/cases/vaka2.jpg" alt="Morgdaki Katil" loading="lazy" />
+                    </div>
+                    <div class="case-card__content">
+                        <div class="case-card__header">
+                            <div class="case-card__header-inner">
+                                <div class="case-card__badge">Vaka #002</div>
+                            </div>
+                        </div>
+                        <div class="case-card__info">
+                            <h2 class="case-card__title">Morgdaki Katil</h2>
+                            <div class="case-card__text">
+                                Bir hastanede başlayan kritik olaylar zinciri, eksik kayıtlar ve çelişkili ifadelerle giderek daha karmaşık bir dosyaya dönüşüyor.
+                            </div>
+                        </div>
+                        <div class="case-card__footer">
+                            <a href="./case-viewer.html?case=vaka-2" class="case-card__btn" data-role="open-case-link">
+                                <span class="case-card__btn-text">Davaya Git</span>
+                                <span class="case-card__btn-icon"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-card">
+                    <div class="case-card__badge-popular">Yeni</div>
+                    <div class="case-card__image">
+                        <img src="../images/cases/vaka3.jpg" alt="Ankara'da Soğuk Ayaz" loading="lazy" />
+                    </div>
+                    <div class="case-card__content">
+                        <div class="case-card__header">
+                            <div class="case-card__header-inner">
+                                <div class="case-card__badge">Vaka #003</div>
+                            </div>
+                        </div>
+                        <div class="case-card__info">
+                            <h2 class="case-card__title">Ankara'da Soğuk Ayaz</h2>
+                            <div class="case-card__text">
+                                Ankara'daki görkemli bir gala gecesinden sonra açılan bu dosya, kesişen rotalar ve tutarsız anlatımlarla ilerleyen soğuk bir soruşturma sunuyor.
+                            </div>
+                        </div>
+                        <div class="case-card__footer">
+                            <a href="./case-viewer.html?case=vaka-3" class="case-card__btn" data-role="open-case-link">
+                                <span class="case-card__btn-text">Davaya Git</span>
+                                <span class="case-card__btn-icon"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Tutorial Modal -->
+    <div id="tutorialModal" class="tutorial-modal" style="display: none;">
+        <div class="tutorial-modal-content">
+            <div class="tutorial-modal-header">
+                <h2>📖 Nasıl Oynanır?</h2>
+                <button class="tutorial-modal-close" id="tutorialModalClose" aria-label="Nasıl oynanır modalını kapat">&times;</button>
+            </div>
+            <div class="tutorial-modal-body">
+                <div class="tutorial-section">
+                    <h3>🎯 Oyunun Amacı</h3>
+                    <p>VAKA KODU oyununda, her vakada bir cinayeti çözmeniz gerekiyor. Şüphelileri sorgulayın, delilleri inceleyin, raporları okuyun ve katili bulun!</p>
+                </div>
+
+                <div class="tutorial-section">
+                    <h3>📋 Temel Adımlar</h3>
+                    <ol class="tutorial-steps">
+                        <li>
+                            <strong>Vakayı İnceleyin:</strong> Dosya Özeti sekmesinden vakayı okuyun. Olay yerini, maktulü ve temel bilgileri öğrenin.
+                        </li>
+                        <li>
+                            <strong>Şüphelileri Sorgulayın:</strong> Şüpheliler sekmesinden her şüpheliyi tıklayarak ifadelerini okuyun. Her şüphelinin farklı bir hikayesi var.
+                        </li>
+                        <li>
+                            <strong>Delilleri Toplayın:</strong> Deliller sekmesinden kilitli delilleri açmak için yapboz mini-oyunlarını çözün.
+                        </li>
+                        <li>
+                            <strong>BTK Görüşmelerini Açın:</strong> BTK sekmesinden şüphelilerin görüşme kayıtlarını açmak için doğru gerekçeyi seçin.
+                        </li>
+                        <li>
+                            <strong>Adli Tıp Raporlarını Okuyun:</strong> Adli Tıp sekmesinden raporları açmak için doğru cevabı verin. Otopsi, laboratuvar ve dijital analiz raporları önemli ipuçları içerir.
+                        </li>
+                        <li>
+                            <strong>Çapraz Sorgu Yapın:</strong> Şüphelilerin ifadelerini okurken, onlara delil sunarak çapraz sorgu yapabilirsiniz. Her şüphelinin kişiliğine göre farklı yaklaşımlar deneyin.
+                        </li>
+                        <li>
+                            <strong>Notlarınızı Tutun:</strong> Notlarım sekmesinden şüpheliler, deliller ve bağlantılar hakkında notlar alabilirsiniz. Görsel dedektif panosunu kullanarak bağlantılar kurabilirsiniz.
+                        </li>
+                        <li>
+                            <strong>Katili Bulun:</strong> Tüm bilgileri topladıktan sonra, üst menüdeki "Karar" sekmesinden katili seçin ve çözümü gönderin.
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="tutorial-section">
+                    <h3>🔍 Önemli İpuçları</h3>
+                    <ul class="tutorial-tips">
+                        <li>💡 Her şüphelinin ifadesini dikkatli okuyun. Çelişkiler ve yalanlar katili ele verebilir.</li>
+                        <li>💡 Delilleri şüphelilerle ilişkilendirin. Görsel dedektif panosunu kullanarak bağlantılar kurun.</li>
+                        <li>💡 Raporları dikkatli inceleyin. Otopsi raporu ölüm nedenini, laboratuvar raporu fiziksel delilleri, dijital analiz raporu ise teknolojik ipuçlarını içerir.</li>
+                        <li>💡 Çapraz sorguda doğru yaklaşımı seçin. Bazı şüpheliler mantıksal, bazıları duygusal, bazıları ise baskıcı yaklaşıma tepki verir.</li>
+                        <li>💡 Notlarınızı tutun. Önemli bilgileri unutmamak için notlarınızı kullanın.</li>
+                        <li>💡 Acele etmeyin. Her vakayı sabırla çözün ve tüm ipuçlarını toplayın.</li>
+                    </ul>
+                </div>
+
+                <div class="tutorial-section">
+                    <h3>🎮 Mini-Oyunlar</h3>
+                    <div class="tutorial-minigames">
+                        <div class="minigame-item">
+                            <h4>🧩 Yapboz Oyunu (Tüm Deliller)</h4>
+                            <p>Tüm kilitli delilleri açmak için yapboz oyununu oynayın. Parçaları doğru sırayla yerleştirin ve delili birleştirin.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tutorial-section">
+                    <h3>⚙️ Ayarlar</h3>
+                    <p>Sağ üst köşedeki 🔒 butonuna tıklayarak kilit ayarlarını değiştirebilirsiniz. Deliller, Adli Tıp ve BTK kilitlerini açıp kapatabilirsiniz. Kilitler açıkken oyun daha zorlayıcı, kapalıyken daha kolay olur.</p>
+                </div>
+            </div>
+            <div class="tutorial-modal-footer">
+                <button class="tutorial-close-btn" id="tutorialCloseBtn">Anladım, Başlayalım!</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="../js/app.js?v=20260308-3"></script>
+</body>
+</html>

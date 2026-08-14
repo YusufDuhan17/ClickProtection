@@ -1,0 +1,21 @@
+{
+  "name": "vakakodu-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Initial backend skeleton for VakaKodu",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "validate:cases": "node ../scripts/validate-case-files.js",
+    "check": "npm run validate:cases",
+    "test": "node --test src/services/caseSanitize.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "morgan": "^1.10.0"
+  }
+}

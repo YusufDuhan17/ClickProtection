@@ -1,0 +1,17 @@
+# Backend dependencies and environment
+backend/node_modules/
+backend/.env
+
+# Local identity and progress stores
+backend/src/data/users.json
+backend/src/data/viewer-progress.json
+backend/src/data/*.tmp
+backend/src/data/*.json.tmp
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS and editor
+.DS_Store
+Thumbs.db

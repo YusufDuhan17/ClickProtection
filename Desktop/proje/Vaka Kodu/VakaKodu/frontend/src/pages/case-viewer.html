@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dava Dosyası - Dedektif Nightmare</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/case-viewer.css">
+    <link rel="stylesheet" href="../css/index.css?v=20260814-1">
+    <link rel="stylesheet" href="../css/mobile.css">
+    <link rel="stylesheet" href="../css/luxury-case-viewer.css?v=20260813-4">
+</head>
+<body class="case-viewer-page">
+    <header id="main-header">
+        <div class="header-top">
+            <a href="./index.html" class="back-button">← Ana Sayfa</a>
+            <h1 id="case-title">Dava Dosyası</h1>
+            <div class="header-spacer"></div>
+        </div>
+        <p id="case-subtitle">Dosya No: <span id="case-number"></span></p>
+        <section class="case-command-deck" aria-label="Dedektif komuta masasi">
+            <div class="case-command-deck__top">
+                <div class="case-command-deck__intro">
+                    <p class="case-command-kicker">Operasyon Masası</p>
+                    <div class="case-command-headline-row">
+                        <h2 id="command-active-tab">Dosya Özeti</h2>
+                        <span id="command-case-status" class="case-command-pill">Yükleniyor</span>
+                    </div>
+                    <div class="case-command-summary" aria-label="Dosya özeti satırı">
+                        <span id="command-case-type" class="case-command-summary__item">Vaka Türü</span>
+                        <span id="command-location" class="case-command-summary__item">Konum</span>
+                        <span id="command-victim" class="case-command-summary__item">Maktul</span>
+                    </div>
+                </div>
+            </div>
+            <div class="case-command-metrics">
+                <article class="case-command-metric">
+                    <span class="case-command-metric__label">Notlar</span>
+                    <strong id="command-notes-stat" class="case-command-metric__value">-</strong>
+                </article>
+                <article class="case-command-metric">
+                    <span class="case-command-metric__label">Deliller</span>
+                    <strong id="command-evidence-stat" class="case-command-metric__value">0 / 0</strong>
+                </article>
+                <article class="case-command-metric">
+                    <span class="case-command-metric__label">Raporlar</span>
+                    <strong id="command-reports-stat" class="case-command-metric__value">0 / 0</strong>
+                </article>
+                <article class="case-command-metric">
+                    <span class="case-command-metric__label">Pano</span>
+                    <strong id="command-board-stat" class="case-command-metric__value">-</strong>
+                </article>
+            </div>
+        </section>
+        <nav id="main-nav">
+            <a href="#overview" class="nav-link active" data-tab="overview">Dosya Özeti</a>
+            <a href="#suspects" class="nav-link" data-tab="suspects">Şüpheliler</a>
+            <a href="#btk" class="nav-link" data-tab="btk">BTK 📞</a>
+            <a href="#conversations" class="nav-link" data-tab="conversations">Görüşmeler</a>
+            <a href="#adli-tip" class="nav-link" data-tab="adli-tip">Adli Tıp 🏥</a>
+            <a href="#evidence" class="nav-link" data-tab="evidence">Deliller</a>
+            <a href="#board" class="nav-link" data-tab="board">🕵️ Dedektif Panosu</a>
+            <a href="#notes" class="nav-link" data-tab="notes">Notlarım</a>
+            <a href="#solution-section" class="nav-link" data-tab="solution-section">Karar</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- DOSYA ÖZETİ -->
+        <section id="overview" class="tab-content active">
+            <div class="content-card" style="background: transparent; padding: 0; box-shadow: none;">
+                <div class="classic-newspaper">
+                    <div class="newspaper-title-wrapper">
+                        <div class="newspaper-meta-top">
+                            <span class="newspaper-date" id="newspaper-pub-date"></span>
+                            <span class="newspaper-volume" id="newspaper-volume"></span>
+                            <span class="newspaper-price">Aktif Dosya</span>
+                        </div>
+                        <div class="newspaper-title-main">Dava Dosyası</div>
+                        <div class="newspaper-subtitle-classic">Sahne, şüpheli ve delil akışı tek merkezde</div>
+                    </div>
+                    <hr class="newspaper-hr-top">
+                    <div class="newspaper-article-container">
+                        <div class="newspaper-main-story">
+                            <h1 class="newspaper-main-headline" id="newspaper-headline"></h1>
+                            <p class="newspaper-byline-text"><strong>Birim:</strong> Dedektif Ekibi | <strong>Konum:</strong> <span id="newspaper-location"></span></p>
+                            <div class="newspaper-main-image" id="newspaper-main-image"></div>
+                            <div class="newspaper-lead-text" id="case-summary"></div>
+                        </div>
+                        <div class="newspaper-side-column">
+                            <div class="newspaper-side-item newspaper-side-item--facts">
+                                <p class="newspaper-side-kicker">Dosya Kimliği</p>
+                                <h3 class="newspaper-side-title">Vaka Bilgileri</h3>
+                                <div class="newspaper-details-classic overview-fact-tags">
+                                    <div class="overview-fact-chip">
+                                        <span class="overview-fact-chip__label">Vaka No</span>
+                                        <strong id="case-number-overview" class="overview-fact-chip__value"></strong>
+                                    </div>
+                                    <div class="overview-fact-chip">
+                                        <span class="overview-fact-chip__label">Maktul</span>
+                                        <strong id="victim-name" class="overview-fact-chip__value"></strong>
+                                    </div>
+                                    <div class="overview-fact-chip overview-fact-chip--compact">
+                                        <span class="overview-fact-chip__label">Yaş</span>
+                                        <strong id="victim-age" class="overview-fact-chip__value"></strong>
+                                    </div>
+                                    <div class="overview-fact-chip">
+                                        <span class="overview-fact-chip__label">Meslek</span>
+                                        <strong id="victim-occupation" class="overview-fact-chip__value"></strong>
+                                    </div>
+                                    <div class="overview-fact-chip overview-fact-chip--wide">
+                                        <span class="overview-fact-chip__label">Vaka Türü</span>
+                                        <strong id="case-type" class="overview-fact-chip__value"></strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="newspaper-side-item newspaper-side-item--scene newspaper-side-item--scene-wide">
+                            <p class="newspaper-side-kicker">Sahne Notu</p>
+                            <h3 class="newspaper-side-title">Olay Yeri</h3>
+                            <div class="crime-scene-panel">
+                                <div class="crime-scene-panel__meta">
+                                    <span id="crime-scene-location-tag" class="crime-scene-panel__chip">Konum yükleniyor</span>
+                                    <span class="crime-scene-panel__chip crime-scene-panel__chip--accent">İlk inceleme</span>
+                                </div>
+                                <p id="crime-scene-highlight" class="crime-scene-highlight"></p>
+                                <p class="newspaper-side-text" id="crime-scene-description"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="reset-progress-section">
+                    <div class="reset-progress-header">
+                        <span class="reset-progress-icon">⚠️</span>
+                        <h3 class="reset-progress-title">İlerlemeyi Sıfırla</h3>
+                    </div>
+                    <p class="reset-progress-warning">Tüm açılmış görüşmeler, raporlar, deliller ve notlar silinir. Bu işlem geri alınamaz.</p>
+                    <button class="reset-progress-button" data-reset-progress>
+                        🔴 İlerlemeyi Sıfırla
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ŞÜPHELİLER -->
+        <section id="suspects" class="tab-content">
+            <div class="content-card">
+                <h2>Şüpheliler</h2>
+                <div id="suspects-list" class="suspects-grid"></div>
+                <div id="suspect-detail" class="suspect-detail-panel" style="display: none;">
+                    <button class="close-btn" data-action="close-suspect-detail" aria-label="Şüpheli detayını kapat">×</button>
+                    <div id="suspect-detail-content"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BTK (İletişim Kayıtları) -->
+        <section id="btk" class="tab-content">
+            <div class="content-card">
+                <h2> BTK - Bilgi Teknolojileri ve İletişim Kurumu</h2>
+                <div class="section-intel-summary" id="btk-section-summary"></div>
+                <div class="investigation-rail investigation-rail--btk">
+                    <div class="investigation-rail__intro">
+                        <p class="investigation-rail__eyebrow">İletişim Analizi</p>
+                        <p class="investigation-rail__lead">GSM kayıtları ve mesaj akışları için şüpheliyi seç, doğru gerekçeyi ver ve hattı aç.</p>
+                    </div>
+                    <div class="investigation-rail__stats">
+                        <span class="investigation-rail__chip">Şüpheli bazlı talep</span>
+                        <span class="investigation-rail__chip">Gerekçe doğrulaması</span>
+                        <span class="investigation-rail__chip">Kayıt açma akışı</span>
+                    </div>
+                </div>
+                <div id="btk-content">
+                    <div class="btk-suspect-selection">
+                        <h3>Şüpheli Seçimi</h3>
+                        <p>Hangi şüpheli hakkında iletişim kaydı talep ediyorsunuz?</p>
+                        <div id="btk-suspects-list" class="btk-suspects-grid"></div>
+                    </div>
+                    <div id="btk-request-form" style="display: none;">
+                        <h3 id="btk-request-title"></h3>
+                        <p id="btk-request-question" class="btk-question"></p>
+                        <div id="btk-request-options" class="btk-options"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ADLİ TIP -->
+        <section id="adli-tip" class="tab-content">
+            <div class="content-card">
+                <h2>🏥 Adli Tıp Kurumu</h2>
+                <p style="margin-bottom: 2rem; color: #1a1a1a; font-weight: 500;">Otopsi raporu ve fiziksel delil analizleri için talep sistemi. Doğru şüphenizi belirtin.</p>
+                <div class="section-intel-summary" id="adli-tip-section-summary"></div>
+                <div id="adli-tip-content">
+                    <div class="adli-tip-request-selection">
+                        <h3>Raporlar</h3>
+                        <p>Raporlara tıklayarak talep edin. Bir kez doğru cevaplayınca rapor açılır ve bir daha soru sorulmaz.</p>
+                        <div id="adli-tip-reports-list" class="adli-tip-reports-grid"></div>
+                    </div>
+                    <div id="adli-tip-request-form" style="display: none;">
+                        <h3 id="adli-tip-request-title"></h3>
+                        <p id="adli-tip-request-question" class="adli-tip-question"></p>
+                        <div id="adli-tip-request-options" class="adli-tip-options"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GÖRÜŞMELER (WhatsApp, Telefon) -->
+        <section id="conversations" class="tab-content">
+            <div class="content-card">
+                <h2>Görüşmeler ve Mesajlaşmalar</h2>
+                <div class="section-intel-summary" id="conversations-section-summary"></div>
+                <div id="conversations-tabs" class="conversations-tabs">
+                    <!-- Sekmeler buraya eklenecek -->
+                </div>
+                <div id="conversations-list"></div>
+            </div>
+        </section>
+
+        <!-- DELİLLER -->
+        <section id="evidence" class="tab-content">
+            <div class="content-card">
+                <h2>Delil Dosyaları</h2>
+                <div class="section-intel-summary" id="evidence-section-summary"></div>
+                <div class="investigation-rail investigation-rail--evidence">
+                    <div class="investigation-rail__intro">
+                        <p class="investigation-rail__eyebrow">Fiziksel Bulgular</p>
+                        <p class="investigation-rail__lead">Açılan delilleri incele, görsel ve açıklama hattını birlikte oku, sonra şüpheliyle bağ kur.</p>
+                    </div>
+                    <div class="investigation-rail__stats">
+                        <span class="investigation-rail__chip">Görsel delil kartları</span>
+                        <span class="investigation-rail__chip">Kilit açma akışı</span>
+                        <span class="investigation-rail__chip">Detay modalı</span>
+                    </div>
+                </div>
+                <div id="evidence-grid" class="evidence-grid"></div>
+            </div>
+        </section>
+
+        <!-- DEDEKTİF PANOSU -->
+        <section id="board" class="tab-content">
+            <div class="content-card deduction-board">
+                <div class="board-header">
+                    <div>
+                        <h2>🕵️ Dedektif Panosu</h2>
+                        <p class="board-subtitle">Şüpheliler, deliller ve bağlantıları bu panoda organize edin. Kartları sürükleyerek istediğiniz yere yerleştirin.</p>
+                    </div>
+                    <div class="board-actions">
+                        <button data-action="toggle-connection-mode" class="btn-secondary board-btn">🔗 Bağlantı Modu</button>
+                        <button data-action="clear-board" class="btn-secondary board-btn">🗑️ Panoyu Temizle</button>
+                    </div>
+                </div>
+                
+                <!-- Görsel Pano (Canvas Container) -->
+                <div id="visual-board-container" class="visual-board-container">
+                    <canvas id="connection-canvas" class="connection-canvas"></canvas>
+                    <div id="visual-board" class="visual-board">
+                        <!-- Şüpheli ve delil kartları buraya eklenecek (draggable) -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NOTLAR -->
+        <section id="notes" class="tab-content">
+            <div class="content-card">
+                <!-- Şüpheli Kartları -->
+                <div class="suspect-notes-container">
+                    <div class="section-header-modern">
+                        <h3>📌 Şüpheli Kartları</h3>
+                        <p class="section-description">Her şüpheli için notlarınızı yazabilir, gözlemlerinizi kaydedebilirsiniz.</p>
+                    </div>
+                    <div id="suspect-notes-list" class="suspect-notes-list deduction-board-grid">
+                        <!-- Şüpheli kartları buraya eklenecek -->
+                    </div>
+                </div>
+                
+                <!-- Bağlantı Notları -->
+                <div class="connection-notes-container">
+                    <div class="section-header-modern">
+                        <div class="section-header-title-row">
+                            <h3>🔗 Bağlantı Notları</h3>
+                            <button data-action="show-add-connection-modal" class="btn-secondary section-btn">+ Yeni Bağlantı Ekle</button>
+                        </div>
+                        <p class="section-description">Şüpheliler ve deliller arasındaki bağlantıları not edin.</p>
+                    </div>
+                    <div id="connection-notes-list" class="connection-notes-list">
+                        <!-- Bağlantı notları buraya eklenecek -->
+                    </div>
+                </div>
+                
+                <!-- Serbest Notlar -->
+                <div class="notes-container">
+                    <div class="notes-header">
+                        <h3>📝 Serbest Notlar</h3>
+                        <p class="notes-subtitle">Genel notlarınızı buraya yazabilirsiniz. Notlarınız otomatik olarak kaydedilecektir.</p>
+                    </div>
+                    <textarea id="notes-textarea" name="notes-textarea" placeholder="Buraya notlarınızı yazmaya başlayın..."></textarea>
+                    <div class="notes-actions">
+                        <button data-action="clear-notes" class="btn-secondary">Temizle</button>
+                        <button data-action="export-notes" class="btn-secondary">Dışa Aktar</button>
+                        <span class="notes-auto-save">💾 Otomatik kayıt aktif</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KARAR AŞAMASI -->
+        <section id="solution-section" class="tab-content solution-section">
+            <div class="content-card solution-card">
+                <div class="solution-header">
+                    <h2>KARAR AŞAMASI</h2>
+                    <p class="solution-subtitle">Tüm delilleri inceledikten sonra kararını ver, Dedektif.</p>
+                </div>
+                <section class="solution-briefing" aria-label="Karar brifingi">
+                    <div class="solution-briefing__intro">
+                        <p class="solution-briefing__eyebrow">Final Brifingi</p>
+                        <h3>Karardan önce dosyanı son kez toparla</h3>
+                        <p>Notların, bağlantıların ve açtığın deliller tek yerde özetlensin. Böylece karar ekranı sadece seçim değil, ikna edici bir kapanış raporu hissi versin.</p>
+                    </div>
+                    <div class="solution-briefing__grid">
+                        <article class="solution-briefing-card">
+                            <span class="solution-briefing-card__label">Hazırlık Durumu</span>
+                            <strong id="decision-readiness-status" class="solution-briefing-card__title">Dosya yeni açıldı</strong>
+                            <p id="decision-readiness-detail" class="solution-briefing-card__text">İlk teori için birkaç not ve bağlantı eklemek kararını güçlendirir.</p>
+                        </article>
+                        <article class="solution-briefing-card">
+                            <span class="solution-briefing-card__label">Delil Zinciri</span>
+                            <strong id="decision-evidence-status" class="solution-briefing-card__title">Henüz daraltılmadı</strong>
+                            <p id="decision-evidence-detail" class="solution-briefing-card__text">Şüpheli, delil ve rapor hattını bağladığında final daha net olur.</p>
+                        </article>
+                        <article class="solution-briefing-card">
+                            <span class="solution-briefing-card__label">Sıradaki En İyi Hamle</span>
+                            <strong id="decision-next-step" class="solution-briefing-card__title">Önce bir çalışma teorisi yaz</strong>
+                            <p id="decision-next-step-detail" class="solution-briefing-card__text">Notlarım ve Dedektif Panosu sekmeleri karar öncesi en güçlü iki araç.</p>
+                        </article>
+                    </div>
+                </section>
+                <div class="decision-preview-grid">
+                    <article class="decision-preview-card">
+                        <div class="decision-preview-top">
+                            <h3>Notlarım Özeti</h3>
+                            <button data-action="switch-tab-notes" class="decision-preview-link">Notlara Git</button>
+                        </div>
+                        <p id="decision-notes-preview" class="decision-preview-text">Notlarınızdan kısa bir özet burada görünecek.</p>
+                    </article>
+                    <article class="decision-preview-card">
+                        <div class="decision-preview-top">
+                            <h3>Dedektif Panosu Özeti</h3>
+                            <button data-action="switch-tab-board" class="decision-preview-link">Panoya Git</button>
+                        </div>
+                        <div id="decision-board-preview" class="decision-preview-text">Pano istatistikleri burada görünecek.</div>
+                    </article>
+                </div>
+                <section class="prosecutor-dossier" aria-label="Savcilik sunumu omurgasi">
+                    <div class="prosecutor-dossier__header">
+                        <div>
+                            <p class="prosecutor-dossier__eyebrow">Savcılık Sunumu</p>
+                            <h3>Kararını savunacak omurga</h3>
+                        </div>
+                        <span id="prosecutor-brief-score" class="prosecutor-brief-score">Hazırlanıyor</span>
+                    </div>
+                    <div id="prosecutor-brief-grid" class="prosecutor-brief-grid"></div>
+                </section>
+                <div class="solution-form-container">
+                    <div class="solution-warning">
+                        <div class="solution-warning-icon">⚠️</div>
+                        <div class="solution-warning-content">
+                            <strong>UYARI:</strong> Kararını verdikten sonra geri alamazsın. Tüm delilleri gözden geçirdiğinden emin ol.
+                        </div>
+                    </div>
+                    <div class="solution-menu-wrapper">
+                        <div class="solution-menu-card">
+                            <!-- Single killer selection (default for most cases) -->
+                            <div id="single-killer-selection" class="solution-menu-section">
+                                <div class="solution-menu-header">
+                                    <span class="solution-menu-icon">🎯</span>
+                                    <label for="killer-select" class="solution-label">Katil Seçimi</label>
+                                </div>
+                                <div class="solution-select-wrapper">
+                                    <select id="killer-select" name="killer-select" class="solution-select">
+                                        <option value="">-- Katili Seç --</option>
+                                    </select>
+                                </div>
+                                <div id="single-killer-cards" class="single-killer-cards" aria-label="Katil secim kartlari"></div>
+                            </div>
+                            <!-- Multiple killers selection (for conspiracy cases) -->
+                            <div id="multiple-killer-selection" style="display: none;" class="solution-menu-section">
+                                <div class="solution-menu-header">
+                                    <span class="solution-menu-icon">🔗</span>
+                                    <label class="solution-label">Komplo Üyeleri</label>
+                                </div>
+                                <p class="solution-menu-description">Bu vakada bir komplo söz konusu. Tüm suç ortaklarını seçmeniz gerekmektedir.</p>
+                                <div id="killer-checkboxes" class="killer-checkboxes">
+                                    <!-- Checkboxes will be populated here -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="solution-action-wrapper">
+                            <button data-action="submit-solution" class="btn-primary solution-btn">
+                                <span class="solution-btn-icon">⚖️</span>
+                                <span class="solution-btn-text">Kararı Gönder</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Dedektif Nightmare</p>
+    </footer>
+
+    <!-- MODAL (Uyarılar ve Çözüm) -->
+    <div id="modal-overlay" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <button class="modal-close" data-action="close-modal" aria-label="Modal kapat">×</button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- DELİL BULMACA MODALI -->
+    <div id="puzzle-modal-overlay" class="puzzle-modal-overlay" style="display: none;">
+        <div class="puzzle-modal-content">
+            <button class="puzzle-modal-close" data-action="close-puzzle-modal" aria-label="Bulmaca modalini kapat">×</button>
+            <div id="puzzle-modal-header"></div>
+            <div id="puzzle-modal-body"></div>
+            <div id="puzzle-modal-footer"></div>
+        </div>
+    </div>
+
+    <!-- BAĞLANTI EKLEME MODALI -->
+    <div id="connection-modal-overlay" class="modal-overlay" style="display: none;">
+        <div class="modal-content" style="max-width: 600px;">
+            <button class="modal-close" data-action="close-connection-modal" aria-label="Baglanti modalini kapat">×</button>
+            <div id="connection-modal-body">
+                <h3 style="color: #8b0000; margin-bottom: 1.5rem;">🔗 Yeni Bağlantı Ekle</h3>
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="connection-from-select" style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #333;">Kimden:</label>
+                    <select id="connection-from-select" name="connection-from-select" class="form-select" style="width: 100%; padding: 0.75rem; border: 2px solid #ddd; border-radius: 8px; font-size: 1rem;">
+                        <option value="">-- Şüpheli Seçin --</option>
+                    </select>
+                </div>
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="connection-to-select" style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #333;">Kime:</label>
+                    <select id="connection-to-select" name="connection-to-select" class="form-select" style="width: 100%; padding: 0.75rem; border: 2px solid #ddd; border-radius: 8px; font-size: 1rem;">
+                        <option value="">-- Şüpheli Seçin --</option>
+                    </select>
+                </div>
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="connection-note-text" style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #333;">Bağlantı Notu:</label>
+                    <textarea id="connection-note-text" name="connection-note-text" class="form-textarea" placeholder="Örn: Elif'i kıskanıyor, vasiyetten dolayı..." style="width: 100%; padding: 0.75rem; border: 2px solid #ddd; border-radius: 8px; font-size: 1rem; min-height: 100px; resize: vertical;"></textarea>
+                </div>
+                <div style="display: flex; gap: 1rem; justify-content: flex-end;">
+                    <button data-action="close-connection-modal" class="btn-secondary">İptal</button>
+                    <button data-action="save-connection" class="btn-primary">Kaydet</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ÇAPRAZ SORGULAMA MODALI -->
+    <div id="cross-examination-modal-overlay" class="modal-overlay" style="display: none;">
+        <div class="modal-content" style="max-width: 700px;">
+            <button class="modal-close" data-action="close-cross-examination-modal" aria-label="Capraz sorgu modalini kapat">×</button>
+            <div id="cross-examination-modal-body">
+                <!-- Modal içeriği JavaScript ile doldurulacak -->
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/legacy-case-bootstrap.js"></script>
+    <script src="../js/case-ui.js?v=20260814-2"></script>
+</body>
+</html>
+

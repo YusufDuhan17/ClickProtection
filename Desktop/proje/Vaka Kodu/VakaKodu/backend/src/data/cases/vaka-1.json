@@ -1,0 +1,3205 @@
+{
+  "slug": "vaka-1",
+  "title": "Yalıdaki Fırtına",
+  "summary": "SARIYER — Fırtınalı bir gecenin ardından Karam Yalısı'nda açılan bu dosya, dış dünyadan kopmuş bir mekanda yaşanan şüpheli ölümü konu alıyor. Yalıdaki sınırlı kişi halkası, aile içi gerilimler ve tam olarak açıklanamayan gece akışı soruşturmayı baştan karmaşık hale getiriyor. İlk bakışta kaza gibi görünen tablo, içerideki ilişkiler ve çelişkili anlatımlar nedeniyle daha dikkatli bir inceleme gerektiriyor.",
+  "coverImage": "",
+  "accessLevel": "public",
+  "sections": {
+    "fileSummary": {
+      "summary": "SARIYER — Fırtınalı bir gecenin ardından Karam Yalısı'nda açılan bu dosya, dış dünyadan kopmuş bir mekanda yaşanan şüpheli ölümü konu alıyor. Yalıdaki sınırlı kişi halkası, aile içi gerilimler ve tam olarak açıklanamayan gece akışı soruşturmayı baştan karmaşık hale getiriyor. İlk bakışta kaza gibi görünen tablo, içerideki ilişkiler ve çelişkili anlatımlar nedeniyle daha dikkatli bir inceleme gerektiriyor.",
+      "crimeScene": {
+        "description": "Karam Yalısı, geniş iç hacmi ve sınırlı geçiş noktalarıyla soruşturmayı kendi içinde kapatan bir olay alanı sunuyor. Gece boyunca içeride bulunan kişiler, aynı mekana farklı açılardan temas etmiş görünüyor ve bu durum sahnenin tek bir anlatıyla açıklanmasını zorlaştırıyor. Yalının düzeni, aile ilişkileri ve mekandaki hareket akışı birlikte değerlendirilmeden tablo netleşmiyor.",
+        "victimCondition": "Maktul Ziya Karam, pahalı bir ipek pijama takımı içindedir. Kafasının arkasında, mermer zemine çarpmanın etkisiyle oluşmuş büyük bir travma izi ve etrafında geniş bir kan gölü mevcuttur. Yüzüstü yatmaktadır ve elinde küçük bir porselen parçası sıkışmış haldedir.",
+        "objects": [
+          "Maktulün elinde (ölüm katılığıyla sıkışmış) küçük, kırık bir porselen parçası",
+          "Merdivenlerin üst sahanlığında (üçüncü kat) antika bir porselen vazo devrilmiş ve parçalanmış",
+          "Kütüphanede yarısı içilmiş bir viski bardağı",
+          "Kütüphanede boş bir su bardağı ve sürahi",
+          "Kütüphanede antika havan ve tokmak (Dr. Aras'ın eşyası)"
+        ]
+      },
+      "reports": [
+        {
+          "id": "autopsy-report",
+          "type": "autopsy",
+          "title": "🏥 Adli Tıp Raporu (Ön Otopsi)\n\nVaka No: İST-2025-001\n\nTarih: 09 Kasım 2025\n\nMaktul: Ziya Karam (72)",
+          "date": "09 Kasım 2025",
+          "victim": "Ziya Karam (72)",
+          "causeOfDeath": "Kardiyak aritmi ve kraniyal travma",
+          "details": "1. Ölüm Nedeni ve Zamanı\n\nÖlüm Nedeni: Kardiyak aritmi ve kraniyal travma.\n\nKesin Ölüm Zamanı: 23:38.\n\n2. Harici Bulgular (Vücut)\n\nMaktulün kafasının arkasındaki yaralanmalar, merdivenden düşme ile uyumludur.\n\nKafatasında çatlak ve iç kanama tespit edilmiştir.\n\nVücuttaki yaralanmaların büyük kısmı ölüm öncesi oluşmuştur.\n\n3. Toksikoloji ve Dahili Bulgular\n\nMide içeriğinde az miktarda alkol (viski) ve sindirilmemiş gıda parçaları bulunmuştur.\n\nKritik Bulgu: Kanda düşük-orta düzeyde Digoksin (0.8 ng/mL) tespit edilmiştir.\n\nBu miktar, normal tıbbi kullanım aralığında olsa da, toksik sınıra yakındır.\n\nMaktulün düzenli ilaç kullanım kayıtlarında Digoksin reçetesi bulunmamaktadır.\n\nHatırlatma: Sema Karam'ın ilaç dolabında Digoksin bulunduğu teyit edilmiştir.",
+          "timeOfDeath": "23:38",
+          "keyFinding": "ANAHTAR BULGU: Maktulün kafasındaki yaralanmalar düşme ile uyumludur, ancak kanda 0.8 ng/mL Digoksin bulunması ritim bozukluğu ihtimalini yükseltir. Bu seviye, özellikle stres ve alkolle birleştiğinde kalp ritmini bozabilir ve düşmeyi tetikleyebilir.\n\nKütüphanede bulunan su bardağı temizlenmiş görünmektedir; maktulün parmak izi yoktur, sadece dış yüzeyinde toz kalıntıları vardır.",
+          "conclusion": "SONUÇ: Ölüm 23:38'de gerçekleşmiştir. Digoksin kaynaklı aritmi, düşme için tetikleyici olabilir; travma ise ölümcül seyri hızlandırmıştır. Soruşturma, ilaç etkisi ile kazaya benzeyen düşmenin aynı zincirde olup olmadığını araştırmalıdır. Kesin fail, toksikoloji ve iletişim kayıtlarıyla birlikte değerlendirilecektir.",
+          "warning": true,
+          "warningMessage": "⚠️ UYARI: Bu rapor hassas tıbbi bilgiler ve şiddet içeren detaylar içermektedir. Devam etmek istiyor musunuz?"
+        },
+        {
+          "id": "lab-report",
+          "type": "laboratory",
+          "title": "🔬 Laboratuvar Raporu\n\nVaka No: İST-2025-001\n\nTarih: 09 Kasım 2025",
+          "date": "09 Kasım 2025",
+          "findings": [
+            {
+              "item": "Viski Bardağı (Kütüphane)",
+              "result": "İçerisinde alkol kalıntısı mevcuttur.\n\nZehir analizi negatif çıkmıştır."
+            },
+            {
+              "item": "Su Bardağı (Kütüphane)",
+              "result": "Bardak tamamen temizlenmiş görünmektedir.\n\nİç yüzeyinde herhangi bir kalıntı tespit edilememiştir.\n\nBardakta maktulün parmak izi tespit edilememiştir.\n\nSadece dış yüzeyinde çeşitli toz kalıntıları bulunmuştur."
+            },
+            {
+              "item": "Havan ve Tokmak (Kütüphane)",
+              "result": "Tokmak ve havan üzerinde çeşitli beyaz ve renkli toz kalıntıları bulunmuştur.\n\nKritik Bulgu: Bu kalıntılar arasında Digoksin tespiti yapılmıştır.\n\nAncak, raporda miktarın \"çok düşük\" olduğu ve \"kesin kanıt sayılamayacağı\", normal kullanımda da oluşabileceği not düşülmüştür."
+            },
+            {
+              "item": "Sema Karam'ın İlaç Dolabı (Digoksin Şişesi)",
+              "result": "Şişede 2-3 tablet eksik görünmektedir.\n\nŞişenin üzerinde birden fazla kişinin parmak izi tespit edilmiştir: Sema Karam (en fazla), Ziya Karam (maktul), Ayşe Yılmaz (temizlikçi) ve belirlenemeyen 1 iz.\n\nBelirlenemeyen parmak izi, ilaç dolabına erişimi olmaması gereken bir kişi için şüpheli. İlaç dolabı Sema'nın odasında olmasına rağmen, bu kişinin bir şekilde bu dolaba erişmiş olması gerekiyor."
+            },
+            {
+              "item": "Merdiven Korkulukları",
+              "result": "Korkuluklarda birçok farklı kişinin parmak izi tespit edilmiştir: Dr. Aras Bulut, Burak Demir, Elif Soykan, Mehmet Çelik (kahya), Ayşe Yılmaz (temizlikçi) ve birkaç belirlenemeyen iz.\n\nZamanlama net değildir; izler fırtına öncesi veya sonrası bırakılmış olabilir."
+            }
+          ]
+        },
+        {
+          "id": "weather-report",
+          "type": "external",
+          "title": "Meteoroloji Raporu",
+          "date": "08-09 Kasım 2025",
+          "findings": [
+            {
+              "item": "Fırtına Şiddeti",
+              "result": "08 Kasım 21:00'de başlayan fırtına, rüzgar hızı 120 km/s'a ulaşmıştır. Bu, son 50 yılın en şiddetli fırtınasıdır."
+            },
+            {
+              "item": "Elektrik Kesintisi",
+              "result": "21:15'te tüm bölgede elektrik kesilmiştir. Yalıda jeneratör devreye girmiştir ancak düzensiz çalışmıştır."
+            },
+            {
+              "item": "Yol Kapanması",
+              "result": "22:00'de yalıya giden özel yolda devrilen çınar ağacı nedeniyle yol tamamen kapanmıştır."
+            },
+            {
+              "item": "Deniz Yolu",
+              "result": "Sahil güvenlik, deniz yolunun fırtına nedeniyle tamamen kapalı olduğunu raporlamıştır."
+            }
+          ],
+          "description": "Masadaki viski bardağı, boş su bardağı, sürahi ve havan-tokmak aynı anda iki ayrı senaryoya işaret ediyor: rutin gece düzeni ve sonradan silinmiş bir temas. Özellikle su bardağının fazla temiz görünmesi, masaya biri tarafından bilinçli müdahale edildiği şüphesini güçlendiriyor."
+        }
+      ],
+      "description": "Kırık vazo parçalarında Elif, Dr. Aras ve maktule ait izler bulunuyor. Bu tek başına suç isnadı kurmuyor ama sahte eser hattı ile fiziksel temas hattının aynı nesnede kesiştiğini açık biçimde gösteriyor."
+    },
+    "suspects": [
+      {
+        "id": "sema-karam",
+        "firstName": "Sema",
+        "lastName": "Karam",
+        "age": 34,
+        "relation": "Maktulün Genç Eşi",
+        "description": "Yalının görünen hanımı ama son aylarda evin içinde giderek yalnızlaşmış biri. Kırgınlığıyla kontrol ihtiyacı aynı çizgide büyümüş durumda.",
+        "motive": "Evlilikte dışlanma, mirasın Elif'e kayacağı korkusu ve kendi hayatını kurma isteğinin Ziya tarafından bastırılması.",
+        "personality": "duygusal",
+        "statement": {
+          "date": "09 Kasım 2025, Saat 10:30",
+          "content": "Sabah Mehmet'in çığlığıyla uyandım. Aşağı indiğimde Ziya merdivenlerin dibindeydi. O sahneyi hâlâ taşıyorum.\n\nDün akşam yemekte herkesin önünde Elif'i övdü, koleksiyonun geleceğini ona bırakacağını söyledi. Masada duramadım; kalktım, odama çıktım. Koridorda son kez onu su bardağıyla kütüphaneye giderken gördüm. Masa düzgündü. Kapımı kapattım, sakinleştirici aldım. Sabaha kadar odadan çıkmadım.",
+          "questions": [
+            {
+              "question": "O gece odanızdan çıktınız mı?",
+              "answer": "Hayır. Yemeği yarıda bırakıp çıktım, sakinleştirici alıp yattım. Sabah kahyanın sesine kadar oradaydım."
+            },
+            {
+              "question": "İlaç dolabınızı son ne zaman kontrol ettiniz?",
+              "answer": "Birkaç gün önce kapağın aralık kaldığını fark ettim, önemsemedim. Ayşe odamı temizler, belki o bırakmıştır. O gece yalnızca sakinleştirici aldım."
+            },
+            {
+              "question": "Burak Demir ile aranız nasıldı?",
+              "answer": "Yeğen. Yalıya gelince birkaç kelime ederiz. Amcasıyla didişir, bana da dert yanardı. O kadar."
+            },
+            {
+              "question": "Mehmet Çelik'i neden aradınız?",
+              "answer": "Yemekten sonra Ziya için içim rahat etmedi. Mehmet'e 'odasında mı' diye sordum. Hat kötüydü, net anlaşamadık."
+            },
+            {
+              "question": "19:00 civarı bilinmeyen bir numara sizi aradı. Ne konuştunuz?",
+              "answer": "Saçma bir tehditti. Burak'la ilişkim varmış gibi konuştular. Umursamadım, yalan. Numarayı kaydedip kapattım."
+            }
+          ]
+        }
+      },
+      {
+        "id": "burak-demir",
+        "firstName": "Burak",
+        "lastName": "Demir",
+        "age": 31,
+        "relation": "Maktulün Mirasçısı Olan Yeğeni",
+        "description": "Borç baskısı altında ezilen, amcasının desteğini kaybettikçe daha dengesiz davranan mirasçı. Tehdit altında olduğu için neyi gizlediği kolay okunmuyor.",
+        "motive": "Kumar borçları, tefecilerin baskısı ve vasiyet değişirse tamamen çökme korkusu.",
+        "personality": "panik",
+        "statement": {
+          "date": "09 Kasım 2025, Saat 12:00",
+          "content": "Amcam son dönemde her karşılaşmamızda borçlarımı yüzüme vuruyordu. Yemekten sonra kütüphanede yardım istedim; tek kuruş vermeyeceğini, vasiyeti değiştirip her şeyi vakfa bırakacağını söyledi. Bağırdım, kapıyı çarptım, odama çıkıp içtim.\n\nGece tuvalete çıkınca koridorda Dr. Aras'la karşılaştım. Sonra odama döndüm. Amcamı öldürmedim. Ondan para isterdim, kızardım. Bu boyuta taşıyan ben değilim.",
+          "questions": [
+            {
+              "question": "Koridorda gördüğünüz karartıyı tarif eder misiniz?",
+              "answer": "Işıklar gidip geliyordu. Merdiven başında bir silüet vardı, erkek gibi duruyordu, hemen kayboldu. İşimi halledip odama döndüm. Sabah olay yerine en son gelenlerden biri bendim."
+            },
+            {
+              "question": "Arabanızın torpidosunda bir tehdit notu bulundu. Bunun hakkında ne diyeceksiniz?",
+              "answer": "Evet... dün sabah aslında camda gördüm. 'Amcan ödemezse sen ödersin. Yarına kadar 500 bin' yazıyordu. Korktum, torpidoya sıkıştırdım. Amcama söylemedim; zaten kızacaktı. Yazının tefecilerden geldiğine eminim."
+            },
+            {
+              "question": "Sema Hanım'ın kapısında parmak iziniz çıktı. O gece odasına girdiniz mi?",
+              "answer": "Girmedim. Amcam orada mı diye kapıya dokundum. İçeride olmayınca kütüphaneye indim."
+            },
+            {
+              "question": "Bilinmeyen numaradan gelen mesajları gördünüz mü?",
+              "answer": "Gördüm. 'Yarın son gün' diye yazıyorlardı. Süre istedim. Ne yapacağımı bilmiyordum."
+            }
+          ]
+        }
+      },
+      {
+        "id": "fatma-demir",
+        "firstName": "Fatma",
+        "lastName": "Demir",
+        "age": 29,
+        "relation": "Burak Demir'in Eşi, Maktulün Yeğeninin Karısı",
+        "motive": "Parayı seven kişilik, gizli ilişki (avukat ile), tehdit, miras, vasiyetname değişikliği, Ayşe'nin tehditleri",
+        "personality": "duygusal",
+        "statement": {
+          "date": "09 Kasım 2025, Saat 13:30",
+          "content": "Ziya Bey kibar görünürdü ama sertti. Burak'ın borçları için yardım istedim, geri çevirdi. 'Eşin mirası hak etmiyor' dedi. Serkan Bey de oradaydı, uyardı.\n\nFırtına gecesi kendi evimdeydim. Ayşe çaya çağırdı, biraz oturduk. Rüzgar artınca döndüm. Sabah haberi alınca yıkıldım.",
+          "questions": [
+            {
+              "question": "Serkan Yavuz ile neden tekrar görüştünüz?",
+              "answer": "Vasiyet değişirse Burak'ın payı eriyordu. Serkan Bey payların oynayacağını söyleyince endişelendim. Başka bir niyetim yoktu."
+            },
+            {
+              "question": "O gece Serkan'ı aramanızın sebebi neydi?",
+              "answer": "Ayşe gittikten sonra içim sıkıştı. Akıl almak istedim. Hat koptu, uzatamadık."
+            },
+            {
+              "question": "Ayşe ile ne konuştunuz? Saat konusunda ifadeler çelişiyor.",
+              "answer": "Çay içtik. O işten, ben borçtan bahsettim. Sema Hanım'la ilgili bir kuşkumu açtım, 'karışma' dedi. Saat 19:30 gibi geldiğini sanıyorum ama tam dakikayı tutturamam."
+            }
+          ]
+        }
+      },
+      {
+        "id": "elif-soykan",
+        "firstName": "Elif",
+        "lastName": "Soykan",
+        "age": 28,
+        "relation": "Sanat Danışmanı / \"Veliahtı\"",
+        "motive": "Kariyer hırsı, sahte eserlerin ortaya çıkması, maktulle profesyonel anlaşmazlık",
+        "personality": "mantiksal",
+        "statement": {
+          "date": "09 Kasım 2025, Saat 14:00",
+          "content": "Ziya Bey mentörümdü, aynı zamanda en çok zorlayan insandı. Yalıda bana küçük bir çalışma odası verdi. Dün akşam yemekte Sema Hanım'ın önünde beni 'veliaht' ilan etti; yerin dibine girdim. Üstüne benim bulduğum iki parçayı kendi adıyla tanıtmak istedi.\n\nGece çalışma odasına çekildim. Jeneratör aralıklarla çalışıyordu. Sabaha kadar oradaydım.",
+          "questions": [
+            {
+              "question": "Kütüphanedeki tartışmada ne oldu?",
+              "answer": "'Lütfen yapmayın, bu benim adım' dedim. 'Sanat dünyası acımasızdır' diye bağırdı. Ellerim titredi, odadan çıktım. Ondan sonra kapımı kilitledim."
+            },
+            {
+              "question": "Maktulün elindeki porselen parçası nedir?",
+              "answer": "Üçüncü kat sahanlığındaki vazo. Ziya 'Ming' derdi. Analizini yaptım, sahte çıktı. Dr. Aras da baktı. Ziya kabul etmedi, saklamamızı istedi."
+            },
+            {
+              "question": "Sahte evrak düzenlediğiniz iddiası doğru mu?",
+              "answer": "Hayır. Tefecilerle işim yok. Belgelerim yasal. Bu düpedüz iftira; 18:00'de de bilinmeyen bir numara aynı yalanı telefonla söyledi, kapattım."
+            },
+            {
+              "question": "Ayşe Yılmaz'ı neden aradınız?",
+              "answer": "Atölyede su sızıntısı olur mu diye. Hat kötüydü, malzeme sordum, netleşmedi."
+            },
+            {
+              "question": "Can Özkan aradığında ne dediniz?",
+              "answer": "Sahte eser sordu. Ming vazosu için 'evet, sahte, Ziya kabul etmedi' dedim. Hat kesilince kapattık. Başka bir şey uydurmadım."
+            }
+          ]
+        }
+      },
+      {
+        "id": "aras-bulut",
+        "firstName": "Aras",
+        "lastName": "Bulut",
+        "age": 45,
+        "relation": "Maktulün Sanat Danışmanı / Restoratörü",
+        "title": "Dr.",
+        "motive": "Geçmişteki sahte eser satışı skandalı, itibar kaybı, maktul tarafından tehdit edilme, akademik kariyerin yok olma riski",
+        "personality": "mantiksal",
+        "statement": {
+          "date": "09 Kasım 2025, Saat 16:30",
+          "content": "Ziya zordu. Saat 21:00 civarı kütüphaneye indim, Ming vazosunun sahte olduğunu söyledim. Dinlemedi. Eski defterleri açıp 'konuşursan yakarım' dedi. Atölyeme döndüm.\n\nGece havanımı unuttuğumu fark edip geri gittim. Koridorda Burak'ı Sema'nın kapısında gördüm. Kütüphane kilitliydi, içeriden boğuk bir ses geldi. Odama döndüm.",
+          "questions": [
+            {
+              "question": "Ziya sizi geçmişinizle tehdit edince ne yaptınız?",
+              "answer": "Karşılık vermedim. 'Bu gece bitirelim' dedim, atölyeye çıktım. Tartışmayı uzatmak istemedim."
+            },
+            {
+              "question": "Havan ve tokmak neden kütüphanedeydi?",
+              "answer": "Pigment göstermek için götürmüştüm. Kavgadan sonra unuttum. Geri almaya gittiğimde kapı kilitliydi."
+            },
+            {
+              "question": "İçeriden gelen ses nasıldı?",
+              "answer": "Boğuktu. 'Rahatsız etmeyin' gibi geldi, ya bağırdı ya inledi. Kapıyı zorlamadım."
+            },
+            {
+              "question": "20:00'de sizi arayan numarayı tanıyor musunuz?",
+              "answer": "Tanımıyorum. Eski bir skandalı yüzüme vurup üniversiteyle tehdit ettiler. Soğukkanlı cevap verip kapattım. O konu kapanmıştı."
+            }
+          ]
+        }
+      },
+      {
+        "id": "mehmet-kahya",
+        "firstName": "Mehmet",
+        "lastName": "Çelik",
+        "age": 58,
+        "relation": "Yalı Kahyası (20 Yıldır Çalışıyor)",
+        "personality": "mantiksal",
+        "statement": {
+          "date": "09 Kasım 2025, Saat 09:00",
+          "content": "Fırtına bastırmadan her şeyi kilitleyip lojmana geçtim. Ziya 'sen de dinlen' demişti. Gece jeneratör kesildi sandım, pencereler buğuluydu, yalıya girmedim.\n\nÇıkarken kütüphanede viski bardağı ve yanında fazla parlak, yeni silinmiş gibi bir su bardağı gördüm. Sabah döndüğümde o sahneyle karşılaştım.",
+          "questions": [
+            {
+              "question": "Ziya Bey'i son gördüğünüzde ne dedi?",
+              "answer": "'İyi geceler Mehmet' dedi. Lamba yanıyordu. Başka bir şey konuşmadık."
+            },
+            {
+              "question": "Ayşe ile aranız nasıldı?",
+              "answer": "İş arkadaşlığı. Birlikte çalışırız, hepsi bu."
+            },
+            {
+              "question": "Sema Hanım sizi arayınca ne söylediniz?",
+              "answer": "Ziya'yı merak etmişti. Hat kesiliyordu. Odada olduğunu söyleyebildim, uzatamadık."
+            }
+          ]
+        }
+      },
+      {
+        "id": "ayse-temizlikci",
+        "firstName": "Ayşe",
+        "lastName": "Yılmaz",
+        "age": 42,
+        "relation": "Yalı Temizlikçisi (5 Yıldır Çalışıyor), Fatma Demir'in Komşusu",
+        "motive": "Tefecilerle ilişki, finansal zorluklar, tehdit",
+        "personality": "panik",
+        "statement": {
+          "date": "09 Kasım 2025, Saat 11:00",
+          "content": "Fırtına gecesi lojmanda Fatma ile çay içtik. Borçtan, işten konuştuk. Saat 19:30 mu 19:45 mi, karıştı. Sabah o manzarayı görünce dizlerimin bağı çözüldü. Ekmek teknem burası.",
+          "questions": [
+            {
+              "question": "Sema Hanım'ın ilaç dolabında ne gördünüz?",
+              "answer": "Birkaç gün önce kapak aralıktı. Mavi etiketli Digoksin şişesini fark ettim. Elif Hanım'ı dolabın önünde bir şeye bakarken gördüm, beni fark etmedi. Kapatıp gittim."
+            },
+            {
+              "question": "Üniformanızın cebindeki reçete kimin?",
+              "answer": "Yerde buldum, çöpe mi atıldı diye bakacaktım. Sahibine sorayım derken cebimde unuttum. Sema Hanım'ın."
+            },
+            {
+              "question": "Anahtarlarınız neredeydi?",
+              "answer": "Dolapta unuttum. Acele çıktım. Mehmet Bey'de yedek var."
+            },
+            {
+              "question": "Elif sizi arayınca ne istedi?",
+              "answer": "Temizlik malzemesi sordu sanırım. Hat kötüydü."
+            },
+            {
+              "question": "Tefecilerle işiniz var mı?",
+              "answer": "Yok. Öyle işlere girmem. Korkarım, evet. Ama aracı değilim."
+            }
+          ]
+        }
+      },
+      {
+        "id": "can-ozkan",
+        "firstName": "Can",
+        "lastName": "Özkan",
+        "age": 52,
+        "relation": "Maktulün Meslektaşı",
+        "motive": "Müze itibarının korunması, sahte eser skandalı, Elif Soykan ile profesyonel rekabet, koleksiyon bağışı anlaşması",
+        "personality": "mantiksal",
+        "statement": {
+          "date": "09 Kasım 2025, Saat 18:00",
+          "content": "Ziya'yı gençliğimden beri tanırım. Koleksiyonu müzeye bağışlayacağını söylerdi. Elif'i veliaht ilan etmesi her şeyi değiştirdi. Dr. Aras arayıp sahte eser deyince Ziya'yı aradım, ulaşamadım. Elif'le kısa konuştum; sesi gergindi. Sabah ölüm haberini alınca hem dostumu hem müzenin geleceğini kaybetmiş gibi oldum.",
+          "questions": [
+            {
+              "question": "O gece evde miydiniz?",
+              "answer": "Evet. Fırtına şiddetliydi, çıkmadım. 23:15'te Aras'la tekrar konuştuk."
+            },
+            {
+              "question": "Sahte eser iddiasını ilk kimden duydunuz?",
+              "answer": "Aras'tan. Öncesinde bilmiyordum. Ming ve yeni Osmanlı parçasının sahte olduğunu söyledi."
+            },
+            {
+              "question": "Elif ile bağış anlaşması yüzünden aranız bozuldu mu?",
+              "answer": "Profesyonel rekabet vardı. Elif yetenekli ama deneyimsiz. Koleksiyonun ona kalması müzeyi zora sokardı. Kişisel bir husumet değil."
+            }
+          ]
+        }
+      },
+      {
+        "id": "serkan-yavuz",
+        "firstName": "Serkan",
+        "lastName": "Yavuz",
+        "age": 38,
+        "relation": "Maktulün Kişisel Avukatı ve Mali Müşaviri",
+        "motive": "Vasiyetname bilgisi, gizli ilişki (Fatma ile), tefecilerin tehditleri, finansal çıkar",
+        "personality": "mantiksal",
+        "statement": {
+          "date": "09 Kasım 2025, Saat 19:30",
+          "content": "Ziya'nın avukatı ve sırdaşıydım. Vasiyette Burak'ın payını azaltıp vakfa ağırlık vermek istiyordu. Fırtına gecesi imza için çağırdı. Kısa görüştük, yorgundu. Misafir odasında kaldım. Gece telefonlarım susmadı. Sabah kahyanın çığlığına uyandım.",
+          "questions": [
+            {
+              "question": "Can Özkan hatların çekmediğini söylüyor. Siz nasıl görüştünüz?",
+              "answer": "21:00 sularında Sema Hanım aradı, sözleşmeyi konuştuk. Benim hattım tuttu. Belki onun baz istasyonu farklıdır."
+            },
+            {
+              "question": "Fatma Demir ile ilişkiniz ne kadardı?",
+              "answer": "Eşinin mirası için birkaç kez geldi. İş konuştuk. Başka bir şey iddia edenler şantaj yapıyor."
+            },
+            {
+              "question": "19:30'daki bilinmeyen arama neydi?",
+              "answer": "Fatma'yı yüzüme vurdular, baroyla tehdit ettiler. Sesim titredi, inkar etmiyorum. 'Yarın ararız' deyip kapattılar. O gece odadan çıkmadım."
+            },
+            {
+              "question": "GPS'iniz 21:00'den sonra kaybolmuş.",
+              "answer": "Elektrik kesildi, hatlar düştü. Misafir odasındaydım. Baz istasyonu etkilenmiş olabilir."
+            },
+            {
+              "question": "Odadan çıktınız mı?",
+              "answer": "Bir kez, tuvalet için. Koridor karanlıktı. Kütüphane kapalıydı, ses yoktu. Döndüm."
+            }
+          ]
+        }
+      }
+    ],
+    "btk": {
+      "btkRecords": null,
+      "btkPuzzles": [
+        {
+          "suspectId": "sema-karam",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Yemekten sonra odasına çekildiğini ve Mehmet'i aradığını söylüyor. Bu iki beyanın zamanını netleştirmek için kayıtlar gerekir.",
+              "isCorrect": true
+            },
+            {
+              "text": "Miras gerilimi nedeniyle kimi aradığını görmek isteyebiliriz, ancak eldeki çelişki doğrudan belirli bir saat aralığını hedeflemiyor.",
+              "isCorrect": false
+            },
+            {
+              "text": "Elif ile gerilim yaşadığı biliniyor, fakat sadece genel mesaj trafiğini istemek somut bir zaman doğrulaması sağlamaz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Fırtına nedeniyle hat kalitesi tartışılabilir, ancak bu kayıt talebinin gerekçesini açıklamaz; sadece veriyi peşinen zayıflatır.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "burak-demir",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Tefeci tehdidi ve vasiyet tartışmasının aynı geceye denk geldiğini söylüyor. Zaman penceresini doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Alkollü olduğunu söylemesi şüphe yaratabilir, fakat tek başına hangi saat aralığının doğrulanacağını göstermiyor.",
+              "isCorrect": false
+            },
+            {
+              "text": "Sema ile özel teması olup olmadığını merak etmek mümkün, ancak bu talep eldeki olay saatine bağlanan somut bir çelişki sunmuyor.",
+              "isCorrect": false
+            },
+            {
+              "text": "Kütüphane kapısını kilitli bulduğunu söylemesi önemli olabilir, fakat BTK talebi için doğrudan bir görüşme veya zaman penceresi göstermiyor.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "fatma-demir",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Ayşe ile buluşma saatini net verdi, Ayşe'nin anlatımıyla küçük zaman farkı var. Çelişkiyi doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Serkan ile teması araştırılabilir, fakat bu gerekçe belirli bir çelişkili zaman penceresini değil genel merakı gösteriyor.",
+              "isCorrect": false
+            },
+            {
+              "text": "Eşinin miras baskısı motive açısından önemli olabilir, ancak tek başına BTK talebini haklı çıkaran somut bir iletişim çelişkisi oluşturmaz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Miras konuşması dikkat çekici olabilir, fakat hangi görüşmenin neyi doğrulayacağını göstermediği için talep gerekçesi zayıf kalır.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "elif-soykan",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Maktulle tartışma ve Can ile görüşme aynı geceye denk geliyor. Bu iki beyanın zaman çizelgesini doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Sahte eser iddiaları araştırılabilir, fakat bu haliyle olay gecesindeki belirli bir görüşme zincirini hedeflemiyor.",
+              "isCorrect": false
+            },
+            {
+              "text": "Sema ile gerilimin düzeyini görmek isteyebiliriz, ancak bu talep maktulle tartışma saatini doğrulayan doğrudan bir HTS ihtiyacı kurmuyor.",
+              "isCorrect": false
+            },
+            {
+              "text": "Tefeci hattı şüphe uyandırabilir, fakat olay gecesindeki somut görüşme sırasını açıklamadığı için tek başına yeterli olmaz.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "aras-bulut",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "23:00 civarı Burak'ı gördüğünü ve 00:00 civarı kütüphaneye döndüğünü söylüyor. Bu boşluğun konumunu doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Sahte eser tartışması önemli olabilir, ancak bu yaklaşım olay gecesindeki eksik saat aralığını doğrulamaktan uzak kalıyor.",
+              "isCorrect": false
+            },
+            {
+              "text": "Havanı kütüphanede unutmuş olması dikkat çekici, fakat BTK talebi için buna bağlanan net bir görüşme veya konum çelişkisi kurulmamış.",
+              "isCorrect": false
+            },
+            {
+              "text": "Koleksiyon baskısı motive tartışmasına girer, ancak zaman boşluğunu ölçen dar bir teknik talep kadar güçlü değildir.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "ayse-temizlikci",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Fatma ile görüşme saatini net verdi, Fatma'nın beyanıyla zaman farkı var. Bu çelişkiyi doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Reçetenin cebinde bulunması kayda değer, fakat hangi görüşmenin hangi çelişkiyi açıklayacağını tek başına göstermiyor.",
+              "isCorrect": false
+            },
+            {
+              "text": "Anahtarlarını unuttuğunu söylemesi şüpheli görünebilir, ancak somut bir zaman veya temas zincirine bağlanmadığı için BTK gerekçesi zayıftır.",
+              "isCorrect": false
+            },
+            {
+              "text": "İlaç dolabını açık gördüğünü söylemesi önemlidir, fakat bu tek başına hangi kaydın neden isteneceğini tarif etmez.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "ayse-yilmaz",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Fatma ile görüşme saatini net verdi, Fatma'nın beyanıyla zaman farkı var. Bu çelişkiyi doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Reçetenin cebinde bulunması kayda değer, fakat hangi görüşmenin hangi çelişkiyi açıklayacağını tek başına göstermiyor.",
+              "isCorrect": false
+            },
+            {
+              "text": "Anahtarlarını unuttuğunu söylemesi şüpheli görünebilir, ancak somut bir zaman veya temas zincirine bağlanmadığı için BTK gerekçesi zayıftır.",
+              "isCorrect": false
+            },
+            {
+              "text": "İlaç dolabını açık gördüğünü söylemesi önemlidir, fakat bu tek başına hangi kaydın neden isteneceğini tarif etmez.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "mehmet-kahya",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Lojmanda olduğunu söylüyor ve jeneratör kesintisini gördüğünü belirtiyor. Konum ve saatleri teyit etmek istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Maktulü son gören kişi olması önemlidir, fakat tek başına hangi görüşme veya baz kaydının isteneceğini netleştirmez.",
+              "isCorrect": false
+            },
+            {
+              "text": "Ayşe ile iş ilişkisinin boyutu araştırılabilir, ancak olay gecesindeki lojman alibisini doğrulayan teknik ihtiyaç kadar güçlü değildir.",
+              "isCorrect": false
+            },
+            {
+              "text": "Fırtına gecesi dönüş yapmış olabileceği düşünülebilir, fakat bunu destekleyen belirli bir beyan çelişkisi gösterilmediği için talep zayıf kalır.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "mehmet-celik",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Lojmanda olduğunu söylüyor ve jeneratör kesintisini gördüğünü belirtiyor. Konum ve saatleri teyit etmek istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Maktulü son gören kişi olması önemlidir, fakat tek başına hangi görüşme veya baz kaydının isteneceğini netleştirmez.",
+              "isCorrect": false
+            },
+            {
+              "text": "Ayşe ile iş ilişkisinin boyutu araştırılabilir, ancak olay gecesindeki lojman alibisini doğrulayan teknik ihtiyaç kadar güçlü değildir.",
+              "isCorrect": false
+            },
+            {
+              "text": "Fırtına gecesi dönüş yapmış olabileceği düşünülebilir, fakat bunu destekleyen belirli bir beyan çelişkisi gösterilmediği için talep zayıf kalır.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "serkan-yavuz",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Fatma ile görüşme içerik ve zamanını belirsiz bırakıyor. O geceki temas zincirini doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Vasiyet görüşmesi yaptığını biliyoruz, ancak bu gerekçe olay gecesindeki belirli iletişim penceresini hedeflemiyor.",
+              "isCorrect": false
+            },
+            {
+              "text": "Tefeci tehdidinden söz etmesi önemli olabilir, fakat hangi temasın doğrulanacağını göstermediği için tek başına yetersizdir.",
+              "isCorrect": false
+            },
+            {
+              "text": "Maktulle kısa görüşme yapmış olması dikkat çekici, ancak doğrudan Fatma hattıyla ilgili çelişkiyi açıklamaz.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "can-ozkan",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Aras ve Elif ile iki ayrı görüşme yaptığını söylüyor. Bu iki beyanın sırasını ve saatini netleştirmek istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Müze itibarı konusunda kaygılı olması anlaşılır, fakat bu tek başına o geceki görüşme sırasını doğrulayan dar bir gerekçe değildir.",
+              "isCorrect": false
+            },
+            {
+              "text": "Elif ile rekabeti araştırılabilir, ancak tüm mesajları istemek yerine belirli görüşme saatine odaklanmak daha güçlü olurdu.",
+              "isCorrect": false
+            },
+            {
+              "text": "Bağış anlaşması motivasyon tartışmasına girer, fakat BTK talebi için zaman ve kişi bazlı bir çelişki sunmaz.",
+              "isCorrect": false
+            }
+          ]
+        }
+      ]
+    },
+    "conversations": {
+      "whatsappConversations": [
+        {
+          "id": "whatsapp-001",
+          "title": "WhatsApp · 08 Kasım 2025, 18:30",
+          "date": "08 Kasım 2025, 18:30",
+          "participants": [
+            "Sema Karam",
+            "Elif Soykan"
+          ],
+          "messages": [
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Elif, Ziya ile konuştun mu?",
+              "time": "18:30"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Hayır Sema Hanım, neden sordunuz?",
+              "time": "18:32"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Akşam yemeğinde seni övdü durdu. 'Veliahtım' dedi. Bu ne demek biliyor musun?",
+              "time": "18:33"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Sema Hanım, lütfen yanlış anlamayın. Ben sadece kariyerim için çalışıyorum.",
+              "time": "18:34"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Kariyerin mi? Benim yerimi mi almaya çalışıyorsun?",
+              "time": "18:35"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Kocamı elimden almaya çalışmandan bıktım.",
+              "time": "18:37"
+            }
+          ]
+        },
+        {
+          "id": "whatsapp-002",
+          "title": "WhatsApp · 08 Kasım 2025, 19:45",
+          "date": "08 Kasım 2025, 19:45",
+          "participants": [
+            "Burak Demir",
+            "Bilinmeyen Numara"
+          ],
+          "messages": [
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Burak, yarın son gün. 500 bin. Amcan ödemezse sen ödersin.",
+              "time": "19:45"
+            },
+            {
+              "sender": "Burak Demir",
+              "senderName": "Burak",
+              "text": "Biraz daha zaman verin lütfen. Amcamla konuşacağım.",
+              "time": "19:46"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Yarın. Son şansın. Yoksa başına çok kötü şeyler gelir. Anladın mı?",
+              "time": "19:47"
+            },
+            {
+              "sender": "Burak Demir",
+              "senderName": "Burak",
+              "text": "Anladım. Yarın halledeceğim.",
+              "time": "19:48"
+            }
+          ]
+        },
+        {
+          "id": "whatsapp-003",
+          "title": "WhatsApp · 08 Kasım 2025, 20:15",
+          "date": "08 Kasım 2025, 20:15",
+          "participants": [
+            "Elif Soykan",
+            "Dr. Aras Bulut"
+          ],
+          "messages": [
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Dr. Aras, Ziya Bey ile sahte eserler hakkında konuştunuz mu?",
+              "time": "20:15"
+            },
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Aras",
+              "text": "Az önce indim. Dinlemedi. Yarın laboratuvar notunu bırakırım.",
+              "time": "20:16"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Yemekte herkesin içinde veliaht dedi. Sema Hanım kalktı gitti. Bu iş büyüyor.",
+              "time": "20:16"
+            },
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Aras",
+              "text": "Büyütmeyelim. Vazo sahte, o kadar. Ziya kabul etmezse tutanak tutarız.",
+              "time": "20:17"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Tamam. Ben odadayım. Bir şey olursa yazın.",
+              "time": "20:17"
+            }
+          ]
+        }
+      ],
+      "phoneCalls": [
+        {
+          "id": "phone-002",
+          "title": "GSM · 08 Kasım 2025, 21:05 · 15 Dakika",
+          "date": "08 Kasım 2025, 21:05",
+          "duration": "15 Dakika",
+          "participants": [
+            "Sema Karam",
+            "Serkan Yavuz"
+          ],
+          "report": "ÖNEMLİ DÖKÜM:",
+          "messages": [
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Serkan Bey, bu evlilik bitiyor. Ziya beni duymuyor. Boşanmak istiyorum.",
+              "time": "21:05"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Sema Hanım, sakin. Sözleşme var, acele etmeyin.",
+              "time": "21:06"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Yalı, koleksiyon... payım ne olacak? Elif'e her şeyi bırakırsa ben nerede kalacağım?",
+              "time": "21:08"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Yarın evrakları açarız. Bu gece imza var, Ziya yorgun. Şimdi yüzleşmeyin.",
+              "time": "21:10"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Yüzleşmeyeceğim. Odadayım. Sadece bilin istedim.",
+              "time": "21:12"
+            }
+          ]
+        },
+        {
+          "id": "phone-003",
+          "title": "GSM · 08 Kasım 2025, 23:15 · 8 Dakika 32 Saniye",
+          "date": "08 Kasım 2025, 23:15",
+          "duration": "8 Dakika 32 Saniye",
+          "participants": [
+            "Dr. Aras Bulut",
+            "Müze Müdürü Can Özkan"
+          ],
+          "report": "ÖNEMLİ DÖKÜM:",
+          "messages": [
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Dr. Aras",
+              "text": "Can, Ziya'nın koleksiyonundaki sahte eserler hakkında çok endişeliyim. Bu durumu kamuoyuna açıklamak zorunda kalabilirim.",
+              "time": "23:15"
+            },
+            {
+              "sender": "Müze Müdürü Can Özkan",
+              "senderName": "Can",
+              "text": "Aras, dikkatli ol. Bu çok büyük bir skandal olabilir. Ziya Bey'in itibarı...",
+              "time": "23:16"
+            },
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Dr. Aras",
+              "text": "Benim de itibarım söz konusu. Elif'in bahsettiği Ming vazosunun sahte olduğunu kanıtladım ama Ziya kabul etmiyor. (Sesinde hafif bir gerginlik var) Can, Ziya'yı az önce aradım ama telefonu açmadı. Belki uyuyor, bilmiyorum.",
+              "time": "23:17"
+            },
+            {
+              "sender": "Müze Müdürü Can Özkan",
+              "senderName": "Can",
+              "text": "Aras, sesin garip geliyor. İyi misin?",
+              "time": "23:18"
+            },
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Dr. Aras",
+              "text": "(Hızlıca) Evet, evet iyiyim. Sadece çok yorgunum. Yarın konuşuruz, iyi geceler.",
+              "time": "23:19"
+            }
+          ]
+        },
+        {
+          "id": "phone-005",
+          "title": "GSM · 08 Kasım 2025, 20:30 · 5 Dakika 45 Saniye",
+          "date": "08 Kasım 2025, 20:30",
+          "duration": "5 Dakika 45 Saniye",
+          "participants": [
+            "Mehmet Çelik",
+            "Eşi Fatma Çelik"
+          ],
+          "report": "ÖNEMLİ DÖKÜM:",
+          "messages": [
+            {
+              "sender": "Mehmet Çelik",
+              "senderName": "Mehmet",
+              "text": "Fatma, fırtına çok kötü. Lojmanda kalacağım, eve dönemem.",
+              "time": "20:30"
+            },
+            {
+              "sender": "Eşi Fatma Çelik",
+              "senderName": "Fatma",
+              "text": "Yalıda herkes duruyor mu? Ziya Bey yine bağırdı mı?",
+              "time": "20:31"
+            },
+            {
+              "sender": "Mehmet Çelik",
+              "senderName": "Mehmet",
+              "text": "Yemek yarıda kaldı. Elif ve doktorla eser konuşuldu, tansiyon yükseldi. Ben çıktım.",
+              "time": "20:32"
+            },
+            {
+              "sender": "Eşi Fatma Çelik",
+              "senderName": "Fatma",
+              "text": "Sen karışma. Kapıları kilitle, sabah konuşuruz.",
+              "time": "20:33"
+            }
+          ]
+        },
+        {
+          "id": "phone-006-elif",
+          "title": "GSM · 08 Kasım 2025, 18:00 · 1 dakika 48 saniye",
+          "date": "08 Kasım 2025, 18:00",
+          "duration": "1 dakika 48 saniye",
+          "participants": [
+            "Bilinmeyen Numara",
+            "Elif Soykan"
+          ],
+          "report": "",
+          "messages": [
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Elif Hanım. Sahte evraklarınız bizde. Polise gideriz, hapse girersiniz.",
+              "time": "18:00"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Kimsiniz siz? Numaranız da çıkmıyor. Bir daha aramayın.",
+              "time": "18:00"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Belgeler duruyor. İsterseniz yarın müze kapısında konuşuruz.",
+              "time": "18:01"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "İftira atıyorsunuz. Benim dosyam yasal, Ziya Bey'in işleri de yasal. Avukatıma gidiyorum, sizi de şikayet ederim.",
+              "time": "18:01"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Gidin. Bakalım kim inanacak.",
+              "time": "18:02"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Bu hattı kapatıyorum. Bir daha ararsanız kaydı savcılığa veririm.",
+              "time": "18:02"
+            }
+          ]
+        },
+        {
+          "id": "phone-006-sema",
+          "title": "GSM · 08 Kasım 2025, 19:00 · 2 dakika 05 saniye",
+          "date": "08 Kasım 2025, 19:00",
+          "duration": "2 dakika 05 saniye",
+          "participants": [
+            "Bilinmeyen Numara",
+            "Sema Karam"
+          ],
+          "report": "",
+          "messages": [
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Sema Hanım. Burak ile ilişkiniz var. Bunu herkese söyleriz, rezil olursunuz.",
+              "time": "19:00"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Kim? Burak mı? Yeğenle mi tehdit ediyorsunuz beni?",
+              "time": "19:00"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Fotoğraflar duruyor. Yalıda herkes duysun isterseniz.",
+              "time": "19:01"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Dinleyin. Bu evde her gün birileri bir şey uyduruyor. Burak'la aram yok, olmayacak da. İsteyen konuşsun.",
+              "time": "19:01"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Umursamıyorsunuz yani.",
+              "time": "19:02"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Umursayacak halim yok. Akşam yemeğine geç kaldım. Bu numarayı kaydediyorum, bir daha aramayın.",
+              "time": "19:02"
+            }
+          ]
+        },
+        {
+          "id": "phone-006-serkan",
+          "title": "GSM · 08 Kasım 2025, 19:30 · 2 dakika 40 saniye",
+          "date": "08 Kasım 2025, 19:30",
+          "duration": "2 dakika 40 saniye",
+          "participants": [
+            "Bilinmeyen Numara",
+            "Serkan Yavuz"
+          ],
+          "report": "",
+          "messages": [
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Serkan Bey. Fatma ile ilişkiniz var. Baro'ya gideriz, ruhsatınız biter.",
+              "time": "19:30"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Kimsiniz? Bu hattı nereden buldunuz?",
+              "time": "19:30"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Mesajlarınız duruyor. İsterseniz Ziya Bey'e de gideriz.",
+              "time": "19:31"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Durun. Durun bir saniye. Bu... bu doğru değil. Fatma müvekkil yakını, dosya konuşuyoruz.",
+              "time": "19:31"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Dosya mı. Sesiniz titriyor avukat bey.",
+              "time": "19:32"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Ne istiyorsunuz tam olarak? Para mı? Ben... ben şimdi dışarıdayım, bu saatte konuşamam.",
+              "time": "19:32"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Bu gece düşünün. Yarın aynı numaradan ararız.",
+              "time": "19:33"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Lütfen... lütfen Ziya'ya gitmeyin. Ben hallederim, bir yolunu bulurum.",
+              "time": "19:33"
+            }
+          ]
+        },
+        {
+          "id": "phone-006-aras",
+          "title": "GSM · 08 Kasım 2025, 20:00 · 1 dakika 55 saniye",
+          "date": "08 Kasım 2025, 20:00",
+          "duration": "1 dakika 55 saniye",
+          "participants": [
+            "Bilinmeyen Numara",
+            "Dr. Aras Bulut"
+          ],
+          "report": "",
+          "messages": [
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Dr. Aras. Sahte eser satışında siz de varsınız. Üniversiteye söyleriz, kariyeriniz biter.",
+              "time": "20:00"
+            },
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Aras",
+              "text": "Kim arıyor? Bu ne saçmalık.",
+              "time": "20:00"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Eski dosyanız duruyor. Ziya da biliyor. İsterseniz gazeteye gideriz.",
+              "time": "20:01"
+            },
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Aras",
+              "text": "O dosya kapandı. Bir daha o kelimeleri kullanırsanız avukatım sizi arar. Beni tehdit etmeyin.",
+              "time": "20:01"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Soğukkanlısınız. Bakalım yarın da öyle olacak mısınız.",
+              "time": "20:02"
+            },
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Aras",
+              "text": "Yarın laboratuvardayım. Sizinle işim yok. Bu hattı kapatıyorum.",
+              "time": "20:02"
+            }
+          ]
+        },
+        {
+          "id": "phone-009",
+          "title": "GSM · 08 Kasım 2025, 21:30 · 6 Dakika 45 Saniye",
+          "date": "08 Kasım 2025, 21:30",
+          "duration": "6 Dakika 45 Saniye",
+          "participants": [
+            "Yalı Sabit Telefonu",
+            "Bilinmeyen Numara (Prepaid Kart)"
+          ],
+          "report": "ÖNEMLİ DÖKÜM:",
+          "messages": [
+            {
+              "sender": "Bilinmeyen Numara (Tefeciler)",
+              "senderName": "Tefeci",
+              "text": "Evdeki herkesi dinliyoruz. Hepinizin sırlarını biliyoruz. (Tüm sırları sayar...) Hepsi bizde. Ziya ölürse miras size kalır, bize getirirsiniz. Yoksa herkese yayarız, polise gideriz.",
+              "time": "21:30"
+            },
+            {
+              "sender": "Yalı Telefonu",
+              "senderName": "Yalıdaki Kişi",
+              "text": "(Korkmuş, fısıltılı ses) Ne... ne delilleri? Kimsiniz siz?",
+              "time": "21:31"
+            },
+            {
+              "sender": "Bilinmeyen Numara (Tefeciler)",
+              "senderName": "Tefeci",
+              "text": "Hepinizi izliyoruz.",
+              "time": "21:32"
+            }
+          ]
+        },
+        {
+          "id": "phone-012",
+          "title": "GSM · 08 Kasım 2025, 22:30 · 1 dakika 12 saniye",
+          "date": "08 Kasım 2025, 22:30",
+          "duration": "1 dakika 12 saniye",
+          "participants": [
+            "Elif Soykan",
+            "Ayşe Yılmaz"
+          ],
+          "report": "Hat parazitli. Döküm kısmi.",
+          "messages": [
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Ayşe... atölye... su var mı?",
+              "time": "22:30"
+            },
+            {
+              "sender": "Ayşe Yılmaz",
+              "senderName": "Ayşe",
+              "text": "...duyamıyorum... lojmandayım...",
+              "time": "22:31"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Tamam... yarın.",
+              "time": "22:31"
+            }
+          ]
+        },
+        {
+          "id": "phone-013",
+          "title": "GSM · 08 Kasım 2025, 20:15 · 4 dakika 32 saniye",
+          "date": "08 Kasım 2025, 20:15",
+          "duration": "4 dakika 32 saniye",
+          "participants": [
+            "Fatma Demir",
+            "Serkan Yavuz"
+          ],
+          "report": "ÖNEMLİ DÖKÜM:",
+          "messages": [
+            {
+              "sender": "Fatma Demir",
+              "senderName": "Fatma",
+              "text": "Serkan, ben Fatma. Çok korkuyorum. Tefeciler beni tehdit ediyorlar.",
+              "time": "20:15"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Fatma, sakin ol. Ne oldu?",
+              "time": "20:16"
+            },
+            {
+              "sender": "Fatma Demir",
+              "senderName": "Fatma",
+              "text": "Ayşe... Ayşe bana bir şeyler söyledi. Çok korktum. Seni aramam gerektiğini düşündüm.",
+              "time": "20:17"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Ayşe mi? Ne söyledi?",
+              "time": "20:18"
+            },
+            {
+              "sender": "Fatma Demir",
+              "senderName": "Fatma",
+              "text": "(Sesinde gerginlik var) Şey... iş yerindeki sorunlarından bahsetti. Ama çok gergin görünüyordu. Bana bir şeyler anlattı ama fırtına yüzünden tam anlayamadım.",
+              "time": "20:19"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "(Hafif duraksar) Tamam... anladım. Sakin ol. Yarın konuşuruz. Fırtına çok şiddetli, şimdi dışarı çıkmak tehlikeli.",
+              "time": "20:20"
+            },
+            {
+              "sender": "Fatma Demir",
+              "senderName": "Fatma",
+              "text": "Tamam. İyi geceler Serkan.",
+              "time": "20:21"
+            }
+          ]
+        },
+        {
+          "id": "phone-014-ayse-fatma",
+          "title": "GSM · 08 Kasım 2025, 19:30 · 3 dakika 15 saniye",
+          "date": "08 Kasım 2025, 19:30",
+          "duration": "3 dakika 15 saniye",
+          "participants": [
+            "Ayşe Yılmaz",
+            "Fatma Demir"
+          ],
+          "report": "ÖNEMLİ DÖKÜM:",
+          "messages": [
+            {
+              "sender": "Ayşe Yılmaz",
+              "senderName": "Ayşe",
+              "text": "Fatma, ben Ayşe. Evine gelir misin? Çok önemli bir şey var, konuşmamız lazım.",
+              "time": "19:30"
+            },
+            {
+              "sender": "Fatma Demir",
+              "senderName": "Fatma",
+              "text": "Ayşe? Ne oldu? Şimdi mi? Fırtına başlamak üzere.",
+              "time": "19:31"
+            },
+            {
+              "sender": "Ayşe Yılmaz",
+              "senderName": "Ayşe",
+              "text": "Evet, çok önemli. Lütfen gel. İş yerindeki sorunlarım var, sana anlatmak istiyorum.",
+              "time": "19:32"
+            },
+            {
+              "sender": "Fatma Demir",
+              "senderName": "Fatma",
+              "text": "Tamam, geliyorum. 10 dakikaya oradayım.",
+              "time": "19:33"
+            }
+          ]
+        },
+        {
+          "id": "phone-014",
+          "title": "GSM · 08 Kasım 2025, 23:15 · 3 dakika 28 saniye",
+          "date": "08 Kasım 2025, 23:15",
+          "duration": "3 dakika 28 saniye",
+          "participants": [
+            "Mehmet Çelik",
+            "Sema Karam"
+          ],
+          "report": "Hat parazitli. Döküm kısmi.",
+          "messages": [
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Mehmet Bey... Ziya odada mı?",
+              "time": "23:15"
+            },
+            {
+              "sender": "Mehmet Çelik",
+              "senderName": "Mehmet",
+              "text": "...kütüphane... duyamıyorum...",
+              "time": "23:16"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Tamam... tamam.",
+              "time": "23:16"
+            }
+          ]
+        },
+        {
+          "id": "phone-015",
+          "title": "GSM · 08 Kasım 2025, 22:30 · 2 dakika 45 saniye",
+          "date": "08 Kasım 2025, 22:30",
+          "duration": "2 dakika 45 saniye",
+          "participants": [
+            "Can Özkan",
+            "Elif Soykan"
+          ],
+          "report": "Şiddetli fırtına paraziti nedeniyle görüşme içeriği kısmen anlaşılamamıştır. Sesler boğuk ve kesiktir.",
+          "messages": [
+            {
+              "sender": "Can Özkan",
+              "senderName": "Can",
+              "text": "Elif Hanım, ben Can Özkan. Ziya Bey'in koleksiyonundaki sahte eserler hakkında bilginiz var mı?",
+              "time": "22:30"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "(Parazitli) Can Bey? Ne... ne sahte eserleri? Fırtına yüzünden anlaşamıyorum.",
+              "time": "22:31"
+            },
+            {
+              "sender": "Can Özkan",
+              "senderName": "Can",
+              "text": "Dr. Aras bana söyledi. Ming vazosu ve Osmanlı eseri sahteymiş. Siz de biliyor muydunuz?",
+              "time": "22:32"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "(Parazitli, gergin) Ben... ben sadece Ming vazosunun sahte olduğunu söyledim. Ziya Bey kabul etmedi. Başka bir şey bilmiyorum. Fırtına çok kötü, yarın konuşalım.",
+              "time": "22:33"
+            },
+            {
+              "sender": "Can Özkan",
+              "senderName": "Can",
+              "text": "Tamam, yarın konuşuruz. İyi geceler.",
+              "time": "22:34"
+            }
+          ]
+        }
+      ],
+      "digitalLogs": null
+    },
+    "adliTip": {
+      "adliTipReports": null,
+      "adliTipPuzzles": [
+        {
+          "reportTypeId": "autopsy",
+          "question": "Adli Tıp Yetkilisi: \"Otopsi Raporu için birincil şüphenizi belirtin. Talep, ifadelere ve BTK bulgularına dayanmalıdır.\"",
+          "options": [
+            {
+              "text": "Kanda reçetesiz Digoksin bulunması ve su bardağının temizlenmiş görünmesi birlikte değerlendirilmeli. Aritminin düşmeden önce mi geliştiğini ve ölüm saatini netleştirmek istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Maktul merdivenden düşmüş görünüyor. Bu nedenle yalnızca dış travmayı inceleyip olayın ilaç etkisiyle başlamış olabileceğini şimdilik dışarıda bırakmak istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Ayşe'nin cebinde reçete bulunması onu doğrudan sorumlu yapar. Bu yüzden önce onun iletişim kayıtlarını isteyip otopsi bulgularını ikinci plana bırakmak istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Burak'ın tehdit alması olayın arkasında şiddet olabileceğini düşündürüyor. Ancak bu bilgi, maktulün kanındaki Digoksin ve ölüm mekanizmasını açıklamıyor.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "reportTypeId": "lab",
+          "question": "Adli Tıp Yetkilisi: \"Laboratuvar Analizi (Bardak, Havan vb.) için birincil şüphenizi belirtin.\"",
+          "options": [
+            {
+              "text": "Su bardağının temizlenmiş görünmesi, havan-tokmak üzerindeki düşük miktardaki Digoksin ve ilaç şişesindeki izler birlikte incelenmeli. Temas ve olası hazırlama zincirini doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Ayşe'nin tefecilerden talimat aldığı iddiası doğru kabul edilmeli. Bu nedenle laboratuvar bulgularını beklemeden bütün bardak ve havan izlerini ona bağlamak istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Sema'nın odasında Digoksin bulunması yeterli kanıttır. Bu yüzden yalnızca şişedeki parmak izlerini inceleyip temizlenmiş bardakla havanı karşılaştırmaya gerek olmadığını düşünüyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Burak'ın koridorda birini görmesi dikkat çekici. Ancak bu tanıklık, bardak ve havan üzerindeki kimyasal kalıntıların ne zaman bırakıldığını tek başına göstermez.",
+              "isCorrect": false
+            }
+          ]
+        }
+      ],
+      "reports": [
+        {
+          "id": "autopsy-report",
+          "type": "autopsy",
+          "title": "🏥 Adli Tıp Raporu (Ön Otopsi)\n\nVaka No: İST-2025-001\n\nTarih: 09 Kasım 2025\n\nMaktul: Ziya Karam (72)",
+          "date": "09 Kasım 2025",
+          "victim": "Ziya Karam (72)",
+          "causeOfDeath": "Kardiyak aritmi ve kraniyal travma",
+          "details": "1. Ölüm Nedeni ve Zamanı\n\nÖlüm Nedeni: Kardiyak aritmi ve kraniyal travma.\n\nKesin Ölüm Zamanı: 23:38.\n\n2. Harici Bulgular (Vücut)\n\nMaktulün kafasının arkasındaki yaralanmalar, merdivenden düşme ile uyumludur.\n\nKafatasında çatlak ve iç kanama tespit edilmiştir.\n\nVücuttaki yaralanmaların büyük kısmı ölüm öncesi oluşmuştur.\n\n3. Toksikoloji ve Dahili Bulgular\n\nMide içeriğinde az miktarda alkol (viski) ve sindirilmemiş gıda parçaları bulunmuştur.\n\nKritik Bulgu: Kanda düşük-orta düzeyde Digoksin (0.8 ng/mL) tespit edilmiştir.\n\nBu miktar, normal tıbbi kullanım aralığında olsa da, toksik sınıra yakındır.\n\nMaktulün düzenli ilaç kullanım kayıtlarında Digoksin reçetesi bulunmamaktadır.\n\nHatırlatma: Sema Karam'ın ilaç dolabında Digoksin bulunduğu teyit edilmiştir.",
+          "timeOfDeath": "23:38",
+          "keyFinding": "ANAHTAR BULGU: Maktulün kafasındaki yaralanmalar düşme ile uyumludur, ancak kanda 0.8 ng/mL Digoksin bulunması ritim bozukluğu ihtimalini yükseltir. Bu seviye, özellikle stres ve alkolle birleştiğinde kalp ritmini bozabilir ve düşmeyi tetikleyebilir.\n\nKütüphanede bulunan su bardağı temizlenmiş görünmektedir; maktulün parmak izi yoktur, sadece dış yüzeyinde toz kalıntıları vardır.",
+          "conclusion": "SONUÇ: Ölüm 23:38'de gerçekleşmiştir. Digoksin kaynaklı aritmi, düşme için tetikleyici olabilir; travma ise ölümcül seyri hızlandırmıştır. Soruşturma, ilaç etkisi ile kazaya benzeyen düşmenin aynı zincirde olup olmadığını araştırmalıdır. Kesin fail, toksikoloji ve iletişim kayıtlarıyla birlikte değerlendirilecektir.",
+          "warning": true,
+          "warningMessage": "⚠️ UYARI: Bu rapor hassas tıbbi bilgiler ve şiddet içeren detaylar içermektedir. Devam etmek istiyor musunuz?"
+        },
+        {
+          "id": "lab-report",
+          "type": "laboratory",
+          "title": "🔬 Laboratuvar Raporu\n\nVaka No: İST-2025-001\n\nTarih: 09 Kasım 2025",
+          "date": "09 Kasım 2025",
+          "findings": [
+            {
+              "item": "Viski Bardağı (Kütüphane)",
+              "result": "İçerisinde alkol kalıntısı mevcuttur.\n\nZehir analizi negatif çıkmıştır."
+            },
+            {
+              "item": "Su Bardağı (Kütüphane)",
+              "result": "Bardak tamamen temizlenmiş görünmektedir.\n\nİç yüzeyinde herhangi bir kalıntı tespit edilememiştir.\n\nBardakta maktulün parmak izi tespit edilememiştir.\n\nSadece dış yüzeyinde çeşitli toz kalıntıları bulunmuştur."
+            },
+            {
+              "item": "Havan ve Tokmak (Kütüphane)",
+              "result": "Tokmak ve havan üzerinde çeşitli beyaz ve renkli toz kalıntıları bulunmuştur.\n\nKritik Bulgu: Bu kalıntılar arasında Digoksin tespiti yapılmıştır.\n\nAncak, raporda miktarın \"çok düşük\" olduğu ve \"kesin kanıt sayılamayacağı\", normal kullanımda da oluşabileceği not düşülmüştür."
+            },
+            {
+              "item": "Sema Karam'ın İlaç Dolabı (Digoksin Şişesi)",
+              "result": "Şişede 2-3 tablet eksik görünmektedir.\n\nŞişenin üzerinde birden fazla kişinin parmak izi tespit edilmiştir: Sema Karam (en fazla), Ziya Karam (maktul), Ayşe Yılmaz (temizlikçi) ve belirlenemeyen 1 iz.\n\nBelirlenemeyen parmak izi, ilaç dolabına erişimi olmaması gereken bir kişi için şüpheli. İlaç dolabı Sema'nın odasında olmasına rağmen, bu kişinin bir şekilde bu dolaba erişmiş olması gerekiyor."
+            },
+            {
+              "item": "Merdiven Korkulukları",
+              "result": "Korkuluklarda birçok farklı kişinin parmak izi tespit edilmiştir: Dr. Aras Bulut, Burak Demir, Elif Soykan, Mehmet Çelik (kahya), Ayşe Yılmaz (temizlikçi) ve birkaç belirlenemeyen iz.\n\nZamanlama net değildir; izler fırtına öncesi veya sonrası bırakılmış olabilir."
+            }
+          ],
+          "warning": false
+        },
+        {
+          "id": "weather-report",
+          "type": "external",
+          "title": "Meteoroloji Raporu",
+          "date": "08-09 Kasım 2025",
+          "findings": [
+            {
+              "item": "Fırtına Şiddeti",
+              "result": "08 Kasım 21:00'de başlayan fırtına, rüzgar hızı 120 km/s'a ulaşmıştır. Bu, son 50 yılın en şiddetli fırtınasıdır."
+            },
+            {
+              "item": "Elektrik Kesintisi",
+              "result": "21:15'te tüm bölgede elektrik kesilmiştir. Yalıda jeneratör devreye girmiştir ancak düzensiz çalışmıştır."
+            },
+            {
+              "item": "Yol Kapanması",
+              "result": "22:00'de yalıya giden özel yolda devrilen çınar ağacı nedeniyle yol tamamen kapanmıştır."
+            },
+            {
+              "item": "Deniz Yolu",
+              "result": "Sahil güvenlik, deniz yolunun fırtına nedeniyle tamamen kapalı olduğunu raporlamıştır."
+            }
+          ],
+          "warning": false
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "id": "evidence-photo-001",
+        "type": "photo",
+        "title": "Merdivenler ve Ceset",
+        "description": "Maktul merdivenlerin dibinde yüzüstü yatıyor. Kafatasındaki ağır travma, sıradan bir düşmeden çok, başın arka kısmına inen sert bir darbe ihtimalini öne çıkarıyor. Kan dağılımı ve devrilme açısı, olayın tek bir hızlı hareketle bitmediğini düşündürüyor.",
+        "warning": true,
+        "warningMessage": "⚠️ UYARI: Bu fotoğraf şiddet içeren görüntüler içermektedir."
+      },
+      {
+        "id": "evidence-photo-007",
+        "type": "photo",
+        "title": "Üst Sahanlık - Kırık Vazo",
+        "description": "Üst sahanlıktaki antika vazo tek başına düşüp kırılmış gibi durmuyor. Parçaların saçılma biçimi, burada kısa ama sert bir temasın yaşandığını gösteriyor; olayın ilk kırılması merdivenden önce burada başlamış olabilir.",
+        "warning": false
+      },
+      {
+        "id": "evidence-photo-012",
+        "type": "photo",
+        "title": "Kütüphane - Maktulün Masası",
+        "description": "Masada duran viski bardağı, boş su bardağı, sürahi ve havan-tokmak aynı anda iki ayrı anlatıya işaret ediyor: bir yandan rutin gece düzeni, öte yandan sonradan silinmiş bir temas. Özellikle su bardağının çok temiz görünmesi, masaya bilinçli bir müdahale yapıldığını düşündürüyor.",
+        "warning": false
+      },
+      {
+        "id": "evidence-vase-pieces",
+        "type": "photo",
+        "title": "Vazo Parçaları - Parmak İzi Analizi",
+        "description": "Kırık vazoda Elif, Dr. Aras ve maktule ait izler bulunuyor. Bu tek başına suç isnadı kurmuyor ama sahte eser meselesiyle fiziksel temas hattının aynı nesnede kesiştiğini net biçimde gösteriyor.",
+        "warning": false
+      },
+      {
+        "id": "evidence-photo-019",
+        "type": "photo",
+        "title": "Sema Karam'ın İlaç Dolabı",
+        "description": "Dolaptaki Digoksin şişesinde eksik tabletler var. Çöpte bulunan boş sakinleştirici kutusu da ev içindeki ilaç akışını ayrı bir şüphe hattına taşıyor. Bu tek başına zehirleme kanıtı değil; ama 'kim hangi ilaca erişebildi' sorusunu kritik hale getiriyor.",
+        "warning": false
+      },
+      {
+        "id": "evidence-threat-note",
+        "type": "document",
+        "title": "Tehdit Notu",
+        "description": "Burak'ın aracına bırakılan not, borç baskısının soyut bir kaygı değil, fiili bir tehdit olduğunu gösteriyor. Parmak izi bulunmaması profesyonel bir korkutma çizgisine işaret ediyor; cinayet gecesindeki para baskısını dosyanın içine çok net sokuyor.",
+        "warning": false
+      },
+      {
+        "id": "evidence-hidden-phone",
+        "type": "physical",
+        "title": "Çöpte Bulunan Gizli Telefon",
+        "description": "Çöpte bulunan paralel hat telefonunun son aramaları silinmiş. Bu cihazın sadece iletişim aracı değil, iz bırakmadan yönlendirme yapmak için de kullanıldığını düşündürüyor. Fırtına gecesi yalı sabit hattıyla temas kurulduğu düşünüldüğünde, içeriden birinin dışarıyla temas kurduğu ihtimali açılıyor.",
+        "warning": false
+      },
+      {
+        "id": "evidence-will",
+        "type": "document",
+        "title": "Vasiyetname Taslağı",
+        "description": "Masadaki taslak, ev içindeki gerilimin teorik değil somut bir kırılma noktası olduğunu gösteriyor. Pay dağılımındaki değişiklik özellikle Burak, Sema ve Elif çizgisinde duygusal değil maddi bir kopuş yaratmış; bu yüzden dosyanın motive zincirinin en güçlü belgelerinden biri sayılıyor.",
+        "warning": false
+      }
+    ],
+    "crossExamination": {
+      "titleSuffix": "Çapraz Sorgu",
+      "questionText": "Bu şüpheli için en doğru sorgu yaklaşımı hangisi?",
+      "solvedLabel": "İpucu alındı",
+      "pendingLabel": "Sorgu bekliyor",
+      "wrongTitle": "❌ Sorgu başarısız",
+      "wrongApproachText": "Sorgu tonu nedeniyle şüpheli kapandı ve yeni bilgi vermedi.",
+      "wrongResultText": "Bu sorgudan ipucu alınamadı. Şüpheli savunmaya geçti.",
+      "completedFallbackText": "Bu şüpheliden alınan yanıt burada görüntülenir.",
+      "options": [
+        {
+          "approach": "agresif",
+          "text": "⚔️ Sorgu A: Sert gir. Kontrolü ele al. Kaçamak cevaplara izin verme, saat ve temasları netleştir."
+        },
+        {
+          "approach": "empatik",
+          "text": "🤝 Sorgu B: Sakinleş. Yanına çek. Korku, mahcubiyet ve baskı hattından konuştur."
+        },
+        {
+          "approach": "mantiksal",
+          "text": "🧩 Sorgu C: Tutarlılık testi. Beyanı kronolojiye oturt, boşluk verdiği yere kilitlen."
+        }
+      ],
+      "suspectResponses": {
+        "sema-karam": {
+          "default": "İlk günden beri herkes ilacı benim dolabımda bulduğu için bana aynı gözle bakıyor. Evet, Digoksin benim odamdaydı; ama o gece ben kendi sakinleştiricim dışında hiçbir şeye dokunmadım. Asıl canımı yakan şey şu: insanlar dolabın bana ait olmasını, o dolaba başkasının erişemeyeceği anlamına geldi sanıyor. Oysa o gece evde kimsenin sınırı gerçekten güvenli değildi."
+        },
+        "burak-demir": {
+          "default": "Borçlarım vardı, bunu saklamıyorum. Ziya ile para yüzünden de gerildim. Ama herkes şu hatayı yapıyor memur bey: sıkışmış olmakla öldürmüş olmak aynı şey değil. Koridorda gördüğüm gölgeyi başta tam anlatmadım, çünkü söylediklerim dağınıktı ve beni daha da şüpheli göstereceğini düşündüm. Şimdi dönüp bakınca, en büyük hatam o gece ne gördüysem onu olduğu gibi söylememekmiş."
+        },
+        "fatma-demir": {
+          "default": "Ayşe o akşam bana geldiğinde sesi normal değildi; kelimeleri başka şey söylüyor, yüzü başka şey anlatıyordu. Ben bu görüşmeyi küçültmeye çalıştım, çünkü o küçük zaman farkı büyürse Serkan'la olan hattım da büyüyecekti. Evet, korkuyordum. Ama korktuğum şey sadece tefeciler değildi; bir kere yanlış kapıyı açarsam her şeyin peş peşe çökeceğini de hissediyordum."
+        },
+        "elif-soykan": {
+          "default": "Ziya ile yıllardır kavga eder gibi konuşurduk; sanat dünyasında bazı insanlar bunu kişisel düşmanlık sanıyor. O gece de sesimi yükselttim, çünkü sahte eser meselesi artık taşıyamadığım bir yere gelmişti. Ama benim öfkem hep görünürdü; saklı çalışan bir öfke değildi. Şimdi dönüp baktığımda, beni asıl batıran şey kavga etmem değil, o kavgının üstüne herkesin beni doğal fail gibi okuması oldu."
+        },
+        "aras-bulut": {
+          "default": "Havanı kütüphanede unutmuş olmam bugünden bakınca korkunç görünüyor, biliyorum. Ama benim dağınıklığım ile birinin o aleti kullanmış olması aynı şey değil. 23:00 ile gece yarısı arasındaki boşluğu da ilk başta net anlatamadım; çünkü fırtınada herkes yer değiştiriyor, zaman hissi kayıyordu. Yine de bir şeyi açık söyleyeyim: o gece kütüphaneye döndüğümde ortamın doğal dağınıklığı ile elle kurulmuş dağınıklık arasında bir fark hissettim."
+        },
+        "ayse-temizlikci": {
+          "default": "Ben Fatma'ya giderken yardım ister gibi konuştum, çünkü doğrudan söylersem kendi başıma da iş açılacağını biliyordum. O görüşmenin saatini net verdim, çünkü hayatımda ilk kez gerçekten yanlış kişiye yanlış bilgi bırakmış olabileceğimi hissettim. Herkes bana neden hemen açık açık anlatmadın diye kızıyor; haklılar. Ama o akşam konuştuğum her kelime, korkudan yarım çıkıyordu."
+        },
+        "ayse-yilmaz": {
+          "default": "Ben Fatma'ya giderken aslında dert anlatmıyordum; yük boşaltıyordum. Söylediklerimin nereye kadar gideceğini o anda ben de bilmiyordum. Sonradan fark ettim ki o küçük konuşma, evin içindeki herkesten daha ağır bir kapıyı aralamış. Bana dönüp herkes aynı şeyi soruyor: Neden daha erken, daha açık konuşmadın? Çünkü o gece kimseye tam güvenemiyordum, kendime bile."
+        },
+        "mehmet-kahya": {
+          "default": "Ben yıllardır o evin düzenini bilirim; hangi anahtar nereye gider, kim hangi kapıdan geçer, hepsi bendedir. O yüzden bugün dönüp herkesin o düzeni bana karşı delil gibi kullanması ağır geliyor. Lojmanda kaldığımı söyledim, çünkü gerçekten oradaydım. Ama şu da doğru: o evin açıklarını benden iyi bilen çok az kişi vardı ve ben bazı açıkların bu kadar tehlikeli hale geldiğini çok geç fark ettim."
+        },
+        "mehmet-celik": {
+          "default": "Fırtına yüzünden orada burada koşturdum, jeneratör, kapılar, hizmet hattı... Hepsi aynı anda başıma yıkıldı. Şimdi herkes benden net dakika istiyor; o anların çoğunu ben bile saat gibi hatırlamıyorum. Ama bir şeyi biliyorum: o gece evde olan dağınıklığın bir kısmı doğaldı, bir kısmı ise sonradan göze batsın diye bırakılmış gibiydi. Ben bunu ilk anda söylemedim, çünkü kendi ihmâlim de ortaya çıkacaktı."
+        },
+        "serkan-yavuz": {
+          "default": "Fatma ile o konuşmayı küçük göstermeye çalıştım, çünkü içeriğini olduğu gibi açarsam panik zincirinin nereye uzandığı da açılacaktı. Evet, o gece tefeci korkusu gerçekti; ama benim korkum sadece onlardan ibaret değildi. Bir anda herkesin sırrı aynı evin içinde dolaşmaya başladı ve ben o baskıda hangi cümlenin beni batıracağını seçemez hale geldim. Bu yüzden bazı şeyleri eksik, bazı şeyleri yuvarlak anlattım."
+        },
+        "can-ozkan": {
+          "default": "Benim derdim o gece cinayet değildi; önce koleksiyonun içinden taşan sahte eser hattıydı. Aras ve Elif'le yaptığım konuşmaları net sıraya koyamamam da bundan. Birinin yalan söylediğini hissediyordum ama hangisinin neyi sakladığını ayırmak kolay değildi. Şimdi dönüp bakınca, benim hatam o gece duyduğum bilgiyi 'sanat krizi' diye okuyup fazla dar bir çerçevede bırakmamış."
+        }
+      }
+    },
+    "decisionBoard": {
+      "caseNumber": "İST-2025-001",
+      "date": "09 Kasım 2025",
+      "location": "Karam Yalısı, Sarıyer (Özel Mülk / Müze)",
+      "caseType": "Şüpheli Ölüm (Kod: Cinayet şüphesi)",
+      "victim": {
+        "name": "Ziya Karam",
+        "age": 72,
+        "occupation": "Ünlü Sanat Koleksiyoneri ve İş Adamı"
+      },
+      "secondaryVictim": null,
+      "officialRecords": null,
+      "solution": {
+        "killer": "Fatma Demir ve Serkan Yavuz (Komplo)",
+        "method": "Aşama 0: Tefeci baskısı ve bilgi sızıntısı (gün öncesi - 19:30)\nBu cinayet gece doğmadı; önce bir korku hattı kuruldu. Ayşe'nin tefeci baskısı altında olması ve Fatma'nın gizli ilişkisi nedeniyle köşeye sıkışması, planın ilk psikolojik zeminini oluşturdu. Ayşe'nin Mehmet'in lojmanındaki vazoda saklanan yedek anahtar bilgisini Fatma'ya taşıması, suçun kapısını fiziksel olarak açan ilk hamleydi.\n\nAşama 1: Planın iki kişilik hale gelmesi (19:30-20:15)\n19:30'daki Ayşe-Fatma görüşmesi sıradan komşu ziyareti gibi görünse de, dosyanın gerçek başlangıcıdır. Burada anahtar bilgisi aktarılır. 20:15'te Fatma'nın Serkan'la yaptığı gergin telefon konuşması, bu bilginin sadece paylaşılmadığını, artık kullanılmak üzere devreye sokulduğunu gösterir. Görüşme dışarıya 'tefeci korkusu' diye anlatılır; içerikte ise yalıya nasıl girileceği ve gece neyin fırsat vereceği konuşulur.\n\nAşama 2: Yalıya sessiz giriş ve ilaç temini (22:00-22:25)\nFırtına gecesi ortam gürültülü ve görüş zayıftır; bu da sessiz hareket için doğal örtü oluşturur. Serkan, Mehmet'in lojmanından anahtarı alıp yalıya girer. Hedef doğrudan Ziya değil, önce öldürme aracıdır: Sema'nın odasındaki ilaç dolabından Digoksin alınır. Bu adım, suçun kaba kuvvet değil hazırlıklı zehirleme olduğunu kesinleştirir.\n\nAşama 3: Zehrin hazırlanması ve servis edilmesi (22:25-23:10)\nSerkan, kütüphanede Dr. Aras'ın havan ve tokmağını kullanarak Digoksin'i öğütür. Bu seçim tesadüfi değildir; hem sessizdir hem de hazır bulunan eşyalar kullanıldığı için şüphe başka kişilere sıçrayabilir. Hazırlanan karışım Ziya'nın su bardağına aktarılır. Bu noktada Fatma'nın rolü fiziksel uygulama değil, planın işlemesini sağlayan koordinasyon ve güvence hattıdır; Serkan ise fiili uygulamayı üstlenmiştir.\n\nAşama 4: Ölümün düşme gibi gösterilmesi (23:10-23:38)\nZiya zehirli suyu içtikten sonra klinik bozulma başlar. Kalp ritmi bozulunca ölümün doğal mı, düşme mi, yoksa ani kriz mi olduğu ilk bakışta ayrıştırılamayacak bir ortam oluşur. 23:38'de ölüm merdiven düşmesi görüntüsü içinde görünür hale gelir. İşte planın kilidi burada çalışır: öldürücü mekanizma bardaktadır, ama ilk görünen sonuç düşmedir.\n\nAşama 5: Delil karartma ve şüphe dağıtma (ölüm sonrası dakika aralığı)\nSerkan su bardağını temizler; böylece zehirin taşındığı kap fiziksel olarak neredeyse nötr hale getirilir. Havan ve tokmağın kütüphanede bırakılması, Dr. Aras hattını gereksiz biçimde şişirir. Ming vazosunun kasıtlı kırılması ise olay yerini çok aktörlü kavga/sapma alanına çevirir. Yani ölüm tek başına yetmez; ölüm sonrası sahne de ayrıca kurulmuştur.\n\nAşama 6: Soruşturmanın çözüm hattı\nDosya, 'kim kavga etti?' diye değil, 'kim anahtara ulaştı, kim ilaca erişti, kim bardağı temizledi, kim saati yalan söyledi?' diye okununca açılır. BTK zaman çelişkileri, anahtar bilgisi, Digoksin şişesi, temizlenmiş bardak ve sahneleme izleri tek hatta birleşince, Fatma'nın planlayıcı ve kolaylaştırıcı, Serkan'ın ise uygulayıcı olduğu iki ayaklı komplo netleşir.",
+        "motive": "Bu dosyada motivasyon tek çizgili değildi. Fatma için mesele hem tefeci baskısından kurtulmak hem de gizli ilişkinin ortaya çıkması halinde çökebilecek hayatını korumaktı. Serkan için bu ilişki, finansal çıkar ve Ziya'nın denetiminden kurtulma arzusu birlikte çalıştı. İkisini cinayete götüren şey yalnızca para değildi; tehdit altında sıkışmışlık, yakalanma korkusu ve 'bu gece çözülmezse yarın her şey daha kötü olacak' paniğiydi.",
+        "scenario": "Bu dosyanın ilk kırılması cinayet anında değil, akşam üstü bilgi aktarımında yaşandı. Ayşe Yılmaz, tefeci baskısının ağırlığı altında Fatma'ya Mehmet'in lojmanındaki yedek anahtar bilgisini verdiğinde, yalı artık dışarıdan girilebilir hale gelmiş oldu. Bu bilgi kendi başına masum değildi; çünkü birkaç saat sonra Fatma'nın Serkan'la yaptığı gergin telefon görüşmesinde ikinci bir işlev kazandı. Böylece sıradan görünen iki konuşma, ölüm gecesinin gizli omurgasına dönüştü.\n\nGece ilerledikçe yalıdaki herkes kendi küçük gerilimiyle uğraşıyordu: miras baskısı, tefeci korkusu, eski skandallar, sanat kavgası, aile kırgınlıkları. Cinayeti görünmez yapan şey tam olarak buydu. Serkan bu kaosun içinden sessiz hattı seçti. Fırtına gürültüsünü kullanarak lojmana yöneldi, yedek anahtarı aldı ve içeri girdi. Ardından Sema'nın odasından Digoksin'i temin etti; bu andan itibaren dosya bir kavga veya ani öfke hattından çıkıp önceden düşünülmüş zehirleme hattına girdi.\n\nKütüphanede hazırlanan karışım, Ziya'nın su bardağına aktarıldığında ölüm artık saat meselesi haline gelmişti. Ama plan sadece öldürmek değildi; ölüme giden hattı görünmez kılmaktı. Bu yüzden bardak temizlendi, havan-tokmak yerinde bırakıldı, Ming vazosu kırıldı. Her parça başka bir kişiyi daha şüpheli gösterecek şekilde konumlandırıldı. Yalıdaki herkesin o gece bir şey görmesi, aslında failin en çok istediği şeydi; çünkü çok sayıda yarım bilgi, tek bir temiz gerçeğin önüne geçer.\n\nSonunda soruşturma olay yerini değil kronolojiyi kazandı. Saatler, görüşmeler, anahtar, ilaç, bardak ve sahneleme bir araya getirildiğinde gerçek ortaya çıktı: Fatma, planın kapısını açtı ve yön verdi; Serkan içeri girip Digoksin'i hazırladı, bardağa koydu ve sonrasında delilleri dağıttı. Görünen kaosun arkasında aslında çok sakin, çok hesaplı ve iki kişilik bir suç ortaklığı vardı.",
+        "confession": "Fatma Demir: Başta kendime bunun cinayet olmadığını söyledim. Ayşe'den anahtar bilgisini aldığımda bunu yalnızca 'bir güvence' gibi düşündüm; sanki bilgi taşımakla suç işlemiyormuşum gibi davranmak istedim. Oysa biliyordum, bu bilgi yanlış kişiye gittiğinde bir kapı açılacaktı. Serkan'la konuşurken sesim titriyordu; korktuğum şey sadece tefeciler değildi, yakalanırsak hepimizin hayatının biteceğini de hissediyordum. Yine de durmadım. Anahtarın yerini ona ben söyledim. O gece yalıya kendi elimle girmedim belki ama Serkan'ın içeri girmesini mümkün kılan kişi bendim. Daha sonra her şeyi 'sadece korkuyordum' diye açıklamaya çalıştım ama gerçeği biliyorum: korku beni masum yapmadı, sadece suçun planlayıcı tarafına dönüştürdü.\n\nSerkan Yavuz: Ben bu işi bir anda yapmadım; her adımı önceden tarttım. Anahtarı alıp içeri girdiğimde artık geri dönüş olmadığını biliyordum. Sema'nın odasından Digoksin'i aldım, kütüphanede havan ve tokmakla ezdim, suya karıştırdım. O anda mesele Ziya'nın ölmesi kadar, ölümün nasıl okunacağıydı. Bardak temizlendiği anda delilin dili kesilecekti; vazoyu kırdığımda ise herkes başka bir yere bakacaktı. Ben tam olarak bunu istedim. Ölüm düşme gibi görünsün, zehir arka planda kalsın, şüpheler yalı içindeki gerilimlere dağılsın... Plan buydu. Şimdi dönüp baktığımda en büyük yanılgım, çok sayıda sahte iz bırakınca gerçeğin hiç bulunmayacağını sanmamdı. Oysa bazen en fazla dağıtılan sahne, en fazla planlanmış sahnedir.",
+        "finalNews": "MUĞLA - Karam Yalısı'ndaki şüpheli ölüm dosyasında karar açıklandı. Mahkeme, Ziya Karam'ın ölümünün ani düşme veya doğal kriz olarak açıklanamayacağına; yedek anahtar erişimi, Digoksin temini, temizlenmiş bardak bulgusu ve BTK zaman çelişkileri birlikte okunduğunda cinayetin iki kişilik komplo halinde işlendiğine hükmetti.\n\nGerekçeli kararda, Fatma Demir'in Ayşe Yılmaz'dan aldığı anahtar bilgisini Serkan Yavuz'a aktarmasının suçun başlangıç halkası olduğu, Serkan'ın ise gece yalıya girip ilacı temin ederek zehirlemeyi fiilen uyguladığı belirtildi. Mahkeme, ölüm sonrası bardak temizleme ve Ming vazosu kırma hamlelerini delil karartma ve şüphe dağıtma eylemi olarak değerlendirdi.\n\nKararda ayrıca, olay yerindeki dağınık şüphe görünümünün gerçeği gizlemek amacıyla özellikle üretildiği vurgulandı. Dr. Aras'ın havan-tokmağı, Sema'nın ilaç dolabı ve koridor silüeti gibi unsurların tek başına fail göstermediği; ancak sahte izler ayıklandığında anahtar, ilaç ve bardak hattının doğrudan Fatma-Serkan ortaklığına çıktığı ifade edildi.\n\nMahkeme heyeti son cümlede, 'Bu dosya öfke patlamasıyla değil, erişim bilgisi, zehir temini ve sahneleme adımlarının ardışık okunmasıyla çözülmüştür' değerlendirmesine yer verdi.",
+        "keyEvidence": [
+          "Fatma'nın Ayşe ile görüşme saatine dair yalanı: 19:30 çağrısı ile ifade saatleri çakışmıyor.",
+          "Ayşe-Fatma hattında yedek anahtar bilgisinin aktarılması: suçun fiziksel giriş kapısı burada açılıyor.",
+          "20:15 Fatma-Serkan görüşmesindeki gergin ton: bilgi paylaşımının rastgele değil operatif olduğuna işaret ediyor.",
+          "Sema'nın ilaç dolabındaki Digoksin şişesi ve dış erişim izi: ilaca içeriden değil anahtarla ulaşıldığını düşündürüyor.",
+          "Kütüphanedeki havan-tokmak: zehrin sessiz hazırlanmasında kullanılan araç hattı.",
+          "Temizlenmiş su bardağı: ölüm aracının fiziksel izinin özellikle silindiğini gösteriyor.",
+          "Kasıtlı kırılan Ming vazosu: şüpheyi başka kişilere dağıtmak için kurulmuş sahneleme hamlesi.",
+          "Serkan'ın GPS sinyal kaybı ve gece rotası: evde olduğu savunmasını zayıflatıyor.",
+          "Burak'ın gördüğü silüet: failin geri dönüş hattına işaret eden ama tek başına isim vermeyen tanık kırıntısı.",
+          "Anahtar + ilaç + bardak + sahneleme zincirinin birlikte kilitlenmesi: iki kişilik komplonun omurgası."
+        ],
+        "howCouldWeKnow": [
+          "Bu vakada çözüm, tek bir kavga veya tek bir motive yaslanarak değil; anahtar bilgisi, ilaç temini, bardak temizliği ve sahneleme adımlarının aynı zincirde birleşmesiyle kurulur.",
+          "Fatma'yı içeri alan unsur fiziksel icra değil; suçun başlaması için kritik bilgi ve erişim hattını taşımasıdır.",
+          "Serkan'ı uygulayıcı yapan şey, ilaca erişim, zehri hazırlama ve ölüm sonrası sahneyi düzenleme adımlarının onun etrafında toplanmasıdır.",
+          "Temizlenmiş bardak tek başına zehirlemeyi ispatlamaz; fakat Digoksin hattı ve havan-tokmakla birlikte okunduğunda öldürücü mekanizmayı görünür kılar.",
+          "Ming vazosunun kırılması ve sahne dağınıklığı doğal panik değil, soruşturmayı başka kişilere sıçratmak için kurulmuş yapay gürültüdür.",
+          "Bu dosyanın öğretici noktası şudur: erişim bilgisi kimdeyse, öldürme zincirinin ilk kapısı da orada açılır."
+        ],
+        "contradictionHighlights": [
+          "Fatma, Ayşe ile yaptığı görüşmenin tonunu sıradan komşu konuşması gibi küçültürken HTS kaydı bu temasın suçtan hemen önce kurulan kritik bilgi aktarımı olduğunu gösterdi.",
+          "Serkan, geceyi evde ve dağınık halde geçirdiğini söylerken GPS kopmaları ile rotası yalı çevresine yaklaşan hareket verdi; savunma ile hareket izi birbirini taşımadı.",
+          "Sema üzerindeki ilk büyük şüphe, Digoksin dolabı nedeniyle doğal görünüyordu; fakat oda içi ilaç akışı ile dış erişim izi birleşince dolap sahibi olmakla zehri kullananın aynı kişi olmadığı ortaya çıktı.",
+          "Dr. Aras'ın havan ve tokmağı olay yerinde bulunduğu için araç ona dönük okundu; fakat kimyasal aktarım izi ile zaman çizgisi Aras'ın nesnenin sahibi olduğunu, son kullanıcı olmadığını gösterdi.",
+          "Burak'ın gördüğü silüet ilk anda fail tanıklığı gibi algılandı; sonradan aynı anlatı geri dönüş rotasını işaret eden ama isim vermeyen ara tanıklık olarak yeniden değerlendirildi."
+        ]
+      },
+      "epilog": {
+        "sema-karam": "Sema Karam, cinayet yükü üzerinden adı temizlendikten sonra Karam ailesinin miras kavgasından bilinçli biçimde uzaklaştı. Payına düşen gelirle kendi galerisini kurdu; ilk sergisini de tam bu dosyanın ardından, sahte güç figürlerini konu eden bir seçkiyle açtı.",
+        "aras-bulut": "Dr. Aras Bulut hakkında doğrudan cinayet şüphesi düşse de dosyada adı geçen eski skandal yeniden basına taşındı. Buna rağmen restorasyon ve konservasyon alanındaki uzmanlığı sayesinde akademik hatta geri döndü; bir süre görünür projelerden uzak durup yalnızca laboratuvar çalışmalarına yöneldi.",
+        "burak-demir": "Burak Demir, hem babasının ölümü hem de evliliğinin komplonun merkezine çıkması nedeniyle uzun süre kamuoyundan çekildi. Miras payının önemli kısmını borçlarını kapatmak için kullandı; Fatma'nın rolünü öğrendikten sonra boşanma davası açtı ve aile şirketindeki payını pasif hale getirdi.",
+        "fatma-demir": "Fatma Demir, anahtar bilgisini taşıyıp planın kapısını açtığı ve Serkan'la koordineli hareket ettiği gerekçesiyle ağırlaştırılmış şekilde cezalandırıldı. Mahkeme kararında onun doğrudan zehri hazırlayan kişi olmasa da ölüm zincirinin ilk bilinçli halkasını kurduğu özellikle vurgulandı.",
+        "serkan-yavuz": "Serkan Yavuz, yalıya giriş, Digoksin temini, bardak hattı ve delil karartma adımlarının merkezindeki uygulayıcı olarak mahkum edildi. Karardan sonra avukatlık ruhsatı iptal edildi; dosya, meslek çevrelerinde uzun süre 'kusursuz görünmeye çalışan planın çöküşü' diye anıldı.",
+        "elif-soykan": "Elif Soykan üzerindeki şüphe kalktıktan sonra Ziya'nın koleksiyonunun idari düzenlenmesinde etkin rol aldı. Karam Sanat Vakfı'nın ilk küratöryel yapılanmasını o kurdu; sahte eser tartışmalarının gölgesinden çıkmak için birkaç yıl boyunca her sergiye açık ekspertiz notları ekletti.",
+        "mehmet-kahya": "Mehmet Çelik, yalı güvenliğindeki açıkların en çok kendi vicdanını yorduğunu söyleyerek uzun süre görevden ayrılmayı düşündü. Sonunda vakfın yeni düzeninde kahya olarak kaldı; ancak anahtar ve erişim düzenini tamamen yenileyen kişi de yine o oldu.",
+        "ayse-yilmaz": "Ayşe Yılmaz, cinayeti bizzat işlememiş olsa da Fatma'ya taşıdığı bilginin öldürücü zinciri başlatması nedeniyle mahkum edildi. Mahkeme, onu asli fail değil ama planı mümkün kılan kritik bilgi halkası olarak tanımladı; aldığı ceza da bu ara rol üzerinden kuruldu."
+      }
+    },
+    "notes": {
+      "initialValue": ""
+    },
+    "solution": {
+      "killer": "Fatma Demir ve Serkan Yavuz (Komplo)",
+      "method": "Aşama 0: Tefeci baskısı ve bilgi sızıntısı (gün öncesi - 19:30)\nBu cinayet gece doğmadı; önce bir korku hattı kuruldu. Ayşe'nin tefeci baskısı altında olması ve Fatma'nın gizli ilişkisi nedeniyle köşeye sıkışması, planın ilk psikolojik zeminini oluşturdu. Ayşe'nin Mehmet'in lojmanındaki vazoda saklanan yedek anahtar bilgisini Fatma'ya taşıması, suçun kapısını fiziksel olarak açan ilk hamleydi.\n\nAşama 1: Planın iki kişilik hale gelmesi (19:30-20:15)\n19:30'daki Ayşe-Fatma görüşmesi sıradan komşu ziyareti gibi görünse de, dosyanın gerçek başlangıcıdır. Burada anahtar bilgisi aktarılır. 20:15'te Fatma'nın Serkan'la yaptığı gergin telefon konuşması, bu bilginin sadece paylaşılmadığını, artık kullanılmak üzere devreye sokulduğunu gösterir. Görüşme dışarıya 'tefeci korkusu' diye anlatılır; içerikte ise yalıya nasıl girileceği ve gece neyin fırsat vereceği konuşulur.\n\nAşama 2: Yalıya sessiz giriş ve ilaç temini (22:00-22:25)\nFırtına gecesi ortam gürültülü ve görüş zayıftır; bu da sessiz hareket için doğal örtü oluşturur. Serkan, Mehmet'in lojmanından anahtarı alıp yalıya girer. Hedef doğrudan Ziya değil, önce öldürme aracıdır: Sema'nın odasındaki ilaç dolabından Digoksin alınır. Bu adım, suçun kaba kuvvet değil hazırlıklı zehirleme olduğunu kesinleştirir.\n\nAşama 3: Zehrin hazırlanması ve servis edilmesi (22:25-23:10)\nSerkan, kütüphanede Dr. Aras'ın havan ve tokmağını kullanarak Digoksin'i öğütür. Bu seçim tesadüfi değildir; hem sessizdir hem de hazır bulunan eşyalar kullanıldığı için şüphe başka kişilere sıçrayabilir. Hazırlanan karışım Ziya'nın su bardağına aktarılır. Bu noktada Fatma'nın rolü fiziksel uygulama değil, planın işlemesini sağlayan koordinasyon ve güvence hattıdır; Serkan ise fiili uygulamayı üstlenmiştir.\n\nAşama 4: Ölümün düşme gibi gösterilmesi (23:10-23:38)\nZiya zehirli suyu içtikten sonra klinik bozulma başlar. Kalp ritmi bozulunca ölümün doğal mı, düşme mi, yoksa ani kriz mi olduğu ilk bakışta ayrıştırılamayacak bir ortam oluşur. 23:38'de ölüm merdiven düşmesi görüntüsü içinde görünür hale gelir. İşte planın kilidi burada çalışır: öldürücü mekanizma bardaktadır, ama ilk görünen sonuç düşmedir.\n\nAşama 5: Delil karartma ve şüphe dağıtma (ölüm sonrası dakika aralığı)\nSerkan su bardağını temizler; böylece zehirin taşındığı kap fiziksel olarak neredeyse nötr hale getirilir. Havan ve tokmağın kütüphanede bırakılması, Dr. Aras hattını gereksiz biçimde şişirir. Ming vazosunun kasıtlı kırılması ise olay yerini çok aktörlü kavga/sapma alanına çevirir. Yani ölüm tek başına yetmez; ölüm sonrası sahne de ayrıca kurulmuştur.\n\nAşama 6: Soruşturmanın çözüm hattı\nDosya, 'kim kavga etti?' diye değil, 'kim anahtara ulaştı, kim ilaca erişti, kim bardağı temizledi, kim saati yalan söyledi?' diye okununca açılır. BTK zaman çelişkileri, anahtar bilgisi, Digoksin şişesi, temizlenmiş bardak ve sahneleme izleri tek hatta birleşince, Fatma'nın planlayıcı ve kolaylaştırıcı, Serkan'ın ise uygulayıcı olduğu iki ayaklı komplo netleşir.",
+      "motive": "Bu dosyada motivasyon tek çizgili değildi. Fatma için mesele hem tefeci baskısından kurtulmak hem de gizli ilişkinin ortaya çıkması halinde çökebilecek hayatını korumaktı. Serkan için bu ilişki, finansal çıkar ve Ziya'nın denetiminden kurtulma arzusu birlikte çalıştı. İkisini cinayete götüren şey yalnızca para değildi; tehdit altında sıkışmışlık, yakalanma korkusu ve 'bu gece çözülmezse yarın her şey daha kötü olacak' paniğiydi.",
+      "scenario": "Bu dosyanın ilk kırılması cinayet anında değil, akşam üstü bilgi aktarımında yaşandı. Ayşe Yılmaz, tefeci baskısının ağırlığı altında Fatma'ya Mehmet'in lojmanındaki yedek anahtar bilgisini verdiğinde, yalı artık dışarıdan girilebilir hale gelmiş oldu. Bu bilgi kendi başına masum değildi; çünkü birkaç saat sonra Fatma'nın Serkan'la yaptığı gergin telefon görüşmesinde ikinci bir işlev kazandı. Böylece sıradan görünen iki konuşma, ölüm gecesinin gizli omurgasına dönüştü.\n\nGece ilerledikçe yalıdaki herkes kendi küçük gerilimiyle uğraşıyordu: miras baskısı, tefeci korkusu, eski skandallar, sanat kavgası, aile kırgınlıkları. Cinayeti görünmez yapan şey tam olarak buydu. Serkan bu kaosun içinden sessiz hattı seçti. Fırtına gürültüsünü kullanarak lojmana yöneldi, yedek anahtarı aldı ve içeri girdi. Ardından Sema'nın odasından Digoksin'i temin etti; bu andan itibaren dosya bir kavga veya ani öfke hattından çıkıp önceden düşünülmüş zehirleme hattına girdi.\n\nKütüphanede hazırlanan karışım, Ziya'nın su bardağına aktarıldığında ölüm artık saat meselesi haline gelmişti. Ama plan sadece öldürmek değildi; ölüme giden hattı görünmez kılmaktı. Bu yüzden bardak temizlendi, havan-tokmak yerinde bırakıldı, Ming vazosu kırıldı. Her parça başka bir kişiyi daha şüpheli gösterecek şekilde konumlandırıldı. Yalıdaki herkesin o gece bir şey görmesi, aslında failin en çok istediği şeydi; çünkü çok sayıda yarım bilgi, tek bir temiz gerçeğin önüne geçer.\n\nSonunda soruşturma olay yerini değil kronolojiyi kazandı. Saatler, görüşmeler, anahtar, ilaç, bardak ve sahneleme bir araya getirildiğinde gerçek ortaya çıktı: Fatma, planın kapısını açtı ve yön verdi; Serkan içeri girip Digoksin'i hazırladı, bardağa koydu ve sonrasında delilleri dağıttı. Görünen kaosun arkasında aslında çok sakin, çok hesaplı ve iki kişilik bir suç ortaklığı vardı.",
+      "confession": "Fatma Demir: Başta kendime bunun cinayet olmadığını söyledim. Ayşe'den anahtar bilgisini aldığımda bunu yalnızca 'bir güvence' gibi düşündüm; sanki bilgi taşımakla suç işlemiyormuşum gibi davranmak istedim. Oysa biliyordum, bu bilgi yanlış kişiye gittiğinde bir kapı açılacaktı. Serkan'la konuşurken sesim titriyordu; korktuğum şey sadece tefeciler değildi, yakalanırsak hepimizin hayatının biteceğini de hissediyordum. Yine de durmadım. Anahtarın yerini ona ben söyledim. O gece yalıya kendi elimle girmedim belki ama Serkan'ın içeri girmesini mümkün kılan kişi bendim. Daha sonra her şeyi 'sadece korkuyordum' diye açıklamaya çalıştım ama gerçeği biliyorum: korku beni masum yapmadı, sadece suçun planlayıcı tarafına dönüştürdü.\n\nSerkan Yavuz: Ben bu işi bir anda yapmadım; her adımı önceden tarttım. Anahtarı alıp içeri girdiğimde artık geri dönüş olmadığını biliyordum. Sema'nın odasından Digoksin'i aldım, kütüphanede havan ve tokmakla ezdim, suya karıştırdım. O anda mesele Ziya'nın ölmesi kadar, ölümün nasıl okunacağıydı. Bardak temizlendiği anda delilin dili kesilecekti; vazoyu kırdığımda ise herkes başka bir yere bakacaktı. Ben tam olarak bunu istedim. Ölüm düşme gibi görünsün, zehir arka planda kalsın, şüpheler yalı içindeki gerilimlere dağılsın... Plan buydu. Şimdi dönüp baktığımda en büyük yanılgım, çok sayıda sahte iz bırakınca gerçeğin hiç bulunmayacağını sanmamdı. Oysa bazen en fazla dağıtılan sahne, en fazla planlanmış sahnedir.",
+      "finalNews": "MUĞLA - Karam Yalısı'ndaki şüpheli ölüm dosyasında karar açıklandı. Mahkeme, Ziya Karam'ın ölümünün ani düşme veya doğal kriz olarak açıklanamayacağına; yedek anahtar erişimi, Digoksin temini, temizlenmiş bardak bulgusu ve BTK zaman çelişkileri birlikte okunduğunda cinayetin iki kişilik komplo halinde işlendiğine hükmetti.\n\nGerekçeli kararda, Fatma Demir'in Ayşe Yılmaz'dan aldığı anahtar bilgisini Serkan Yavuz'a aktarmasının suçun başlangıç halkası olduğu, Serkan'ın ise gece yalıya girip ilacı temin ederek zehirlemeyi fiilen uyguladığı belirtildi. Mahkeme, ölüm sonrası bardak temizleme ve Ming vazosu kırma hamlelerini delil karartma ve şüphe dağıtma eylemi olarak değerlendirdi.\n\nKararda ayrıca, olay yerindeki dağınık şüphe görünümünün gerçeği gizlemek amacıyla özellikle üretildiği vurgulandı. Dr. Aras'ın havan-tokmağı, Sema'nın ilaç dolabı ve koridor silüeti gibi unsurların tek başına fail göstermediği; ancak sahte izler ayıklandığında anahtar, ilaç ve bardak hattının doğrudan Fatma-Serkan ortaklığına çıktığı ifade edildi.\n\nMahkeme heyeti son cümlede, 'Bu dosya öfke patlamasıyla değil, erişim bilgisi, zehir temini ve sahneleme adımlarının ardışık okunmasıyla çözülmüştür' değerlendirmesine yer verdi.",
+      "keyEvidence": [
+        "Fatma'nın Ayşe ile görüşme saatine dair yalanı: 19:30 çağrısı ile ifade saatleri çakışmıyor.",
+        "Ayşe-Fatma hattında yedek anahtar bilgisinin aktarılması: suçun fiziksel giriş kapısı burada açılıyor.",
+        "20:15 Fatma-Serkan görüşmesindeki gergin ton: bilgi paylaşımının rastgele değil operatif olduğuna işaret ediyor.",
+        "Sema'nın ilaç dolabındaki Digoksin şişesi ve dış erişim izi: ilaca içeriden değil anahtarla ulaşıldığını düşündürüyor.",
+        "Kütüphanedeki havan-tokmak: zehrin sessiz hazırlanmasında kullanılan araç hattı.",
+        "Temizlenmiş su bardağı: ölüm aracının fiziksel izinin özellikle silindiğini gösteriyor.",
+        "Kasıtlı kırılan Ming vazosu: şüpheyi başka kişilere dağıtmak için kurulmuş sahneleme hamlesi.",
+        "Serkan'ın GPS sinyal kaybı ve gece rotası: evde olduğu savunmasını zayıflatıyor.",
+        "Burak'ın gördüğü silüet: failin geri dönüş hattına işaret eden ama tek başına isim vermeyen tanık kırıntısı.",
+        "Anahtar + ilaç + bardak + sahneleme zincirinin birlikte kilitlenmesi: iki kişilik komplonun omurgası."
+      ],
+      "howCouldWeKnow": [
+        "Bu vakada çözüm, tek bir kavga veya tek bir motive yaslanarak değil; anahtar bilgisi, ilaç temini, bardak temizliği ve sahneleme adımlarının aynı zincirde birleşmesiyle kurulur.",
+        "Fatma'yı içeri alan unsur fiziksel icra değil; suçun başlaması için kritik bilgi ve erişim hattını taşımasıdır.",
+        "Serkan'ı uygulayıcı yapan şey, ilaca erişim, zehri hazırlama ve ölüm sonrası sahneyi düzenleme adımlarının onun etrafında toplanmasıdır.",
+        "Temizlenmiş bardak tek başına zehirlemeyi ispatlamaz; fakat Digoksin hattı ve havan-tokmakla birlikte okunduğunda öldürücü mekanizmayı görünür kılar.",
+        "Ming vazosunun kırılması ve sahne dağınıklığı doğal panik değil, soruşturmayı başka kişilere sıçratmak için kurulmuş yapay gürültüdür.",
+        "Bu dosyanın öğretici noktası şudur: erişim bilgisi kimdeyse, öldürme zincirinin ilk kapısı da orada açılır."
+      ],
+      "contradictionHighlights": [
+        "Fatma, Ayşe ile yaptığı görüşmenin tonunu sıradan komşu konuşması gibi küçültürken HTS kaydı bu temasın suçtan hemen önce kurulan kritik bilgi aktarımı olduğunu gösterdi.",
+        "Serkan, geceyi evde ve dağınık halde geçirdiğini söylerken GPS kopmaları ile rotası yalı çevresine yaklaşan hareket verdi; savunma ile hareket izi birbirini taşımadı.",
+        "Sema üzerindeki ilk büyük şüphe, Digoksin dolabı nedeniyle doğal görünüyordu; fakat oda içi ilaç akışı ile dış erişim izi birleşince dolap sahibi olmakla zehri kullananın aynı kişi olmadığı ortaya çıktı.",
+        "Dr. Aras'ın havan ve tokmağı olay yerinde bulunduğu için araç ona dönük okundu; fakat kimyasal aktarım izi ile zaman çizgisi Aras'ın nesnenin sahibi olduğunu, son kullanıcı olmadığını gösterdi.",
+        "Burak'ın gördüğü silüet ilk anda fail tanıklığı gibi algılandı; sonradan aynı anlatı geri dönüş rotasını işaret eden ama isim vermeyen ara tanıklık olarak yeniden değerlendirildi."
+      ]
+    },
+    "verdict": {
+      "correctKiller": "fatma-demir,serkan-yavuz",
+      "secondKiller": null,
+      "nonKillers": {
+        "aras-bulut": "Eleme noktası: Digoksin hattına fiili erişim. Aras'ın adı havan-tokmak ve geçmiş skandal nedeniyle büyüdü ama ilaç dolabına girdiğini gösteren zaman penceresi kurulamadı. Neden masum? Eşyaların sahibi olması, zehri son kullanan kişi olduğu anlamına gelmedi; biyolojik ve kimyasal aktarım izi Aras'a kapanmadı. Kritik delil: Kütüphanedeki havan-tokmak Aras hattını açtı, fakat son kullanıcı izinin yokluğu bu hattı kapattı.",
+        "sema-karam": "Eleme noktası: İlaç dolabının sahibi olmak ile öldürücü ilacı kullanan olmak aynı şey değil. Sema'nın odasındaki Digoksin ilk ağır şüpheyi yarattı ama oda akışı dış erişim ihtimalini güçlendirdi. Neden masum? O gece yalnızca kendi ilaç düzenini takip ettiği, öldürücü hazırlık için gerekli sessiz hareketi yapmadığı ortaya çıktı. Kritik delil: Şişe üzerindeki belirsiz iz ve dış erişim bulgusu, Sema'yı failden çok kaynak noktası haline getirdi.",
+        "burak-demir": "Eleme noktası: Motif ile icra ayrımı. Burak'ın borç ve miras baskısı teorik neden üretti ama olay penceresinde ilaca, dolaba veya hazırlık hattına bağlanamadı. Neden masum? Şüphe yaratan duygusal ve ekonomik gerilim, kontrollü zehirleme eylemine dönüşen teknik davranış üretmedi. Kritik delil: Koridorda gördüğü silüet, onu failden çok geri dönüş hattını gören tanığa dönüştürdü.",
+        "elif-soykan": "Eleme noktası: Tartışma şiddeti ile öldürme hazırlığı aynı şey değil. Elif'in Ziya ile sertleşen geçmişi onu öne çıkardı ama gece akışı ilaç veya bardak hattına inmedi. Neden masum? Çıkar çatışması vardı, fakat bu çatışma planlı zehirleme için gerekli hazırlık ve temas sürekliliğine dönüşmedi. Kritik delil: Tartışma sonrası oda hattından çıkışının tutarlı biçimde doğrulanması, onu icra zincirinden düşürdü.",
+        "mehmet-kahya": "Eleme noktası: Anahtar bilgisinin geçtiği yer ile suçu işleyen kişi aynı olmak zorunda değil. Mehmet'in lojmanındaki vazo kritik altyapı açığını verdi ama onun gece aktif icrada olduğu gösterilemedi. Neden masum? Güvenlik açığının kaynağı oldu, fakat zehri hazırlayan ya da bardağı taşıyan kişi olduğuna dair temas zinciri kurulmadı. Kritik delil: Lojman ve yalı içi hareket akışı, Mehmet'i ihmal halkasında bıraktı; uygulayıcı halkaya taşımadı.",
+        "mehmet-celik": "Eleme noktası: Yalı düzenini bilmek tek başına cinayet isnadı kurmaz. Mehmet'in sistem bilgisi ve anahtar düzeni soruşturmanın merkezine girdi ama kritik zehirleme saatinde uygulayıcı izi çıkmadı. Neden masum? Dosyada pasif güvenlik zaafı var, doğrudan öldürme davranışı yok. Kritik delil: Adli zamanlama, Mehmet'i hazırlık açığıyla ilişkilendirdi; öldürücü pencereyle değil.",
+        "ayse-yilmaz": "Eleme noktası: Bilgi taşımak ile fiilen öldürmek arasındaki sınır. Ayşe anahtar bilgisini taşıyarak planın ilk kapısını açtı ama öldürücü aşamaların hiçbirinde sahada görünmedi. Neden masum? Suçu mümkün kılan halka oldu, fakat Digoksin temini, hazırlığı ve bardak aktarımında fiziksel rolü doğrulanmadı. Kritik delil: İletişim saatleri Ayşe'yi bilgi hattında sabitledi; icra hattında değil.",
+        "ayse-temizlikci": "Eleme noktası: Aynı bilgi halkasının tekrar okunması. Ayşe'nin rolü masum değildi ama asli fail seviyesine de çıkmadı. Neden masum? Olay gecesi hareket akışı ve sahadaki adli bulgular, onun planı başlatan ama sonrasında fiziksel zincire girmeyen kişi olduğunu gösterdi. Kritik delil: Erişim bilgisini taşırken bıraktığı iletişim izi, öldürme saatinde bulunmamasıyla birlikte değerlendirildi."
+      },
+      "epilog": {
+        "sema-karam": "Sema Karam, cinayet yükü üzerinden adı temizlendikten sonra Karam ailesinin miras kavgasından bilinçli biçimde uzaklaştı. Payına düşen gelirle kendi galerisini kurdu; ilk sergisini de tam bu dosyanın ardından, sahte güç figürlerini konu eden bir seçkiyle açtı.",
+        "aras-bulut": "Dr. Aras Bulut hakkında doğrudan cinayet şüphesi düşse de dosyada adı geçen eski skandal yeniden basına taşındı. Buna rağmen restorasyon ve konservasyon alanındaki uzmanlığı sayesinde akademik hatta geri döndü; bir süre görünür projelerden uzak durup yalnızca laboratuvar çalışmalarına yöneldi.",
+        "burak-demir": "Burak Demir, hem babasının ölümü hem de evliliğinin komplonun merkezine çıkması nedeniyle uzun süre kamuoyundan çekildi. Miras payının önemli kısmını borçlarını kapatmak için kullandı; Fatma'nın rolünü öğrendikten sonra boşanma davası açtı ve aile şirketindeki payını pasif hale getirdi.",
+        "fatma-demir": "Fatma Demir, anahtar bilgisini taşıyıp planın kapısını açtığı ve Serkan'la koordineli hareket ettiği gerekçesiyle ağırlaştırılmış şekilde cezalandırıldı. Mahkeme kararında onun doğrudan zehri hazırlayan kişi olmasa da ölüm zincirinin ilk bilinçli halkasını kurduğu özellikle vurgulandı.",
+        "serkan-yavuz": "Serkan Yavuz, yalıya giriş, Digoksin temini, bardak hattı ve delil karartma adımlarının merkezindeki uygulayıcı olarak mahkum edildi. Karardan sonra avukatlık ruhsatı iptal edildi; dosya, meslek çevrelerinde uzun süre 'kusursuz görünmeye çalışan planın çöküşü' diye anıldı.",
+        "elif-soykan": "Elif Soykan üzerindeki şüphe kalktıktan sonra Ziya'nın koleksiyonunun idari düzenlenmesinde etkin rol aldı. Karam Sanat Vakfı'nın ilk küratöryel yapılanmasını o kurdu; sahte eser tartışmalarının gölgesinden çıkmak için birkaç yıl boyunca her sergiye açık ekspertiz notları ekletti.",
+        "mehmet-kahya": "Mehmet Çelik, yalı güvenliğindeki açıkların en çok kendi vicdanını yorduğunu söyleyerek uzun süre görevden ayrılmayı düşündü. Sonunda vakfın yeni düzeninde kahya olarak kaldı; ancak anahtar ve erişim düzenini tamamen yenileyen kişi de yine o oldu.",
+        "ayse-yilmaz": "Ayşe Yılmaz, cinayeti bizzat işlememiş olsa da Fatma'ya taşıdığı bilginin öldürücü zinciri başlatması nedeniyle mahkum edildi. Mahkeme, onu asli fail değil ama planı mümkün kılan kritik bilgi halkası olarak tanımladı; aldığı ceza da bu ara rol üzerinden kuruldu."
+      }
+    },
+    "sourceCase": {
+      "caseId": "vaka1",
+      "caseNumber": "İST-2025-001",
+      "title": "Yalıdaki Fırtına",
+      "date": "09 Kasım 2025",
+      "location": "Karam Yalısı, Sarıyer (Özel Mülk / Müze)",
+      "caseType": "Şüpheli Ölüm (Kod: Cinayet şüphesi)",
+      "victim": {
+        "name": "Ziya Karam",
+        "age": 72,
+        "occupation": "Ünlü Sanat Koleksiyoneri ve İş Adamı"
+      },
+      "summary": "SARIYER — Fırtınalı bir gecenin ardından Karam Yalısı'nda açılan bu dosya, dış dünyadan kopmuş bir mekanda yaşanan şüpheli ölümü konu alıyor. Yalıdaki sınırlı kişi halkası, aile içi gerilimler ve tam olarak açıklanamayan gece akışı soruşturmayı baştan karmaşık hale getiriyor. İlk bakışta kaza gibi görünen tablo, içerideki ilişkiler ve çelişkili anlatımlar nedeniyle daha dikkatli bir inceleme gerektiriyor.",
+      "crimeScene": {
+        "description": "Karam Yalısı, geniş iç hacmi ve sınırlı geçiş noktalarıyla soruşturmayı kendi içinde kapatan bir olay alanı sunuyor. Gece boyunca içeride bulunan kişiler, aynı mekana farklı açılardan temas etmiş görünüyor ve bu durum sahnenin tek bir anlatıyla açıklanmasını zorlaştırıyor. Yalının düzeni, aile ilişkileri ve mekandaki hareket akışı birlikte değerlendirilmeden tablo netleşmiyor.",
+        "victimCondition": "Maktul Ziya Karam, pahalı bir ipek pijama takımı içindedir. Kafasının arkasında, mermer zemine çarpmanın etkisiyle oluşmuş büyük bir travma izi ve etrafında geniş bir kan gölü mevcuttur. Yüzüstü yatmaktadır ve elinde küçük bir porselen parçası sıkışmış haldedir.",
+        "objects": [
+          "Maktulün elinde (ölüm katılığıyla sıkışmış) küçük, kırık bir porselen parçası",
+          "Merdivenlerin üst sahanlığında (üçüncü kat) antika bir porselen vazo devrilmiş ve parçalanmış",
+          "Kütüphanede yarısı içilmiş bir viski bardağı",
+          "Kütüphanede boş bir su bardağı ve sürahi",
+          "Kütüphanede antika havan ve tokmak (Dr. Aras'ın eşyası)"
+        ]
+      },
+      "suspects": [
+        {
+          "id": "sema-karam",
+          "firstName": "Sema",
+          "lastName": "Karam",
+          "age": 34,
+          "relation": "Maktulün Genç Eşi",
+          "description": "Yalının görünen hanımı ama son aylarda evin içinde giderek yalnızlaşmış biri. Kırgınlığıyla kontrol ihtiyacı aynı çizgide büyümüş durumda.",
+          "motive": "Evlilikte dışlanma, mirasın Elif'e kayacağı korkusu ve kendi hayatını kurma isteğinin Ziya tarafından bastırılması.",
+          "personality": "duygusal",
+          "statement": {
+            "date": "09 Kasım 2025, Saat 10:30",
+            "content": "Sabah Mehmet'in çığlığıyla uyandım. Aşağı indiğimde Ziya merdivenlerin dibindeydi. O sahneyi hâlâ taşıyorum.\n\nDün akşam yemekte herkesin önünde Elif'i övdü, koleksiyonun geleceğini ona bırakacağını söyledi. Masada duramadım; kalktım, odama çıktım. Koridorda son kez onu su bardağıyla kütüphaneye giderken gördüm. Masa düzgündü. Kapımı kapattım, sakinleştirici aldım. Sabaha kadar odadan çıkmadım.",
+            "questions": [
+              {
+                "question": "O gece odanızdan çıktınız mı?",
+                "answer": "Hayır. Yemeği yarıda bırakıp çıktım, sakinleştirici alıp yattım. Sabah kahyanın sesine kadar oradaydım."
+              },
+              {
+                "question": "İlaç dolabınızı son ne zaman kontrol ettiniz?",
+                "answer": "Birkaç gün önce kapağın aralık kaldığını fark ettim, önemsemedim. Ayşe odamı temizler, belki o bırakmıştır. O gece yalnızca sakinleştirici aldım."
+              },
+              {
+                "question": "Burak Demir ile aranız nasıldı?",
+                "answer": "Yeğen. Yalıya gelince birkaç kelime ederiz. Amcasıyla didişir, bana da dert yanardı. O kadar."
+              },
+              {
+                "question": "Mehmet Çelik'i neden aradınız?",
+                "answer": "Yemekten sonra Ziya için içim rahat etmedi. Mehmet'e 'odasında mı' diye sordum. Hat kötüydü, net anlaşamadık."
+              },
+              {
+                "question": "19:00 civarı bilinmeyen bir numara sizi aradı. Ne konuştunuz?",
+                "answer": "Saçma bir tehditti. Burak'la ilişkim varmış gibi konuştular. Umursamadım, yalan. Numarayı kaydedip kapattım."
+              }
+            ]
+          }
+        },
+        {
+          "id": "burak-demir",
+          "firstName": "Burak",
+          "lastName": "Demir",
+          "age": 31,
+          "relation": "Maktulün Mirasçısı Olan Yeğeni",
+          "description": "Borç baskısı altında ezilen, amcasının desteğini kaybettikçe daha dengesiz davranan mirasçı. Tehdit altında olduğu için neyi gizlediği kolay okunmuyor.",
+          "motive": "Kumar borçları, tefecilerin baskısı ve vasiyet değişirse tamamen çökme korkusu.",
+          "personality": "panik",
+          "statement": {
+            "date": "09 Kasım 2025, Saat 12:00",
+            "content": "Amcam son dönemde her karşılaşmamızda borçlarımı yüzüme vuruyordu. Yemekten sonra kütüphanede yardım istedim; tek kuruş vermeyeceğini, vasiyeti değiştirip her şeyi vakfa bırakacağını söyledi. Bağırdım, kapıyı çarptım, odama çıkıp içtim.\n\nGece tuvalete çıkınca koridorda Dr. Aras'la karşılaştım. Sonra odama döndüm. Amcamı öldürmedim. Ondan para isterdim, kızardım. Bu boyuta taşıyan ben değilim.",
+            "questions": [
+              {
+                "question": "Koridorda gördüğünüz karartıyı tarif eder misiniz?",
+                "answer": "Işıklar gidip geliyordu. Merdiven başında bir silüet vardı, erkek gibi duruyordu, hemen kayboldu. İşimi halledip odama döndüm. Sabah olay yerine en son gelenlerden biri bendim."
+              },
+              {
+                "question": "Arabanızın torpidosunda bir tehdit notu bulundu. Bunun hakkında ne diyeceksiniz?",
+                "answer": "Evet... dün sabah aslında camda gördüm. 'Amcan ödemezse sen ödersin. Yarına kadar 500 bin' yazıyordu. Korktum, torpidoya sıkıştırdım. Amcama söylemedim; zaten kızacaktı. Yazının tefecilerden geldiğine eminim."
+              },
+              {
+                "question": "Sema Hanım'ın kapısında parmak iziniz çıktı. O gece odasına girdiniz mi?",
+                "answer": "Girmedim. Amcam orada mı diye kapıya dokundum. İçeride olmayınca kütüphaneye indim."
+              },
+              {
+                "question": "Bilinmeyen numaradan gelen mesajları gördünüz mü?",
+                "answer": "Gördüm. 'Yarın son gün' diye yazıyorlardı. Süre istedim. Ne yapacağımı bilmiyordum."
+              }
+            ]
+          }
+        },
+        {
+          "id": "fatma-demir",
+          "firstName": "Fatma",
+          "lastName": "Demir",
+          "age": 29,
+          "relation": "Burak Demir'in Eşi, Maktulün Yeğeninin Karısı",
+          "motive": "Parayı seven kişilik, gizli ilişki (avukat ile), tehdit, miras, vasiyetname değişikliği, Ayşe'nin tehditleri",
+          "personality": "duygusal",
+          "statement": {
+            "date": "09 Kasım 2025, Saat 13:30",
+            "content": "Ziya Bey kibar görünürdü ama sertti. Burak'ın borçları için yardım istedim, geri çevirdi. 'Eşin mirası hak etmiyor' dedi. Serkan Bey de oradaydı, uyardı.\n\nFırtına gecesi kendi evimdeydim. Ayşe çaya çağırdı, biraz oturduk. Rüzgar artınca döndüm. Sabah haberi alınca yıkıldım.",
+            "questions": [
+              {
+                "question": "Serkan Yavuz ile neden tekrar görüştünüz?",
+                "answer": "Vasiyet değişirse Burak'ın payı eriyordu. Serkan Bey payların oynayacağını söyleyince endişelendim. Başka bir niyetim yoktu."
+              },
+              {
+                "question": "O gece Serkan'ı aramanızın sebebi neydi?",
+                "answer": "Ayşe gittikten sonra içim sıkıştı. Akıl almak istedim. Hat koptu, uzatamadık."
+              },
+              {
+                "question": "Ayşe ile ne konuştunuz? Saat konusunda ifadeler çelişiyor.",
+                "answer": "Çay içtik. O işten, ben borçtan bahsettim. Sema Hanım'la ilgili bir kuşkumu açtım, 'karışma' dedi. Saat 19:30 gibi geldiğini sanıyorum ama tam dakikayı tutturamam."
+              }
+            ]
+          }
+        },
+        {
+          "id": "elif-soykan",
+          "firstName": "Elif",
+          "lastName": "Soykan",
+          "age": 28,
+          "relation": "Sanat Danışmanı / \"Veliahtı\"",
+          "motive": "Kariyer hırsı, sahte eserlerin ortaya çıkması, maktulle profesyonel anlaşmazlık",
+          "personality": "mantiksal",
+          "statement": {
+            "date": "09 Kasım 2025, Saat 14:00",
+            "content": "Ziya Bey mentörümdü, aynı zamanda en çok zorlayan insandı. Yalıda bana küçük bir çalışma odası verdi. Dün akşam yemekte Sema Hanım'ın önünde beni 'veliaht' ilan etti; yerin dibine girdim. Üstüne benim bulduğum iki parçayı kendi adıyla tanıtmak istedi.\n\nGece çalışma odasına çekildim. Jeneratör aralıklarla çalışıyordu. Sabaha kadar oradaydım.",
+            "questions": [
+              {
+                "question": "Kütüphanedeki tartışmada ne oldu?",
+                "answer": "'Lütfen yapmayın, bu benim adım' dedim. 'Sanat dünyası acımasızdır' diye bağırdı. Ellerim titredi, odadan çıktım. Ondan sonra kapımı kilitledim."
+              },
+              {
+                "question": "Maktulün elindeki porselen parçası nedir?",
+                "answer": "Üçüncü kat sahanlığındaki vazo. Ziya 'Ming' derdi. Analizini yaptım, sahte çıktı. Dr. Aras da baktı. Ziya kabul etmedi, saklamamızı istedi."
+              },
+              {
+                "question": "Sahte evrak düzenlediğiniz iddiası doğru mu?",
+                "answer": "Hayır. Tefecilerle işim yok. Belgelerim yasal. Bu düpedüz iftira; 18:00'de de bilinmeyen bir numara aynı yalanı telefonla söyledi, kapattım."
+              },
+              {
+                "question": "Ayşe Yılmaz'ı neden aradınız?",
+                "answer": "Atölyede su sızıntısı olur mu diye. Hat kötüydü, malzeme sordum, netleşmedi."
+              },
+              {
+                "question": "Can Özkan aradığında ne dediniz?",
+                "answer": "Sahte eser sordu. Ming vazosu için 'evet, sahte, Ziya kabul etmedi' dedim. Hat kesilince kapattık. Başka bir şey uydurmadım."
+              }
+            ]
+          }
+        },
+        {
+          "id": "aras-bulut",
+          "firstName": "Aras",
+          "lastName": "Bulut",
+          "age": 45,
+          "relation": "Maktulün Sanat Danışmanı / Restoratörü",
+          "title": "Dr.",
+          "motive": "Geçmişteki sahte eser satışı skandalı, itibar kaybı, maktul tarafından tehdit edilme, akademik kariyerin yok olma riski",
+          "personality": "mantiksal",
+          "statement": {
+            "date": "09 Kasım 2025, Saat 16:30",
+            "content": "Ziya zordu. Saat 21:00 civarı kütüphaneye indim, Ming vazosunun sahte olduğunu söyledim. Dinlemedi. Eski defterleri açıp 'konuşursan yakarım' dedi. Atölyeme döndüm.\n\nGece havanımı unuttuğumu fark edip geri gittim. Koridorda Burak'ı Sema'nın kapısında gördüm. Kütüphane kilitliydi, içeriden boğuk bir ses geldi. Odama döndüm.",
+            "questions": [
+              {
+                "question": "Ziya sizi geçmişinizle tehdit edince ne yaptınız?",
+                "answer": "Karşılık vermedim. 'Bu gece bitirelim' dedim, atölyeye çıktım. Tartışmayı uzatmak istemedim."
+              },
+              {
+                "question": "Havan ve tokmak neden kütüphanedeydi?",
+                "answer": "Pigment göstermek için götürmüştüm. Kavgadan sonra unuttum. Geri almaya gittiğimde kapı kilitliydi."
+              },
+              {
+                "question": "İçeriden gelen ses nasıldı?",
+                "answer": "Boğuktu. 'Rahatsız etmeyin' gibi geldi, ya bağırdı ya inledi. Kapıyı zorlamadım."
+              },
+              {
+                "question": "20:00'de sizi arayan numarayı tanıyor musunuz?",
+                "answer": "Tanımıyorum. Eski bir skandalı yüzüme vurup üniversiteyle tehdit ettiler. Soğukkanlı cevap verip kapattım. O konu kapanmıştı."
+              }
+            ]
+          }
+        },
+        {
+          "id": "mehmet-kahya",
+          "firstName": "Mehmet",
+          "lastName": "Çelik",
+          "age": 58,
+          "relation": "Yalı Kahyası (20 Yıldır Çalışıyor)",
+          "personality": "mantiksal",
+          "statement": {
+            "date": "09 Kasım 2025, Saat 09:00",
+            "content": "Fırtına bastırmadan her şeyi kilitleyip lojmana geçtim. Ziya 'sen de dinlen' demişti. Gece jeneratör kesildi sandım, pencereler buğuluydu, yalıya girmedim.\n\nÇıkarken kütüphanede viski bardağı ve yanında fazla parlak, yeni silinmiş gibi bir su bardağı gördüm. Sabah döndüğümde o sahneyle karşılaştım.",
+            "questions": [
+              {
+                "question": "Ziya Bey'i son gördüğünüzde ne dedi?",
+                "answer": "'İyi geceler Mehmet' dedi. Lamba yanıyordu. Başka bir şey konuşmadık."
+              },
+              {
+                "question": "Ayşe ile aranız nasıldı?",
+                "answer": "İş arkadaşlığı. Birlikte çalışırız, hepsi bu."
+              },
+              {
+                "question": "Sema Hanım sizi arayınca ne söylediniz?",
+                "answer": "Ziya'yı merak etmişti. Hat kesiliyordu. Odada olduğunu söyleyebildim, uzatamadık."
+              }
+            ]
+          }
+        },
+        {
+          "id": "ayse-temizlikci",
+          "firstName": "Ayşe",
+          "lastName": "Yılmaz",
+          "age": 42,
+          "relation": "Yalı Temizlikçisi (5 Yıldır Çalışıyor), Fatma Demir'in Komşusu",
+          "motive": "Tefecilerle ilişki, finansal zorluklar, tehdit",
+          "personality": "panik",
+          "statement": {
+            "date": "09 Kasım 2025, Saat 11:00",
+            "content": "Fırtına gecesi lojmanda Fatma ile çay içtik. Borçtan, işten konuştuk. Saat 19:30 mu 19:45 mi, karıştı. Sabah o manzarayı görünce dizlerimin bağı çözüldü. Ekmek teknem burası.",
+            "questions": [
+              {
+                "question": "Sema Hanım'ın ilaç dolabında ne gördünüz?",
+                "answer": "Birkaç gün önce kapak aralıktı. Mavi etiketli Digoksin şişesini fark ettim. Elif Hanım'ı dolabın önünde bir şeye bakarken gördüm, beni fark etmedi. Kapatıp gittim."
+              },
+              {
+                "question": "Üniformanızın cebindeki reçete kimin?",
+                "answer": "Yerde buldum, çöpe mi atıldı diye bakacaktım. Sahibine sorayım derken cebimde unuttum. Sema Hanım'ın."
+              },
+              {
+                "question": "Anahtarlarınız neredeydi?",
+                "answer": "Dolapta unuttum. Acele çıktım. Mehmet Bey'de yedek var."
+              },
+              {
+                "question": "Elif sizi arayınca ne istedi?",
+                "answer": "Temizlik malzemesi sordu sanırım. Hat kötüydü."
+              },
+              {
+                "question": "Tefecilerle işiniz var mı?",
+                "answer": "Yok. Öyle işlere girmem. Korkarım, evet. Ama aracı değilim."
+              }
+            ]
+          }
+        },
+        {
+          "id": "can-ozkan",
+          "firstName": "Can",
+          "lastName": "Özkan",
+          "age": 52,
+          "relation": "Maktulün Meslektaşı",
+          "motive": "Müze itibarının korunması, sahte eser skandalı, Elif Soykan ile profesyonel rekabet, koleksiyon bağışı anlaşması",
+          "personality": "mantiksal",
+          "statement": {
+            "date": "09 Kasım 2025, Saat 18:00",
+            "content": "Ziya'yı gençliğimden beri tanırım. Koleksiyonu müzeye bağışlayacağını söylerdi. Elif'i veliaht ilan etmesi her şeyi değiştirdi. Dr. Aras arayıp sahte eser deyince Ziya'yı aradım, ulaşamadım. Elif'le kısa konuştum; sesi gergindi. Sabah ölüm haberini alınca hem dostumu hem müzenin geleceğini kaybetmiş gibi oldum.",
+            "questions": [
+              {
+                "question": "O gece evde miydiniz?",
+                "answer": "Evet. Fırtına şiddetliydi, çıkmadım. 23:15'te Aras'la tekrar konuştuk."
+              },
+              {
+                "question": "Sahte eser iddiasını ilk kimden duydunuz?",
+                "answer": "Aras'tan. Öncesinde bilmiyordum. Ming ve yeni Osmanlı parçasının sahte olduğunu söyledi."
+              },
+              {
+                "question": "Elif ile bağış anlaşması yüzünden aranız bozuldu mu?",
+                "answer": "Profesyonel rekabet vardı. Elif yetenekli ama deneyimsiz. Koleksiyonun ona kalması müzeyi zora sokardı. Kişisel bir husumet değil."
+              }
+            ]
+          }
+        },
+        {
+          "id": "serkan-yavuz",
+          "firstName": "Serkan",
+          "lastName": "Yavuz",
+          "age": 38,
+          "relation": "Maktulün Kişisel Avukatı ve Mali Müşaviri",
+          "motive": "Vasiyetname bilgisi, gizli ilişki (Fatma ile), tefecilerin tehditleri, finansal çıkar",
+          "personality": "mantiksal",
+          "statement": {
+            "date": "09 Kasım 2025, Saat 19:30",
+            "content": "Ziya'nın avukatı ve sırdaşıydım. Vasiyette Burak'ın payını azaltıp vakfa ağırlık vermek istiyordu. Fırtına gecesi imza için çağırdı. Kısa görüştük, yorgundu. Misafir odasında kaldım. Gece telefonlarım susmadı. Sabah kahyanın çığlığına uyandım.",
+            "questions": [
+              {
+                "question": "Can Özkan hatların çekmediğini söylüyor. Siz nasıl görüştünüz?",
+                "answer": "21:00 sularında Sema Hanım aradı, sözleşmeyi konuştuk. Benim hattım tuttu. Belki onun baz istasyonu farklıdır."
+              },
+              {
+                "question": "Fatma Demir ile ilişkiniz ne kadardı?",
+                "answer": "Eşinin mirası için birkaç kez geldi. İş konuştuk. Başka bir şey iddia edenler şantaj yapıyor."
+              },
+              {
+                "question": "19:30'daki bilinmeyen arama neydi?",
+                "answer": "Fatma'yı yüzüme vurdular, baroyla tehdit ettiler. Sesim titredi, inkar etmiyorum. 'Yarın ararız' deyip kapattılar. O gece odadan çıkmadım."
+              },
+              {
+                "question": "GPS'iniz 21:00'den sonra kaybolmuş.",
+                "answer": "Elektrik kesildi, hatlar düştü. Misafir odasındaydım. Baz istasyonu etkilenmiş olabilir."
+              },
+              {
+                "question": "Odadan çıktınız mı?",
+                "answer": "Bir kez, tuvalet için. Koridor karanlıktı. Kütüphane kapalıydı, ses yoktu. Döndüm."
+              }
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "id": "evidence-photo-001",
+          "type": "photo",
+          "title": "Merdivenler ve Ceset",
+          "description": "Maktulün cesedi ve etrafındaki kan gölü. Mermer merdivenlerin dibinde yüzüstü yatmaktadır. Kafasının arkasında büyük bir travma izi görülmektedir.",
+          "warning": true,
+          "warningMessage": "⚠️ UYARI: Bu fotoğraf şiddet içeren görüntüler içermektedir."
+        },
+        {
+          "id": "evidence-photo-007",
+          "type": "photo",
+          "title": "Üst Sahanlık - Kırık Vazo",
+          "description": "Merdivenlerin üst sahanlığında antika bir porselen vazo devrilmiş ve parçalanmış. Vazo parçaları merdiven boşluğuna dağılmış durumda.",
+          "warning": false
+        },
+        {
+          "id": "evidence-photo-012",
+          "type": "photo",
+          "title": "Kütüphane - Maktulün Masası",
+          "description": "Masada yarısı içilmiş bir viski bardağı, boş bir su bardağı, boş bir sürahi ve antika bir havan ile tokmak bulunmaktadır. Su bardağı tamamen temizlenmiş görünmektedir.",
+          "warning": false
+        },
+        {
+          "id": "evidence-vase-pieces",
+          "type": "photo",
+          "title": "Vazo Parçaları - Parmak İzi Analizi",
+          "description": "Kırık Ming vazosu parçaları üzerinde yapılan parmak izi analizinde Elif Soykan, Dr. Aras Bulut ve maktulün parmak izleri tespit edilmiştir.",
+          "warning": false
+        },
+        {
+          "id": "evidence-photo-019",
+          "type": "photo",
+          "title": "Sema Karam'ın İlaç Dolabı",
+          "description": "İlaç dolabında bir şişe Digoksin bulunmaktadır. Şişede birkaç tablet eksik görünmektedir. Çöpte boş bir sakinleştirici kutusu bulunmuştur.",
+          "warning": false
+        },
+        {
+          "id": "evidence-threat-note",
+          "type": "document",
+          "title": "Tehdit Notu",
+          "description": "Burak Demir'in arabasının camında bulunan tehdit notu. Üzerinde 'Amcan ödemezse, sen ödersin. Yarına kadar 500 bin. Yoksa başına çok kötü şeyler gelir.' yazıyor. Not üzerinde parmak izi yoktur.",
+          "warning": false
+        },
+        {
+          "id": "evidence-hidden-phone",
+          "type": "physical",
+          "title": "Çöpte Bulunan Gizli Telefon",
+          "description": "Yalının çöp kutusunda kimlik tespiti yapılamayan bir paralel hat telefon bulunmuştur. Telefonun son aramaları silinmiş. Teknik incelemede, fırtına gecesi yalıdaki sabit telefona yapılan bir arama tespit edilmiştir.",
+          "warning": false
+        },
+        {
+          "id": "evidence-will",
+          "type": "document",
+          "title": "Vasiyetname Taslağı",
+          "description": "Ziya Karam'ın masasında bulunan vasiyetname taslağı. Tarih: 05 Kasım. Taslak, mal varlığının aile üyeleri arasında dağıtılmasını öngörmektedir. Dr. Aras Bulut ve Elif Soykan'ın payları arttırılmış, Burak Demir'in payı azaltılmıştır.",
+          "warning": false
+        }
+      ],
+      "reports": [
+        {
+          "id": "autopsy-report",
+          "type": "autopsy",
+          "title": "🏥 Adli Tıp Raporu (Ön Otopsi)\n\nVaka No: İST-2025-001\n\nTarih: 09 Kasım 2025\n\nMaktul: Ziya Karam (72)",
+          "date": "09 Kasım 2025",
+          "victim": "Ziya Karam (72)",
+          "causeOfDeath": "Kardiyak aritmi ve kraniyal travma",
+          "details": "1. Ölüm Nedeni ve Zamanı\n\nÖlüm Nedeni: Kardiyak aritmi ve kraniyal travma.\n\nKesin Ölüm Zamanı: 23:38.\n\n2. Harici Bulgular (Vücut)\n\nMaktulün kafasının arkasındaki yaralanmalar, merdivenden düşme ile uyumludur.\n\nKafatasında çatlak ve iç kanama tespit edilmiştir.\n\nVücuttaki yaralanmaların büyük kısmı ölüm öncesi oluşmuştur.\n\n3. Toksikoloji ve Dahili Bulgular\n\nMide içeriğinde az miktarda alkol (viski) ve sindirilmemiş gıda parçaları bulunmuştur.\n\nKritik Bulgu: Kanda düşük-orta düzeyde Digoksin (0.8 ng/mL) tespit edilmiştir.\n\nBu miktar, normal tıbbi kullanım aralığında olsa da, toksik sınıra yakındır.\n\nMaktulün düzenli ilaç kullanım kayıtlarında Digoksin reçetesi bulunmamaktadır.\n\nHatırlatma: Sema Karam'ın ilaç dolabında Digoksin bulunduğu teyit edilmiştir.",
+          "timeOfDeath": "23:38",
+          "keyFinding": "ANAHTAR BULGU: Maktulün kafasındaki yaralanmalar düşme ile uyumludur, ancak kanda 0.8 ng/mL Digoksin bulunması ritim bozukluğu ihtimalini yükseltir. Bu seviye, özellikle stres ve alkolle birleştiğinde kalp ritmini bozabilir ve düşmeyi tetikleyebilir.\n\nKütüphanede bulunan su bardağı temizlenmiş görünmektedir; maktulün parmak izi yoktur, sadece dış yüzeyinde toz kalıntıları vardır.",
+          "conclusion": "SONUÇ: Ölüm 23:38'de gerçekleşmiştir. Digoksin kaynaklı aritmi, düşme için tetikleyici olabilir; travma ise ölümcül seyri hızlandırmıştır. Soruşturma, ilaç etkisi ile kazaya benzeyen düşmenin aynı zincirde olup olmadığını araştırmalıdır. Kesin fail, toksikoloji ve iletişim kayıtlarıyla birlikte değerlendirilecektir.",
+          "warning": true,
+          "warningMessage": "⚠️ UYARI: Bu rapor hassas tıbbi bilgiler ve şiddet içeren detaylar içermektedir. Devam etmek istiyor musunuz?"
+        },
+        {
+          "id": "lab-report",
+          "type": "laboratory",
+          "title": "🔬 Laboratuvar Raporu\n\nVaka No: İST-2025-001\n\nTarih: 09 Kasım 2025",
+          "date": "09 Kasım 2025",
+          "findings": [
+            {
+              "item": "Viski Bardağı (Kütüphane)",
+              "result": "İçerisinde alkol kalıntısı mevcuttur.\n\nZehir analizi negatif çıkmıştır."
+            },
+            {
+              "item": "Su Bardağı (Kütüphane)",
+              "result": "Bardak tamamen temizlenmiş görünmektedir.\n\nİç yüzeyinde herhangi bir kalıntı tespit edilememiştir.\n\nBardakta maktulün parmak izi tespit edilememiştir.\n\nSadece dış yüzeyinde çeşitli toz kalıntıları bulunmuştur."
+            },
+            {
+              "item": "Havan ve Tokmak (Kütüphane)",
+              "result": "Tokmak ve havan üzerinde çeşitli beyaz ve renkli toz kalıntıları bulunmuştur.\n\nKritik Bulgu: Bu kalıntılar arasında Digoksin tespiti yapılmıştır.\n\nAncak, raporda miktarın \"çok düşük\" olduğu ve \"kesin kanıt sayılamayacağı\", normal kullanımda da oluşabileceği not düşülmüştür."
+            },
+            {
+              "item": "Sema Karam'ın İlaç Dolabı (Digoksin Şişesi)",
+              "result": "Şişede 2-3 tablet eksik görünmektedir.\n\nŞişenin üzerinde birden fazla kişinin parmak izi tespit edilmiştir: Sema Karam (en fazla), Ziya Karam (maktul), Ayşe Yılmaz (temizlikçi) ve belirlenemeyen 1 iz.\n\nBelirlenemeyen parmak izi, ilaç dolabına erişimi olmaması gereken bir kişi için şüpheli. İlaç dolabı Sema'nın odasında olmasına rağmen, bu kişinin bir şekilde bu dolaba erişmiş olması gerekiyor."
+            },
+            {
+              "item": "Merdiven Korkulukları",
+              "result": "Korkuluklarda birçok farklı kişinin parmak izi tespit edilmiştir: Dr. Aras Bulut, Burak Demir, Elif Soykan, Mehmet Çelik (kahya), Ayşe Yılmaz (temizlikçi) ve birkaç belirlenemeyen iz.\n\nZamanlama net değildir; izler fırtına öncesi veya sonrası bırakılmış olabilir."
+            }
+          ],
+          "warning": false
+        },
+        {
+          "id": "weather-report",
+          "type": "external",
+          "title": "Meteoroloji Raporu",
+          "date": "08-09 Kasım 2025",
+          "findings": [
+            {
+              "item": "Fırtına Şiddeti",
+              "result": "08 Kasım 21:00'de başlayan fırtına, rüzgar hızı 120 km/s'a ulaşmıştır. Bu, son 50 yılın en şiddetli fırtınasıdır."
+            },
+            {
+              "item": "Elektrik Kesintisi",
+              "result": "21:15'te tüm bölgede elektrik kesilmiştir. Yalıda jeneratör devreye girmiştir ancak düzensiz çalışmıştır."
+            },
+            {
+              "item": "Yol Kapanması",
+              "result": "22:00'de yalıya giden özel yolda devrilen çınar ağacı nedeniyle yol tamamen kapanmıştır."
+            },
+            {
+              "item": "Deniz Yolu",
+              "result": "Sahil güvenlik, deniz yolunun fırtına nedeniyle tamamen kapalı olduğunu raporlamıştır."
+            }
+          ],
+          "warning": false
+        }
+      ],
+      "whatsappConversations": [
+        {
+          "id": "whatsapp-001",
+          "title": "WhatsApp · 08 Kasım 2025, 18:30",
+          "date": "08 Kasım 2025, 18:30",
+          "participants": [
+            "Sema Karam",
+            "Elif Soykan"
+          ],
+          "messages": [
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Elif, Ziya ile konuştun mu?",
+              "time": "18:30"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Hayır Sema Hanım, neden sordunuz?",
+              "time": "18:32"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Akşam yemeğinde seni övdü durdu. 'Veliahtım' dedi. Bu ne demek biliyor musun?",
+              "time": "18:33"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Sema Hanım, lütfen yanlış anlamayın. Ben sadece kariyerim için çalışıyorum.",
+              "time": "18:34"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Kariyerin mi? Benim yerimi mi almaya çalışıyorsun?",
+              "time": "18:35"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Kocamı elimden almaya çalışmandan bıktım.",
+              "time": "18:37"
+            }
+          ]
+        },
+        {
+          "id": "whatsapp-002",
+          "title": "WhatsApp · 08 Kasım 2025, 19:45",
+          "date": "08 Kasım 2025, 19:45",
+          "participants": [
+            "Burak Demir",
+            "Bilinmeyen Numara"
+          ],
+          "messages": [
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Burak, yarın son gün. 500 bin. Amcan ödemezse sen ödersin.",
+              "time": "19:45"
+            },
+            {
+              "sender": "Burak Demir",
+              "senderName": "Burak",
+              "text": "Biraz daha zaman verin lütfen. Amcamla konuşacağım.",
+              "time": "19:46"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Yarın. Son şansın. Yoksa başına çok kötü şeyler gelir. Anladın mı?",
+              "time": "19:47"
+            },
+            {
+              "sender": "Burak Demir",
+              "senderName": "Burak",
+              "text": "Anladım. Yarın halledeceğim.",
+              "time": "19:48"
+            }
+          ]
+        },
+        {
+          "id": "whatsapp-003",
+          "title": "WhatsApp · 08 Kasım 2025, 20:15",
+          "date": "08 Kasım 2025, 20:15",
+          "participants": [
+            "Elif Soykan",
+            "Dr. Aras Bulut"
+          ],
+          "messages": [
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Dr. Aras, Ziya Bey ile sahte eserler hakkında konuştunuz mu?",
+              "time": "20:15"
+            },
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Aras",
+              "text": "Az önce indim. Dinlemedi. Yarın laboratuvar notunu bırakırım.",
+              "time": "20:16"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Yemekte herkesin içinde veliaht dedi. Sema Hanım kalktı gitti. Bu iş büyüyor.",
+              "time": "20:16"
+            },
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Aras",
+              "text": "Büyütmeyelim. Vazo sahte, o kadar. Ziya kabul etmezse tutanak tutarız.",
+              "time": "20:17"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Tamam. Ben odadayım. Bir şey olursa yazın.",
+              "time": "20:17"
+            }
+          ]
+        }
+      ],
+      "phoneCalls": [
+        {
+          "id": "phone-002",
+          "title": "GSM · 08 Kasım 2025, 21:05 · 15 Dakika",
+          "date": "08 Kasım 2025, 21:05",
+          "duration": "15 Dakika",
+          "participants": [
+            "Sema Karam",
+            "Serkan Yavuz"
+          ],
+          "report": "ÖNEMLİ DÖKÜM:",
+          "messages": [
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Serkan Bey, bu evlilik bitiyor. Ziya beni duymuyor. Boşanmak istiyorum.",
+              "time": "21:05"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Sema Hanım, sakin. Sözleşme var, acele etmeyin.",
+              "time": "21:06"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Yalı, koleksiyon... payım ne olacak? Elif'e her şeyi bırakırsa ben nerede kalacağım?",
+              "time": "21:08"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Yarın evrakları açarız. Bu gece imza var, Ziya yorgun. Şimdi yüzleşmeyin.",
+              "time": "21:10"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Yüzleşmeyeceğim. Odadayım. Sadece bilin istedim.",
+              "time": "21:12"
+            }
+          ]
+        },
+        {
+          "id": "phone-003",
+          "title": "GSM · 08 Kasım 2025, 23:15 · 8 Dakika 32 Saniye",
+          "date": "08 Kasım 2025, 23:15",
+          "duration": "8 Dakika 32 Saniye",
+          "participants": [
+            "Dr. Aras Bulut",
+            "Müze Müdürü Can Özkan"
+          ],
+          "report": "ÖNEMLİ DÖKÜM:",
+          "messages": [
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Dr. Aras",
+              "text": "Can, Ziya'nın koleksiyonundaki sahte eserler hakkında çok endişeliyim. Bu durumu kamuoyuna açıklamak zorunda kalabilirim.",
+              "time": "23:15"
+            },
+            {
+              "sender": "Müze Müdürü Can Özkan",
+              "senderName": "Can",
+              "text": "Aras, dikkatli ol. Bu çok büyük bir skandal olabilir. Ziya Bey'in itibarı...",
+              "time": "23:16"
+            },
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Dr. Aras",
+              "text": "Benim de itibarım söz konusu. Elif'in bahsettiği Ming vazosunun sahte olduğunu kanıtladım ama Ziya kabul etmiyor. (Sesinde hafif bir gerginlik var) Can, Ziya'yı az önce aradım ama telefonu açmadı. Belki uyuyor, bilmiyorum.",
+              "time": "23:17"
+            },
+            {
+              "sender": "Müze Müdürü Can Özkan",
+              "senderName": "Can",
+              "text": "Aras, sesin garip geliyor. İyi misin?",
+              "time": "23:18"
+            },
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Dr. Aras",
+              "text": "(Hızlıca) Evet, evet iyiyim. Sadece çok yorgunum. Yarın konuşuruz, iyi geceler.",
+              "time": "23:19"
+            }
+          ]
+        },
+        {
+          "id": "phone-005",
+          "title": "GSM · 08 Kasım 2025, 20:30 · 5 Dakika 45 Saniye",
+          "date": "08 Kasım 2025, 20:30",
+          "duration": "5 Dakika 45 Saniye",
+          "participants": [
+            "Mehmet Çelik",
+            "Eşi Fatma Çelik"
+          ],
+          "report": "ÖNEMLİ DÖKÜM:",
+          "messages": [
+            {
+              "sender": "Mehmet Çelik",
+              "senderName": "Mehmet",
+              "text": "Fatma, fırtına çok kötü. Lojmanda kalacağım, eve dönemem.",
+              "time": "20:30"
+            },
+            {
+              "sender": "Eşi Fatma Çelik",
+              "senderName": "Fatma",
+              "text": "Yalıda herkes duruyor mu? Ziya Bey yine bağırdı mı?",
+              "time": "20:31"
+            },
+            {
+              "sender": "Mehmet Çelik",
+              "senderName": "Mehmet",
+              "text": "Yemek yarıda kaldı. Elif ve doktorla eser konuşuldu, tansiyon yükseldi. Ben çıktım.",
+              "time": "20:32"
+            },
+            {
+              "sender": "Eşi Fatma Çelik",
+              "senderName": "Fatma",
+              "text": "Sen karışma. Kapıları kilitle, sabah konuşuruz.",
+              "time": "20:33"
+            }
+          ]
+        },
+        {
+          "id": "phone-006-elif",
+          "title": "GSM · 08 Kasım 2025, 18:00 · 1 dakika 48 saniye",
+          "date": "08 Kasım 2025, 18:00",
+          "duration": "1 dakika 48 saniye",
+          "participants": [
+            "Bilinmeyen Numara",
+            "Elif Soykan"
+          ],
+          "report": "",
+          "messages": [
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Elif Hanım. Sahte evraklarınız bizde. Polise gideriz, hapse girersiniz.",
+              "time": "18:00"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Kimsiniz siz? Numaranız da çıkmıyor. Bir daha aramayın.",
+              "time": "18:00"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Belgeler duruyor. İsterseniz yarın müze kapısında konuşuruz.",
+              "time": "18:01"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "İftira atıyorsunuz. Benim dosyam yasal, Ziya Bey'in işleri de yasal. Avukatıma gidiyorum, sizi de şikayet ederim.",
+              "time": "18:01"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Gidin. Bakalım kim inanacak.",
+              "time": "18:02"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Bu hattı kapatıyorum. Bir daha ararsanız kaydı savcılığa veririm.",
+              "time": "18:02"
+            }
+          ]
+        },
+        {
+          "id": "phone-006-sema",
+          "title": "GSM · 08 Kasım 2025, 19:00 · 2 dakika 05 saniye",
+          "date": "08 Kasım 2025, 19:00",
+          "duration": "2 dakika 05 saniye",
+          "participants": [
+            "Bilinmeyen Numara",
+            "Sema Karam"
+          ],
+          "report": "",
+          "messages": [
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Sema Hanım. Burak ile ilişkiniz var. Bunu herkese söyleriz, rezil olursunuz.",
+              "time": "19:00"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Kim? Burak mı? Yeğenle mi tehdit ediyorsunuz beni?",
+              "time": "19:00"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Fotoğraflar duruyor. Yalıda herkes duysun isterseniz.",
+              "time": "19:01"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Dinleyin. Bu evde her gün birileri bir şey uyduruyor. Burak'la aram yok, olmayacak da. İsteyen konuşsun.",
+              "time": "19:01"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Umursamıyorsunuz yani.",
+              "time": "19:02"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Umursayacak halim yok. Akşam yemeğine geç kaldım. Bu numarayı kaydediyorum, bir daha aramayın.",
+              "time": "19:02"
+            }
+          ]
+        },
+        {
+          "id": "phone-006-serkan",
+          "title": "GSM · 08 Kasım 2025, 19:30 · 2 dakika 40 saniye",
+          "date": "08 Kasım 2025, 19:30",
+          "duration": "2 dakika 40 saniye",
+          "participants": [
+            "Bilinmeyen Numara",
+            "Serkan Yavuz"
+          ],
+          "report": "",
+          "messages": [
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Serkan Bey. Fatma ile ilişkiniz var. Baro'ya gideriz, ruhsatınız biter.",
+              "time": "19:30"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Kimsiniz? Bu hattı nereden buldunuz?",
+              "time": "19:30"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Mesajlarınız duruyor. İsterseniz Ziya Bey'e de gideriz.",
+              "time": "19:31"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Durun. Durun bir saniye. Bu... bu doğru değil. Fatma müvekkil yakını, dosya konuşuyoruz.",
+              "time": "19:31"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Dosya mı. Sesiniz titriyor avukat bey.",
+              "time": "19:32"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Ne istiyorsunuz tam olarak? Para mı? Ben... ben şimdi dışarıdayım, bu saatte konuşamam.",
+              "time": "19:32"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Bu gece düşünün. Yarın aynı numaradan ararız.",
+              "time": "19:33"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Lütfen... lütfen Ziya'ya gitmeyin. Ben hallederim, bir yolunu bulurum.",
+              "time": "19:33"
+            }
+          ]
+        },
+        {
+          "id": "phone-006-aras",
+          "title": "GSM · 08 Kasım 2025, 20:00 · 1 dakika 55 saniye",
+          "date": "08 Kasım 2025, 20:00",
+          "duration": "1 dakika 55 saniye",
+          "participants": [
+            "Bilinmeyen Numara",
+            "Dr. Aras Bulut"
+          ],
+          "report": "",
+          "messages": [
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Dr. Aras. Sahte eser satışında siz de varsınız. Üniversiteye söyleriz, kariyeriniz biter.",
+              "time": "20:00"
+            },
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Aras",
+              "text": "Kim arıyor? Bu ne saçmalık.",
+              "time": "20:00"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Eski dosyanız duruyor. Ziya da biliyor. İsterseniz gazeteye gideriz.",
+              "time": "20:01"
+            },
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Aras",
+              "text": "O dosya kapandı. Bir daha o kelimeleri kullanırsanız avukatım sizi arar. Beni tehdit etmeyin.",
+              "time": "20:01"
+            },
+            {
+              "sender": "Bilinmeyen Numara",
+              "senderName": "Bilinmeyen",
+              "text": "Soğukkanlısınız. Bakalım yarın da öyle olacak mısınız.",
+              "time": "20:02"
+            },
+            {
+              "sender": "Dr. Aras Bulut",
+              "senderName": "Aras",
+              "text": "Yarın laboratuvardayım. Sizinle işim yok. Bu hattı kapatıyorum.",
+              "time": "20:02"
+            }
+          ]
+        },
+        {
+          "id": "phone-009",
+          "title": "GSM · 08 Kasım 2025, 21:30 · 6 Dakika 45 Saniye",
+          "date": "08 Kasım 2025, 21:30",
+          "duration": "6 Dakika 45 Saniye",
+          "participants": [
+            "Yalı Sabit Telefonu",
+            "Bilinmeyen Numara (Prepaid Kart)"
+          ],
+          "report": "ÖNEMLİ DÖKÜM:",
+          "messages": [
+            {
+              "sender": "Bilinmeyen Numara (Tefeciler)",
+              "senderName": "Tefeci",
+              "text": "Evdeki herkesi dinliyoruz. Hepinizin sırlarını biliyoruz. (Tüm sırları sayar...) Hepsi bizde. Ziya ölürse miras size kalır, bize getirirsiniz. Yoksa herkese yayarız, polise gideriz.",
+              "time": "21:30"
+            },
+            {
+              "sender": "Yalı Telefonu",
+              "senderName": "Yalıdaki Kişi",
+              "text": "(Korkmuş, fısıltılı ses) Ne... ne delilleri? Kimsiniz siz?",
+              "time": "21:31"
+            },
+            {
+              "sender": "Bilinmeyen Numara (Tefeciler)",
+              "senderName": "Tefeci",
+              "text": "Hepinizi izliyoruz.",
+              "time": "21:32"
+            }
+          ]
+        },
+        {
+          "id": "phone-012",
+          "title": "GSM · 08 Kasım 2025, 22:30 · 1 dakika 12 saniye",
+          "date": "08 Kasım 2025, 22:30",
+          "duration": "1 dakika 12 saniye",
+          "participants": [
+            "Elif Soykan",
+            "Ayşe Yılmaz"
+          ],
+          "report": "Hat parazitli. Döküm kısmi.",
+          "messages": [
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Ayşe... atölye... su var mı?",
+              "time": "22:30"
+            },
+            {
+              "sender": "Ayşe Yılmaz",
+              "senderName": "Ayşe",
+              "text": "...duyamıyorum... lojmandayım...",
+              "time": "22:31"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "Tamam... yarın.",
+              "time": "22:31"
+            }
+          ]
+        },
+        {
+          "id": "phone-013",
+          "title": "GSM · 08 Kasım 2025, 20:15 · 4 dakika 32 saniye",
+          "date": "08 Kasım 2025, 20:15",
+          "duration": "4 dakika 32 saniye",
+          "participants": [
+            "Fatma Demir",
+            "Serkan Yavuz"
+          ],
+          "report": "ÖNEMLİ DÖKÜM:",
+          "messages": [
+            {
+              "sender": "Fatma Demir",
+              "senderName": "Fatma",
+              "text": "Serkan, ben Fatma. Çok korkuyorum. Tefeciler beni tehdit ediyorlar.",
+              "time": "20:15"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Fatma, sakin ol. Ne oldu?",
+              "time": "20:16"
+            },
+            {
+              "sender": "Fatma Demir",
+              "senderName": "Fatma",
+              "text": "Ayşe... Ayşe bana bir şeyler söyledi. Çok korktum. Seni aramam gerektiğini düşündüm.",
+              "time": "20:17"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "Ayşe mi? Ne söyledi?",
+              "time": "20:18"
+            },
+            {
+              "sender": "Fatma Demir",
+              "senderName": "Fatma",
+              "text": "(Sesinde gerginlik var) Şey... iş yerindeki sorunlarından bahsetti. Ama çok gergin görünüyordu. Bana bir şeyler anlattı ama fırtına yüzünden tam anlayamadım.",
+              "time": "20:19"
+            },
+            {
+              "sender": "Serkan Yavuz",
+              "senderName": "Serkan",
+              "text": "(Hafif duraksar) Tamam... anladım. Sakin ol. Yarın konuşuruz. Fırtına çok şiddetli, şimdi dışarı çıkmak tehlikeli.",
+              "time": "20:20"
+            },
+            {
+              "sender": "Fatma Demir",
+              "senderName": "Fatma",
+              "text": "Tamam. İyi geceler Serkan.",
+              "time": "20:21"
+            }
+          ]
+        },
+        {
+          "id": "phone-014-ayse-fatma",
+          "title": "GSM · 08 Kasım 2025, 19:30 · 3 dakika 15 saniye",
+          "date": "08 Kasım 2025, 19:30",
+          "duration": "3 dakika 15 saniye",
+          "participants": [
+            "Ayşe Yılmaz",
+            "Fatma Demir"
+          ],
+          "report": "ÖNEMLİ DÖKÜM:",
+          "messages": [
+            {
+              "sender": "Ayşe Yılmaz",
+              "senderName": "Ayşe",
+              "text": "Fatma, ben Ayşe. Evine gelir misin? Çok önemli bir şey var, konuşmamız lazım.",
+              "time": "19:30"
+            },
+            {
+              "sender": "Fatma Demir",
+              "senderName": "Fatma",
+              "text": "Ayşe? Ne oldu? Şimdi mi? Fırtına başlamak üzere.",
+              "time": "19:31"
+            },
+            {
+              "sender": "Ayşe Yılmaz",
+              "senderName": "Ayşe",
+              "text": "Evet, çok önemli. Lütfen gel. İş yerindeki sorunlarım var, sana anlatmak istiyorum.",
+              "time": "19:32"
+            },
+            {
+              "sender": "Fatma Demir",
+              "senderName": "Fatma",
+              "text": "Tamam, geliyorum. 10 dakikaya oradayım.",
+              "time": "19:33"
+            }
+          ]
+        },
+        {
+          "id": "phone-014",
+          "title": "GSM · 08 Kasım 2025, 23:15 · 3 dakika 28 saniye",
+          "date": "08 Kasım 2025, 23:15",
+          "duration": "3 dakika 28 saniye",
+          "participants": [
+            "Mehmet Çelik",
+            "Sema Karam"
+          ],
+          "report": "Hat parazitli. Döküm kısmi.",
+          "messages": [
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Mehmet Bey... Ziya odada mı?",
+              "time": "23:15"
+            },
+            {
+              "sender": "Mehmet Çelik",
+              "senderName": "Mehmet",
+              "text": "...kütüphane... duyamıyorum...",
+              "time": "23:16"
+            },
+            {
+              "sender": "Sema Karam",
+              "senderName": "Sema",
+              "text": "Tamam... tamam.",
+              "time": "23:16"
+            }
+          ]
+        },
+        {
+          "id": "phone-015",
+          "title": "GSM · 08 Kasım 2025, 22:30 · 2 dakika 45 saniye",
+          "date": "08 Kasım 2025, 22:30",
+          "duration": "2 dakika 45 saniye",
+          "participants": [
+            "Can Özkan",
+            "Elif Soykan"
+          ],
+          "report": "Şiddetli fırtına paraziti nedeniyle görüşme içeriği kısmen anlaşılamamıştır. Sesler boğuk ve kesiktir.",
+          "messages": [
+            {
+              "sender": "Can Özkan",
+              "senderName": "Can",
+              "text": "Elif Hanım, ben Can Özkan. Ziya Bey'in koleksiyonundaki sahte eserler hakkında bilginiz var mı?",
+              "time": "22:30"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "(Parazitli) Can Bey? Ne... ne sahte eserleri? Fırtına yüzünden anlaşamıyorum.",
+              "time": "22:31"
+            },
+            {
+              "sender": "Can Özkan",
+              "senderName": "Can",
+              "text": "Dr. Aras bana söyledi. Ming vazosu ve Osmanlı eseri sahteymiş. Siz de biliyor muydunuz?",
+              "time": "22:32"
+            },
+            {
+              "sender": "Elif Soykan",
+              "senderName": "Elif",
+              "text": "(Parazitli, gergin) Ben... ben sadece Ming vazosunun sahte olduğunu söyledim. Ziya Bey kabul etmedi. Başka bir şey bilmiyorum. Fırtına çok kötü, yarın konuşalım.",
+              "time": "22:33"
+            },
+            {
+              "sender": "Can Özkan",
+              "senderName": "Can",
+              "text": "Tamam, yarın konuşuruz. İyi geceler.",
+              "time": "22:34"
+            }
+          ]
+        }
+      ],
+      "crossExaminationMenu": {
+        "titleSuffix": "Çapraz Sorgu",
+        "questionText": "Bu şüpheli için en doğru sorgu yaklaşımı hangisi?",
+        "solvedLabel": "İpucu alındı",
+        "pendingLabel": "Sorgu bekliyor",
+        "wrongTitle": "❌ Sorgu başarısız",
+        "wrongApproachText": "Sorgu tonu nedeniyle şüpheli kapandı ve yeni bilgi vermedi.",
+        "wrongResultText": "Bu sorgudan ipucu alınamadı. Şüpheli savunmaya geçti.",
+        "completedFallbackText": "Bu şüpheliden alınan yanıt burada görüntülenir.",
+        "options": [
+          {
+            "approach": "agresif",
+            "text": "⚔️ Sorgu A: Sert gir. Kontrolü ele al. Kaçamak cevaplara izin verme, saat ve temasları netleştir."
+          },
+          {
+            "approach": "empatik",
+            "text": "🤝 Sorgu B: Sakinleş. Yanına çek. Korku, mahcubiyet ve baskı hattından konuştur."
+          },
+          {
+            "approach": "mantiksal",
+            "text": "🧩 Sorgu C: Tutarlılık testi. Beyanı kronolojiye oturt, boşluk verdiği yere kilitlen."
+          }
+        ],
+        "suspectResponses": {
+          "sema-karam": {
+            "default": "İlk günden beri herkes ilacı benim dolabımda bulduğu için bana aynı gözle bakıyor. Evet, Digoksin benim odamdaydı; ama o gece ben kendi sakinleştiricim dışında hiçbir şeye dokunmadım. Asıl canımı yakan şey şu: insanlar dolabın bana ait olmasını, o dolaba başkasının erişemeyeceği anlamına geldi sanıyor. Oysa o gece evde kimsenin sınırı gerçekten güvenli değildi."
+          },
+          "burak-demir": {
+            "default": "Borçlarım vardı, bunu saklamıyorum. Ziya ile para yüzünden de gerildim. Ama herkes şu hatayı yapıyor memur bey: sıkışmış olmakla öldürmüş olmak aynı şey değil. Koridorda gördüğüm gölgeyi başta tam anlatmadım, çünkü söylediklerim dağınıktı ve beni daha da şüpheli göstereceğini düşündüm. Şimdi dönüp bakınca, en büyük hatam o gece ne gördüysem onu olduğu gibi söylememekmiş."
+          },
+          "fatma-demir": {
+            "default": "Ayşe o akşam bana geldiğinde sesi normal değildi; kelimeleri başka şey söylüyor, yüzü başka şey anlatıyordu. Ben bu görüşmeyi küçültmeye çalıştım, çünkü o küçük zaman farkı büyürse Serkan'la olan hattım da büyüyecekti. Evet, korkuyordum. Ama korktuğum şey sadece tefeciler değildi; bir kere yanlış kapıyı açarsam her şeyin peş peşe çökeceğini de hissediyordum."
+          },
+          "elif-soykan": {
+            "default": "Ziya ile yıllardır kavga eder gibi konuşurduk; sanat dünyasında bazı insanlar bunu kişisel düşmanlık sanıyor. O gece de sesimi yükselttim, çünkü sahte eser meselesi artık taşıyamadığım bir yere gelmişti. Ama benim öfkem hep görünürdü; saklı çalışan bir öfke değildi. Şimdi dönüp baktığımda, beni asıl batıran şey kavga etmem değil, o kavgının üstüne herkesin beni doğal fail gibi okuması oldu."
+          },
+          "aras-bulut": {
+            "default": "Havanı kütüphanede unutmuş olmam bugünden bakınca korkunç görünüyor, biliyorum. Ama benim dağınıklığım ile birinin o aleti kullanmış olması aynı şey değil. 23:00 ile gece yarısı arasındaki boşluğu da ilk başta net anlatamadım; çünkü fırtınada herkes yer değiştiriyor, zaman hissi kayıyordu. Yine de bir şeyi açık söyleyeyim: o gece kütüphaneye döndüğümde ortamın doğal dağınıklığı ile elle kurulmuş dağınıklık arasında bir fark hissettim."
+          },
+          "ayse-temizlikci": {
+            "default": "Ben Fatma'ya giderken yardım ister gibi konuştum, çünkü doğrudan söylersem kendi başıma da iş açılacağını biliyordum. O görüşmenin saatini net verdim, çünkü hayatımda ilk kez gerçekten yanlış kişiye yanlış bilgi bırakmış olabileceğimi hissettim. Herkes bana neden hemen açık açık anlatmadın diye kızıyor; haklılar. Ama o akşam konuştuğum her kelime, korkudan yarım çıkıyordu."
+          },
+          "ayse-yilmaz": {
+            "default": "Ben Fatma'ya giderken aslında dert anlatmıyordum; yük boşaltıyordum. Söylediklerimin nereye kadar gideceğini o anda ben de bilmiyordum. Sonradan fark ettim ki o küçük konuşma, evin içindeki herkesten daha ağır bir kapıyı aralamış. Bana dönüp herkes aynı şeyi soruyor: Neden daha erken, daha açık konuşmadın? Çünkü o gece kimseye tam güvenemiyordum, kendime bile."
+          },
+          "mehmet-kahya": {
+            "default": "Ben yıllardır o evin düzenini bilirim; hangi anahtar nereye gider, kim hangi kapıdan geçer, hepsi bendedir. O yüzden bugün dönüp herkesin o düzeni bana karşı delil gibi kullanması ağır geliyor. Lojmanda kaldığımı söyledim, çünkü gerçekten oradaydım. Ama şu da doğru: o evin açıklarını benden iyi bilen çok az kişi vardı ve ben bazı açıkların bu kadar tehlikeli hale geldiğini çok geç fark ettim."
+          },
+          "mehmet-celik": {
+            "default": "Fırtına yüzünden orada burada koşturdum, jeneratör, kapılar, hizmet hattı... Hepsi aynı anda başıma yıkıldı. Şimdi herkes benden net dakika istiyor; o anların çoğunu ben bile saat gibi hatırlamıyorum. Ama bir şeyi biliyorum: o gece evde olan dağınıklığın bir kısmı doğaldı, bir kısmı ise sonradan göze batsın diye bırakılmış gibiydi. Ben bunu ilk anda söylemedim, çünkü kendi ihmâlim de ortaya çıkacaktı."
+          },
+          "serkan-yavuz": {
+            "default": "Fatma ile o konuşmayı küçük göstermeye çalıştım, çünkü içeriğini olduğu gibi açarsam panik zincirinin nereye uzandığı da açılacaktı. Evet, o gece tefeci korkusu gerçekti; ama benim korkum sadece onlardan ibaret değildi. Bir anda herkesin sırrı aynı evin içinde dolaşmaya başladı ve ben o baskıda hangi cümlenin beni batıracağını seçemez hale geldim. Bu yüzden bazı şeyleri eksik, bazı şeyleri yuvarlak anlattım."
+          },
+          "can-ozkan": {
+            "default": "Benim derdim o gece cinayet değildi; önce koleksiyonun içinden taşan sahte eser hattıydı. Aras ve Elif'le yaptığım konuşmaları net sıraya koyamamam da bundan. Birinin yalan söylediğini hissediyordum ama hangisinin neyi sakladığını ayırmak kolay değildi. Şimdi dönüp bakınca, benim hatam o gece duyduğum bilgiyi 'sanat krizi' diye okuyup fazla dar bir çerçevede bırakmamış."
+          }
+        }
+      },
+      "correctKiller": "fatma-demir,serkan-yavuz",
+      "btkPuzzles": [
+        {
+          "suspectId": "sema-karam",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Yemekten sonra odasına çekildiğini ve Mehmet'i aradığını söylüyor. Bu iki beyanın zamanını netleştirmek için kayıtlar gerekir.",
+              "isCorrect": true
+            },
+            {
+              "text": "Miras payını öğrenmek için özel görüşmeler yapmış olabilir. Genel tarama istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Elif ile gerilim yaşadığı söylendi. Bu nedenle tüm mesajlarını görmek istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Fırtına gecesi hatlar bozuktu. Bu yüzden kayıtlar zaten sağlıklı değildir.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "burak-demir",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Tefeci tehdidi ve vasiyet tartışmasının aynı geceye denk geldiğini söylüyor. Zaman penceresini doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Alkollü olduğunu söyledi. Bu nedenle kayıtların tümünü incelemek istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Sema ile ilişkisi olup olmadığını merak ediyoruz. Bu kişisel bir kontrol olur.",
+              "isCorrect": false
+            },
+            {
+              "text": "Kütüphane kapısını kilitli bulduğunu söyledi. Bu bilgi tek başına yeterli.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "fatma-demir",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Ayşe ile buluşma saatini net verdi, Ayşe'nin anlatımıyla küçük zaman farkı var. Çelişkiyi doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Serkan ile görüştüğünü kabul etti. Tüm görüşmeleri özel sebeple incelemek istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Eşi mirastan men edilecek. Bu nedenle kayıtlar otomatik olarak şüpheli.",
+              "isCorrect": false
+            },
+            {
+              "text": "Mirası konuştuğunu söyledi. Bu tek başına yeterli şüphedir.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "elif-soykan",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Maktulle tartışma ve Can ile görüşme aynı geceye denk geliyor. Bu iki beyanın zaman çizelgesini doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Sahte eser iddiaları var. Bu nedenle tüm aramaları taramak istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Sema ile gerilim yaşadı. Bu kişisel tartışmayı belgelemek istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Tefeci aramaları yapılmış. Bu, otomatik olarak suç bağlantısıdır.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "aras-bulut",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "23:00 civarı Burak'ı gördüğünü ve 00:00 civarı kütüphaneye döndüğünü söylüyor. Bu boşluğun konumunu doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Sahte eser tartışması nedeniyle tüm iletişim trafiğini taramak istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Havanı kütüphanede unutmuş. Bu bilgi tek başına yeterli şüphedir.",
+              "isCorrect": false
+            },
+            {
+              "text": "Koleksiyon baskısı onu gerdi. Bu yüzden kayıtları istemek istiyoruz.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "ayse-temizlikci",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Fatma ile görüşme saatini net verdi, Fatma'nın beyanıyla zaman farkı var. Bu çelişkiyi doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Reçete cebinde bulundu. Bu nedenle tüm aramaları taramak istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Anahtarlarını unuttuğunu söyledi. Bu tek başına yeterli şüphedir.",
+              "isCorrect": false
+            },
+            {
+              "text": "İlaç dolabını açık gördüğünü söyledi. Bu bilgi tek başına yeterli.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "ayse-yilmaz",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Fatma ile görüşme saatini net verdi, Fatma'nın beyanıyla zaman farkı var. Bu çelişkiyi doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Reçete cebinde bulundu. Bu nedenle tüm aramaları taramak istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Anahtarlarını unuttuğunu söyledi. Bu tek başına yeterli şüphedir.",
+              "isCorrect": false
+            },
+            {
+              "text": "İlaç dolabını açık gördüğünü söyledi. Bu bilgi tek başına yeterli.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "mehmet-kahya",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Lojmanda olduğunu söylüyor ve jeneratör kesintisini gördüğünü belirtiyor. Konum ve saatleri teyit etmek istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Maktulü son gören kişi olması, tek başına yeterli şüphe yaratır.",
+              "isCorrect": false
+            },
+            {
+              "text": "Ayşe ile iş ilişkisini merak ediyoruz. Bu yüzden kayıtları istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Fırtına gecesi dönüş yapmış olabilir. Bu varsayımı doğrulamak istiyoruz.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "mehmet-celik",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Lojmanda olduğunu söylüyor ve jeneratör kesintisini gördüğünü belirtiyor. Konum ve saatleri teyit etmek istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Maktulü son gören kişi olması, tek başına yeterli şüphe yaratır.",
+              "isCorrect": false
+            },
+            {
+              "text": "Ayşe ile iş ilişkisini merak ediyoruz. Bu yüzden kayıtları istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Fırtına gecesi dönüş yapmış olabilir. Bu varsayımı doğrulamak istiyoruz.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "serkan-yavuz",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Fatma ile görüşme içerik ve zamanını belirsiz bırakıyor. O geceki temas zincirini doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Vasiyet görüşmesi yaptı. Bu nedenle tüm aramaları taramak istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Tefeci tehdidinden söz etti. Bu tek başına yeterli şüphedir.",
+              "isCorrect": false
+            },
+            {
+              "text": "Maktulle kısa görüşme yaptı. Bu bilgi tek başına yeterli.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "suspectId": "can-ozkan",
+          "question": "BTK Uzmanı: Bu kayıtlara neden ihtiyacınız var? Talebin gerekçesini net açıklayın.",
+          "options": [
+            {
+              "text": "Aras ve Elif ile iki ayrı görüşme yaptığını söylüyor. Bu iki beyanın sırasını ve saatini netleştirmek istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Müze itibarı nedeniyle kaygılıydı. Bu nedenle kayıtlar otomatik şüphelidir.",
+              "isCorrect": false
+            },
+            {
+              "text": "Elif ile rekabet var. Bu yüzden tüm mesajlarını incelemek istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Bağış anlaşması vardı. Bu tek başına yeterli şüphedir.",
+              "isCorrect": false
+            }
+          ]
+        }
+      ],
+      "adliTipPuzzles": [
+        {
+          "reportTypeId": "autopsy",
+          "question": "Adli Tıp Yetkilisi: \"Otopsi Raporu için birincil şüphenizi belirtin. Talep, ifadelere ve BTK bulgularına dayanmalıdır.\"",
+          "options": [
+            {
+              "text": "Kütüphane bardağının temizlenmiş olması ve Digoksin bulgusu, ölüm saatinin netleştirilmesini gerektiriyor. Zaman çizelgesini sabitlemek istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Maktul merdivenlerden düştü. İtilip itilmediğini anlamak için vücuttaki darp izlerini incelemeliyiz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Ayşe'nin ifadesinde Digoksin reçetesi çıktı. BTK kayıtları onun tefecilere çalıştığını gösterdi. Kanda zehir olup olmadığını bilmemiz şart.",
+              "isCorrect": false
+            },
+            {
+              "text": "Burak'ın tefecilerden tehdit alması, cinayetin şiddet içerikli olabileceğini gösteriyor. Vücutta darp izi arıyoruz.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "reportTypeId": "lab",
+          "question": "Adli Tıp Yetkilisi: \"Laboratuvar Analizi (Bardak, Havan vb.) için birincil şüphenizi belirtin.\"",
+          "options": [
+            {
+              "text": "Temizlenmiş su bardağı, havan-tokmak ve Digoksin izleri aynı zincire bağlanıyor. Bu üç bulguyu doğrulamak istiyoruz.",
+              "isCorrect": true
+            },
+            {
+              "text": "Ayşe'nin tefecilerden 'ortalığı temizle' talimatı alması, Dr. Aras'ın kütüphanede unuttuğu delilleri (bardak, havan) incelemeyi zorunlu kılıyor.",
+              "isCorrect": false
+            },
+            {
+              "text": "Sema'nın ilaç dolabında Digoksin vardı. İlaç şişesindeki parmak izlerini doğrulamak istiyoruz.",
+              "isCorrect": false
+            },
+            {
+              "text": "Burak gece yarısı koridorda birini gördü. Merdiven korkuluklarındaki parmak izlerini analiz etmeliyiz.",
+              "isCorrect": false
+            }
+          ]
+        }
+      ],
+      "solution": {
+        "killer": "Fatma Demir ve Serkan Yavuz (Komplo)",
+        "method": "Aşama 0: Tefeci baskısı ve bilgi sızıntısı (gün öncesi - 19:30)\nBu cinayet gece doğmadı; önce bir korku hattı kuruldu. Ayşe'nin tefeci baskısı altında olması ve Fatma'nın gizli ilişkisi nedeniyle köşeye sıkışması, planın ilk psikolojik zeminini oluşturdu. Ayşe'nin Mehmet'in lojmanındaki vazoda saklanan yedek anahtar bilgisini Fatma'ya taşıması, suçun kapısını fiziksel olarak açan ilk hamleydi.\n\nAşama 1: Planın iki kişilik hale gelmesi (19:30-20:15)\n19:30'daki Ayşe-Fatma görüşmesi sıradan komşu ziyareti gibi görünse de, dosyanın gerçek başlangıcıdır. Burada anahtar bilgisi aktarılır. 20:15'te Fatma'nın Serkan'la yaptığı gergin telefon konuşması, bu bilginin sadece paylaşılmadığını, artık kullanılmak üzere devreye sokulduğunu gösterir. Görüşme dışarıya 'tefeci korkusu' diye anlatılır; içerikte ise yalıya nasıl girileceği ve gece neyin fırsat vereceği konuşulur.\n\nAşama 2: Yalıya sessiz giriş ve ilaç temini (22:00-22:25)\nFırtına gecesi ortam gürültülü ve görüş zayıftır; bu da sessiz hareket için doğal örtü oluşturur. Serkan, Mehmet'in lojmanından anahtarı alıp yalıya girer. Hedef doğrudan Ziya değil, önce öldürme aracıdır: Sema'nın odasındaki ilaç dolabından Digoksin alınır. Bu adım, suçun kaba kuvvet değil hazırlıklı zehirleme olduğunu kesinleştirir.\n\nAşama 3: Zehrin hazırlanması ve servis edilmesi (22:25-23:10)\nSerkan, kütüphanede Dr. Aras'ın havan ve tokmağını kullanarak Digoksin'i öğütür. Bu seçim tesadüfi değildir; hem sessizdir hem de hazır bulunan eşyalar kullanıldığı için şüphe başka kişilere sıçrayabilir. Hazırlanan karışım Ziya'nın su bardağına aktarılır. Bu noktada Fatma'nın rolü fiziksel uygulama değil, planın işlemesini sağlayan koordinasyon ve güvence hattıdır; Serkan ise fiili uygulamayı üstlenmiştir.\n\nAşama 4: Ölümün düşme gibi gösterilmesi (23:10-23:38)\nZiya zehirli suyu içtikten sonra klinik bozulma başlar. Kalp ritmi bozulunca ölümün doğal mı, düşme mi, yoksa ani kriz mi olduğu ilk bakışta ayrıştırılamayacak bir ortam oluşur. 23:38'de ölüm merdiven düşmesi görüntüsü içinde görünür hale gelir. İşte planın kilidi burada çalışır: öldürücü mekanizma bardaktadır, ama ilk görünen sonuç düşmedir.\n\nAşama 5: Delil karartma ve şüphe dağıtma (ölüm sonrası dakika aralığı)\nSerkan su bardağını temizler; böylece zehirin taşındığı kap fiziksel olarak neredeyse nötr hale getirilir. Havan ve tokmağın kütüphanede bırakılması, Dr. Aras hattını gereksiz biçimde şişirir. Ming vazosunun kasıtlı kırılması ise olay yerini çok aktörlü kavga/sapma alanına çevirir. Yani ölüm tek başına yetmez; ölüm sonrası sahne de ayrıca kurulmuştur.\n\nAşama 6: Soruşturmanın çözüm hattı\nDosya, 'kim kavga etti?' diye değil, 'kim anahtara ulaştı, kim ilaca erişti, kim bardağı temizledi, kim saati yalan söyledi?' diye okununca açılır. BTK zaman çelişkileri, anahtar bilgisi, Digoksin şişesi, temizlenmiş bardak ve sahneleme izleri tek hatta birleşince, Fatma'nın planlayıcı ve kolaylaştırıcı, Serkan'ın ise uygulayıcı olduğu iki ayaklı komplo netleşir.",
+        "motive": "Bu dosyada motivasyon tek çizgili değildi. Fatma için mesele hem tefeci baskısından kurtulmak hem de gizli ilişkinin ortaya çıkması halinde çökebilecek hayatını korumaktı. Serkan için bu ilişki, finansal çıkar ve Ziya'nın denetiminden kurtulma arzusu birlikte çalıştı. İkisini cinayete götüren şey yalnızca para değildi; tehdit altında sıkışmışlık, yakalanma korkusu ve 'bu gece çözülmezse yarın her şey daha kötü olacak' paniğiydi.",
+        "scenario": "Bu dosyanın ilk kırılması cinayet anında değil, akşam üstü bilgi aktarımında yaşandı. Ayşe Yılmaz, tefeci baskısının ağırlığı altında Fatma'ya Mehmet'in lojmanındaki yedek anahtar bilgisini verdiğinde, yalı artık dışarıdan girilebilir hale gelmiş oldu. Bu bilgi kendi başına masum değildi; çünkü birkaç saat sonra Fatma'nın Serkan'la yaptığı gergin telefon görüşmesinde ikinci bir işlev kazandı. Böylece sıradan görünen iki konuşma, ölüm gecesinin gizli omurgasına dönüştü.\n\nGece ilerledikçe yalıdaki herkes kendi küçük gerilimiyle uğraşıyordu: miras baskısı, tefeci korkusu, eski skandallar, sanat kavgası, aile kırgınlıkları. Cinayeti görünmez yapan şey tam olarak buydu. Serkan bu kaosun içinden sessiz hattı seçti. Fırtına gürültüsünü kullanarak lojmana yöneldi, yedek anahtarı aldı ve içeri girdi. Ardından Sema'nın odasından Digoksin'i temin etti; bu andan itibaren dosya bir kavga veya ani öfke hattından çıkıp önceden düşünülmüş zehirleme hattına girdi.\n\nKütüphanede hazırlanan karışım, Ziya'nın su bardağına aktarıldığında ölüm artık saat meselesi haline gelmişti. Ama plan sadece öldürmek değildi; ölüme giden hattı görünmez kılmaktı. Bu yüzden bardak temizlendi, havan-tokmak yerinde bırakıldı, Ming vazosu kırıldı. Her parça başka bir kişiyi daha şüpheli gösterecek şekilde konumlandırıldı. Yalıdaki herkesin o gece bir şey görmesi, aslında failin en çok istediği şeydi; çünkü çok sayıda yarım bilgi, tek bir temiz gerçeğin önüne geçer.\n\nSonunda soruşturma olay yerini değil kronolojiyi kazandı. Saatler, görüşmeler, anahtar, ilaç, bardak ve sahneleme bir araya getirildiğinde gerçek ortaya çıktı: Fatma, planın kapısını açtı ve yön verdi; Serkan içeri girip Digoksin'i hazırladı, bardağa koydu ve sonrasında delilleri dağıttı. Görünen kaosun arkasında aslında çok sakin, çok hesaplı ve iki kişilik bir suç ortaklığı vardı.",
+        "confession": "Fatma Demir: Başta kendime bunun cinayet olmadığını söyledim. Ayşe'den anahtar bilgisini aldığımda bunu yalnızca 'bir güvence' gibi düşündüm; sanki bilgi taşımakla suç işlemiyormuşum gibi davranmak istedim. Oysa biliyordum, bu bilgi yanlış kişiye gittiğinde bir kapı açılacaktı. Serkan'la konuşurken sesim titriyordu; korktuğum şey sadece tefeciler değildi, yakalanırsak hepimizin hayatının biteceğini de hissediyordum. Yine de durmadım. Anahtarın yerini ona ben söyledim. O gece yalıya kendi elimle girmedim belki ama Serkan'ın içeri girmesini mümkün kılan kişi bendim. Daha sonra her şeyi 'sadece korkuyordum' diye açıklamaya çalıştım ama gerçeği biliyorum: korku beni masum yapmadı, sadece suçun planlayıcı tarafına dönüştürdü.\n\nSerkan Yavuz: Ben bu işi bir anda yapmadım; her adımı önceden tarttım. Anahtarı alıp içeri girdiğimde artık geri dönüş olmadığını biliyordum. Sema'nın odasından Digoksin'i aldım, kütüphanede havan ve tokmakla ezdim, suya karıştırdım. O anda mesele Ziya'nın ölmesi kadar, ölümün nasıl okunacağıydı. Bardak temizlendiği anda delilin dili kesilecekti; vazoyu kırdığımda ise herkes başka bir yere bakacaktı. Ben tam olarak bunu istedim. Ölüm düşme gibi görünsün, zehir arka planda kalsın, şüpheler yalı içindeki gerilimlere dağılsın... Plan buydu. Şimdi dönüp baktığımda en büyük yanılgım, çok sayıda sahte iz bırakınca gerçeğin hiç bulunmayacağını sanmamdı. Oysa bazen en fazla dağıtılan sahne, en fazla planlanmış sahnedir.",
+        "finalNews": "MUĞLA - Karam Yalısı'ndaki şüpheli ölüm dosyasında karar açıklandı. Mahkeme, Ziya Karam'ın ölümünün ani düşme veya doğal kriz olarak açıklanamayacağına; yedek anahtar erişimi, Digoksin temini, temizlenmiş bardak bulgusu ve BTK zaman çelişkileri birlikte okunduğunda cinayetin iki kişilik komplo halinde işlendiğine hükmetti.\n\nGerekçeli kararda, Fatma Demir'in Ayşe Yılmaz'dan aldığı anahtar bilgisini Serkan Yavuz'a aktarmasının suçun başlangıç halkası olduğu, Serkan'ın ise gece yalıya girip ilacı temin ederek zehirlemeyi fiilen uyguladığı belirtildi. Mahkeme, ölüm sonrası bardak temizleme ve Ming vazosu kırma hamlelerini delil karartma ve şüphe dağıtma eylemi olarak değerlendirdi.\n\nKararda ayrıca, olay yerindeki dağınık şüphe görünümünün gerçeği gizlemek amacıyla özellikle üretildiği vurgulandı. Dr. Aras'ın havan-tokmağı, Sema'nın ilaç dolabı ve koridor silüeti gibi unsurların tek başına fail göstermediği; ancak sahte izler ayıklandığında anahtar, ilaç ve bardak hattının doğrudan Fatma-Serkan ortaklığına çıktığı ifade edildi.\n\nMahkeme heyeti son cümlede, 'Bu dosya öfke patlamasıyla değil, erişim bilgisi, zehir temini ve sahneleme adımlarının ardışık okunmasıyla çözülmüştür' değerlendirmesine yer verdi.",
+        "keyEvidence": [
+          "Fatma'nın Ayşe ile görüşme saatine dair yalanı: 19:30 çağrısı ile ifade saatleri çakışmıyor.",
+          "Ayşe-Fatma hattında yedek anahtar bilgisinin aktarılması: suçun fiziksel giriş kapısı burada açılıyor.",
+          "20:15 Fatma-Serkan görüşmesindeki gergin ton: bilgi paylaşımının rastgele değil operatif olduğuna işaret ediyor.",
+          "Sema'nın ilaç dolabındaki Digoksin şişesi ve dış erişim izi: ilaca içeriden değil anahtarla ulaşıldığını düşündürüyor.",
+          "Kütüphanedeki havan-tokmak: zehrin sessiz hazırlanmasında kullanılan araç hattı.",
+          "Temizlenmiş su bardağı: ölüm aracının fiziksel izinin özellikle silindiğini gösteriyor.",
+          "Kasıtlı kırılan Ming vazosu: şüpheyi başka kişilere dağıtmak için kurulmuş sahneleme hamlesi.",
+          "Serkan'ın GPS sinyal kaybı ve gece rotası: evde olduğu savunmasını zayıflatıyor.",
+          "Burak'ın gördüğü silüet: failin geri dönüş hattına işaret eden ama tek başına isim vermeyen tanık kırıntısı.",
+          "Anahtar + ilaç + bardak + sahneleme zincirinin birlikte kilitlenmesi: iki kişilik komplonun omurgası."
+        ],
+        "howCouldWeKnow": [
+          "Bu vakada çözüm, tek bir kavga veya tek bir motive yaslanarak değil; anahtar bilgisi, ilaç temini, bardak temizliği ve sahneleme adımlarının aynı zincirde birleşmesiyle kurulur.",
+          "Fatma'yı içeri alan unsur fiziksel icra değil; suçun başlaması için kritik bilgi ve erişim hattını taşımasıdır.",
+          "Serkan'ı uygulayıcı yapan şey, ilaca erişim, zehri hazırlama ve ölüm sonrası sahneyi düzenleme adımlarının onun etrafında toplanmasıdır.",
+          "Temizlenmiş bardak tek başına zehirlemeyi ispatlamaz; fakat Digoksin hattı ve havan-tokmakla birlikte okunduğunda öldürücü mekanizmayı görünür kılar.",
+          "Ming vazosunun kırılması ve sahne dağınıklığı doğal panik değil, soruşturmayı başka kişilere sıçratmak için kurulmuş yapay gürültüdür.",
+          "Bu dosyanın öğretici noktası şudur: erişim bilgisi kimdeyse, öldürme zincirinin ilk kapısı da orada açılır."
+        ],
+        "contradictionHighlights": [
+          "Fatma, Ayşe ile yaptığı görüşmenin tonunu sıradan komşu konuşması gibi küçültürken HTS kaydı bu temasın suçtan hemen önce kurulan kritik bilgi aktarımı olduğunu gösterdi.",
+          "Serkan, geceyi evde ve dağınık halde geçirdiğini söylerken GPS kopmaları ile rotası yalı çevresine yaklaşan hareket verdi; savunma ile hareket izi birbirini taşımadı.",
+          "Sema üzerindeki ilk büyük şüphe, Digoksin dolabı nedeniyle doğal görünüyordu; fakat oda içi ilaç akışı ile dış erişim izi birleşince dolap sahibi olmakla zehri kullananın aynı kişi olmadığı ortaya çıktı.",
+          "Dr. Aras'ın havan ve tokmağı olay yerinde bulunduğu için araç ona dönük okundu; fakat kimyasal aktarım izi ile zaman çizgisi Aras'ın nesnenin sahibi olduğunu, son kullanıcı olmadığını gösterdi.",
+          "Burak'ın gördüğü silüet ilk anda fail tanıklığı gibi algılandı; sonradan aynı anlatı geri dönüş rotasını işaret eden ama isim vermeyen ara tanıklık olarak yeniden değerlendirildi."
+        ]
+      },
+      "nonKillers": {
+        "aras-bulut": "Eleme noktası: Digoksin hattına fiili erişim. Aras'ın adı havan-tokmak ve geçmiş skandal nedeniyle büyüdü ama ilaç dolabına girdiğini gösteren zaman penceresi kurulamadı. Neden masum? Eşyaların sahibi olması, zehri son kullanan kişi olduğu anlamına gelmedi; biyolojik ve kimyasal aktarım izi Aras'a kapanmadı. Kritik delil: Kütüphanedeki havan-tokmak Aras hattını açtı, fakat son kullanıcı izinin yokluğu bu hattı kapattı.",
+        "sema-karam": "Eleme noktası: İlaç dolabının sahibi olmak ile öldürücü ilacı kullanan olmak aynı şey değil. Sema'nın odasındaki Digoksin ilk ağır şüpheyi yarattı ama oda akışı dış erişim ihtimalini güçlendirdi. Neden masum? O gece yalnızca kendi ilaç düzenini takip ettiği, öldürücü hazırlık için gerekli sessiz hareketi yapmadığı ortaya çıktı. Kritik delil: Şişe üzerindeki belirsiz iz ve dış erişim bulgusu, Sema'yı failden çok kaynak noktası haline getirdi.",
+        "burak-demir": "Eleme noktası: Motif ile icra ayrımı. Burak'ın borç ve miras baskısı teorik neden üretti ama olay penceresinde ilaca, dolaba veya hazırlık hattına bağlanamadı. Neden masum? Şüphe yaratan duygusal ve ekonomik gerilim, kontrollü zehirleme eylemine dönüşen teknik davranış üretmedi. Kritik delil: Koridorda gördüğü silüet, onu failden çok geri dönüş hattını gören tanığa dönüştürdü.",
+        "elif-soykan": "Eleme noktası: Tartışma şiddeti ile öldürme hazırlığı aynı şey değil. Elif'in Ziya ile sertleşen geçmişi onu öne çıkardı ama gece akışı ilaç veya bardak hattına inmedi. Neden masum? Çıkar çatışması vardı, fakat bu çatışma planlı zehirleme için gerekli hazırlık ve temas sürekliliğine dönüşmedi. Kritik delil: Tartışma sonrası oda hattından çıkışının tutarlı biçimde doğrulanması, onu icra zincirinden düşürdü.",
+        "mehmet-kahya": "Eleme noktası: Anahtar bilgisinin geçtiği yer ile suçu işleyen kişi aynı olmak zorunda değil. Mehmet'in lojmanındaki vazo kritik altyapı açığını verdi ama onun gece aktif icrada olduğu gösterilemedi. Neden masum? Güvenlik açığının kaynağı oldu, fakat zehri hazırlayan ya da bardağı taşıyan kişi olduğuna dair temas zinciri kurulmadı. Kritik delil: Lojman ve yalı içi hareket akışı, Mehmet'i ihmal halkasında bıraktı; uygulayıcı halkaya taşımadı.",
+        "mehmet-celik": "Eleme noktası: Yalı düzenini bilmek tek başına cinayet isnadı kurmaz. Mehmet'in sistem bilgisi ve anahtar düzeni soruşturmanın merkezine girdi ama kritik zehirleme saatinde uygulayıcı izi çıkmadı. Neden masum? Dosyada pasif güvenlik zaafı var, doğrudan öldürme davranışı yok. Kritik delil: Adli zamanlama, Mehmet'i hazırlık açığıyla ilişkilendirdi; öldürücü pencereyle değil.",
+        "ayse-yilmaz": "Eleme noktası: Bilgi taşımak ile fiilen öldürmek arasındaki sınır. Ayşe anahtar bilgisini taşıyarak planın ilk kapısını açtı ama öldürücü aşamaların hiçbirinde sahada görünmedi. Neden masum? Suçu mümkün kılan halka oldu, fakat Digoksin temini, hazırlığı ve bardak aktarımında fiziksel rolü doğrulanmadı. Kritik delil: İletişim saatleri Ayşe'yi bilgi hattında sabitledi; icra hattında değil.",
+        "ayse-temizlikci": "Eleme noktası: Aynı bilgi halkasının tekrar okunması. Ayşe'nin rolü masum değildi ama asli fail seviyesine de çıkmadı. Neden masum? Olay gecesi hareket akışı ve sahadaki adli bulgular, onun planı başlatan ama sonrasında fiziksel zincire girmeyen kişi olduğunu gösterdi. Kritik delil: Erişim bilgisini taşırken bıraktığı iletişim izi, öldürme saatinde bulunmamasıyla birlikte değerlendirildi."
+      },
+      "epilog": {
+        "sema-karam": "Sema Karam, cinayet yükü üzerinden adı temizlendikten sonra Karam ailesinin miras kavgasından bilinçli biçimde uzaklaştı. Payına düşen gelirle kendi galerisini kurdu; ilk sergisini de tam bu dosyanın ardından, sahte güç figürlerini konu eden bir seçkiyle açtı.",
+        "aras-bulut": "Dr. Aras Bulut hakkında doğrudan cinayet şüphesi düşse de dosyada adı geçen eski skandal yeniden basına taşındı. Buna rağmen restorasyon ve konservasyon alanındaki uzmanlığı sayesinde akademik hatta geri döndü; bir süre görünür projelerden uzak durup yalnızca laboratuvar çalışmalarına yöneldi.",
+        "burak-demir": "Burak Demir, hem babasının ölümü hem de evliliğinin komplonun merkezine çıkması nedeniyle uzun süre kamuoyundan çekildi. Miras payının önemli kısmını borçlarını kapatmak için kullandı; Fatma'nın rolünü öğrendikten sonra boşanma davası açtı ve aile şirketindeki payını pasif hale getirdi.",
+        "fatma-demir": "Fatma Demir, anahtar bilgisini taşıyıp planın kapısını açtığı ve Serkan'la koordineli hareket ettiği gerekçesiyle ağırlaştırılmış şekilde cezalandırıldı. Mahkeme kararında onun doğrudan zehri hazırlayan kişi olmasa da ölüm zincirinin ilk bilinçli halkasını kurduğu özellikle vurgulandı.",
+        "serkan-yavuz": "Serkan Yavuz, yalıya giriş, Digoksin temini, bardak hattı ve delil karartma adımlarının merkezindeki uygulayıcı olarak mahkum edildi. Karardan sonra avukatlık ruhsatı iptal edildi; dosya, meslek çevrelerinde uzun süre 'kusursuz görünmeye çalışan planın çöküşü' diye anıldı.",
+        "elif-soykan": "Elif Soykan üzerindeki şüphe kalktıktan sonra Ziya'nın koleksiyonunun idari düzenlenmesinde etkin rol aldı. Karam Sanat Vakfı'nın ilk küratöryel yapılanmasını o kurdu; sahte eser tartışmalarının gölgesinden çıkmak için birkaç yıl boyunca her sergiye açık ekspertiz notları ekletti.",
+        "mehmet-kahya": "Mehmet Çelik, yalı güvenliğindeki açıkların en çok kendi vicdanını yorduğunu söyleyerek uzun süre görevden ayrılmayı düşündü. Sonunda vakfın yeni düzeninde kahya olarak kaldı; ancak anahtar ve erişim düzenini tamamen yenileyen kişi de yine o oldu.",
+        "ayse-yilmaz": "Ayşe Yılmaz, cinayeti bizzat işlememiş olsa da Fatma'ya taşıdığı bilginin öldürücü zinciri başlatması nedeniyle mahkum edildi. Mahkeme, onu asli fail değil ama planı mümkün kılan kritik bilgi halkası olarak tanımladı; aldığı ceza da bu ara rol üzerinden kuruldu."
+      }
+    }
+  }
+}
